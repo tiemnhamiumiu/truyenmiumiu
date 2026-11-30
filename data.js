@@ -26201,7 +26201,7 @@ Thái tử là phu quân của ta. Còn gã chăn trâu này là ai, ta vốn kh
   },{
     id: 1274,
     title: "Cùng Bạn Thân Gả Vào Hào Môn",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bd7db4ce3fa26786d3846362d8996911.jpg.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bd7db4ce3fa26786d3846362d8996911.jpg",
     link: "ngontinh/cung-ban-than-ga-vao-hao-mon.html",
     type: "ngontinh",
     desc: `Nhà họ Lục, một gia tộc hào môn, đang đau đầu vì chuyện dựng vợ gả chồng cho hai cậu con trai: người thì đã xuống tóc đi tu làm Phật tử, người thì gặp tai nạn xe hơi rồi sống đời thực vật.
