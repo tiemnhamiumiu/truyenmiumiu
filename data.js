@@ -26198,6 +26198,199 @@ Thuộc hạ dè dặt hỏi ta: “Thái tử phi, người có muốn nhận l
 Ta liếc nhìn lớp lông bò bám đầy trên y phục chàng, lặng lẽ lùi về sau vài bước.
 
 Thái tử là phu quân của ta. Còn gã chăn trâu này là ai, ta vốn không quen biết.`
+  },{
+    id: 1274,
+    title: "Cùng Bạn Thân Gả Vào Hào Môn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bd7db4ce3fa26786d3846362d8996911.jpg.jpg",
+    link: "ngontinh/cung-ban-than-ga-vao-hao-mon.html",
+    type: "ngontinh",
+    desc: `Nhà họ Lục, một gia tộc hào môn, đang đau đầu vì chuyện dựng vợ gả chồng cho hai cậu con trai: người thì đã xuống tóc đi tu làm Phật tử, người thì gặp tai nạn xe hơi rồi sống đời thực vật.
+
+Vừa nghe tin ấy, tôi cùng cô bạn thân Ôn Nhan đã dắt tay nhau gả thẳng vào nhà họ Lục.
+
+Ai ngờ cuộc sống an nhàn chưa kịp hưởng được bao lâu, mới cưới đúng một tháng mà mọi chuyện đã đảo lộn hoàn toàn.
+
+Vị Phật tử kia phá giới hoàn tục, còn người chồng thực vật của tôi thì bất ngờ tỉnh dậy trên giường bệnh.
+
+Đến ba giờ sáng hôm ấy, tôi và Ôn Nhan đành vịn eo nhau, lén lút hẹn gặp để bàn bạc.
+
+Ôn Nhan lên tiếng trước: “Ly hôn không? Hôm nay tớ sẽ giải quyết dứt điểm.”
+
+Tôi vội vàng cản lại: “Thế để mai tớ đi, hai đứa mình mà dắt nhau đi ly hôn cùng một lúc thì lộ liễu quá.”
+`
+  },{
+    id: 1275,
+    title: "Tình Khúc Trắng Đen",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/3649ccd0d3a8e802921c8ac103f72d43.jpg",
+    link: "dammy/tinh-khuc-trang-den.html",
+    type: "dammy",
+    desc: `Tôi là một Enigma sống theo kiểu Phật hệ, chẳng bận tâm đến thế sự.
+
+Mọi người xung quanh đều tự mặc định tôi là một Beta chính hiệu.
+
+Lý do là bởi tôi không hề bị áp chế trước bất kỳ Alpha nào, đồng thời cũng chẳng chịu chút ảnh hưởng nào từ pheromone của Omega.
+
+Thấy họ hiểu lầm như vậy, tôi cũng lười giải thích.
+
+Sau này, khi nam thần Alpha nổi tiếng nhất trường ra sức theo đuổi tôi, cậu ấy đã bảo: “Ở bên cậu đỡ phiền hơn mấy đám Omega nhiều.”
+
+Tôi chỉ thản nhiên đáp lại đúng một câu: “Sao cũng được.”
+
+Thế nhưng, khi cậu ấy chủ động áp môi lên hôn tôi, bản năng trong tôi trỗi dậy khiến tôi không kìm được mà hôn đáp trả.
+
+Lúc bàn tay cậu ấy môt tả lướt trên da thịt tôi, cõi lòng tôi cũng dâng lên khao khát muốn được chạm vào cậu ấy.
+
+Đến khi cậu ấy ghé sát vạt áo để cắn vào tuyến thể của tôi, khoảng cách quá gần giúp tôi cảm nhận được tuyến thể của cậu ấy đang ở ngay trước mắt, tỏa ra hương thơm cực kỳ cuốn hút…
+
+Tôi không kìm nỡ liền dứt khoát kéo phăng quần cậu ấy ra, để rồi cả hai chúng tôi lập tức sững người, vừa bàng hoàng vừa sụp đổ trước cảnh tượng trước mắt.
+
+“Sao… của cậu còn to hơn cả của tôi thế này?”`
+  },{
+    id: 1276,
+    title: "Giang Sơn Tuyết Nhuộm Lệ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/499ff6ae7360f41cd26d49c751cb0937.jpg",
+    link: "cotrang/giang-son-tuyet-nhuom-le.html",
+    type: "cotrang",
+    desc: `Ta là một con ngựa gầy Dương Châu*, hạng người mà ai bỏ tiền ra cũng có thể rước về làm thê làm thiếp.
+
+(*) Chỉ những bé gái nhà nghèo có nhan sắc, bị mua về dạy dỗ, đến khi trưởng thành thì lại bị đem bán đi.
+
+Vậy mà Nhị Hoàng tử của vương triều lại nâng niu ta trong lòng bàn tay, coi ta như báu vật quý giá nhất đời. Vì ta, hắn ta không tiếc ra tay giết huynh đệ, hãm hại cả thê tử của mình.
+
+Hắn ta vẫn một mực tin rằng ta yêu hắn ta như yêu chính mạng sống, giống như cách hắn ta từng đối đãi với ta.
+
+Hừ, hắn ta đã đánh giá ta quá cao rồi.
+
+Kỹ nữ vốn vô tình, xướng ca đâu có nghĩa.
+
+Để lấy mạng hắn ta, ta cam lòng đem thân thể trong sạch này đọa vào chốn địa ngục trần gian. Tất cả chỉ để chờ đúng khoảnh khắc hắn ta lơi lỏng phòng bị nhất, rồi tiễn hắn ta xuống hoàng tuyền, đoàn tụ với ca ca và tẩu tẩu của ta.
+`
+  },{
+    id: 1277,
+    title: "Ai Mới Là Kẻ Tỉnh Mộng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/348142f24235e22801683c333327861e.jpg",
+    link: "ngontinh/ai-moi-la-ke-tinh-mong.html",
+    type: "ngontinh",
+    desc: `Mẹ chồng tôi nhất quyết không chịu trông cháu, bà còn thản nhiên tuyên bố: “Mẹ đẻ ra thì bà ngoại phải nuôi, ông bà nội chỉ việc đứng xem thôi.”
+
+Thế nhưng về sau, thấy đứa cháu gái chẳng có chút quấn quýt nào với mình, bà lại đâm ra sốt ruột. Bà mua về đủ loại đồ ăn vặt kém chất lượng, thứ vốn rất dễ gây dị ứng, để dỗ con bé: “Rốt cuộc vẫn là bà nội thương con nhất. Mấy món ngon thế này, bà ngoại đời nào mua cho con.”
+
+Nghe những lời đường mật ấy, con bé quay sang nói xấu bà ngoại: “Bà ngoại keo kiệt nhất đời, bà ngoại xấu tính lắm. Con với bà nội mới là người một nhà, bà ngoại không có quyền quản con.”
+
+Trần Xuyên đứng bên cạnh nghe hết, cũng than thở theo: “Mẹ em quản cháu gắt quá làm gì. Trẻ con càng bị ép thì càng dễ phản kháng. Hồi nhỏ mẹ anh nuôi anh thả lỏng thoải mái, có sao đâu, lớn lên vẫn khỏe mạnh bình thường.”
+
+Tôi chỉ mỉm cười, giọng dịu dàng: “Anh nói cũng có lý. Chắc mẹ anh có bí quyết nuôi con thật. Thế thì để em đặt vé cho mẹ em về quê ngay, từ nay nhà mình khỏi phải phiền đến bà nữa!”
+`
+  },{
+    id: 1278,
+    title: "Bạch Nguyệt Quang Thật Sự Của Enigma",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e2bbf5febf741252906dd45b516afb32.jpg",
+    link: "dammy/bach-nguyet-quang-that-su-cua-enigma.html",
+    type: "dammy",
+    desc: `Sau khi bị vị hôn phu Alpha từ hôn vì bạch nguyệt quang, đám anh em Alpha của anh ta lại lần lượt tìm đến nhà tôi.
+
+Gã thứ nhất mở lời: “Tôi đã nói rồi, Alpha với Beta chẳng bao giờ có kết quả tốt đẹp đâu. Nhưng thấy cậu đáng thương thế này, mà tôi cũng chưa lập gia đình, vừa hay có thể ở bên cậu.”
+
+“Tôi cảm ơn, nhưng không cần.”
+
+Đến lượt người thứ hai: “Nghe bảo cậu vừa bị từ hôn à? Tôi tiện đường ghé qua an ủi chút, cho tôi vào nhà ngồi được không?”
+
+“Đừng cố nhịn nữa, khóe miệng anh sắp không kìm được mà nhếch lên tới nơi rồi kìa.”
+
+Suốt cả buổi sáng, tôi chẳng nhớ nổi mình đã tiễn đi bao nhiêu người. Cho đến khi vị khách cuối cùng xuất hiện.
+
+Đó là bạch nguyệt quang Omega của vị hôn phu cũ: “Anh ta đến nhà tôi cầu hôn, nhưng tôi từ chối nên bị ba đuổi ra khỏi nhà. Cậu có thể cho tôi ở nhờ một thời gian không?”
+
+Cậu ta vốn chỉ là một Omega, thì có thể làm nên chuyện gì chứ? Cậu ta làm sao có ý đồ xấu gì được?
+
+“Cậu không phải Omega sao?!”
+
+“Hửm? Dạo gần đây tôi tái phân hóa thành Enigma rồi, quên chưa báo với cậu, xin lỗi nhé~”`
+  },{
+    id: 1279,
+    title: "Trùng Sinh Làm Tẩu Tẩu Của Tiền Phu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/7cf5e4460c72abed9c8bfca42c1e20fd.jpg",
+    link: "cotrang/trung-sinh-lam-tau-tau-cua-tien-phu.html",
+    type: "cotrang",
+    desc: `Kiếp trước, Việt Lâm hận ta thấu xương, chỉ vì ta đã buộc hắn phải rời xa người con gái mà hắn khắc cốt ghi tâm. Đến khi ta lâm trọng bệnh, hắn còn ra lệnh cấm tất cả mọi người mang thuốc đến, mặc cho ta quằn quại trên giường bệnh cho tới hơi thở cuối cùng.
+
+Kiếp này được trùng sinh, ta chẳng ngại nhọc nhằn, một mạch đuổi theo hắn đến tận vùng biên cương xa xôi. Vậy mà đúng lúc ta rơi vào tay quân địch, hắn chỉ khoanh tay đứng nhìn, lạnh nhạt như chẳng liên quan gì đến mình.
+
+Hắn mỉa mai: “Lăng An, đây là quả đắng nàng phải nuốt, vì kiếp này vẫn còn cố chấp dây dưa.”
+
+Ta nhìn thẳng vào hắn, khẽ mỉm cười: “Đã có ai nói với ngươi rằng ngươi rất giống Việt Tranh chưa? Có điều chỉ giống những lúc ngươi không mở miệng thôi.”
+
+Lần đầu tiên, trên gương mặt lạnh như băng ấy xuất hiện một vết rạn.
+
+Việt Tranh chính là huynh trưởng của Việt Lâm.
+
+Kiếp trước, y mất đã hai tháng, tức là đã tròn một tháng kể từ ngày y lỗi hẹn, không thể trở về như lời đã hứa.
+
+Y từng hứa chắc chắn sẽ bình an trở về cưới ta làm thê tử, sẽ mời đủ huynh đệ trong quân doanh đến uống rượu mừng, để thiên hạ ai ai cũng biết ta là người con gái y đường hoàng cưới hỏi.
+
+Người ta hằng cầu nguyện, chính là Việt Tranh.
+
+Về sau, cũng chính Việt Tranh đã xông vào doanh trại quân địch, đưa ta trở về.
+
+Y giới thiệu: “A Lâm, đây là tẩu tẩu tương lai của đệ.”
+
+Lời vừa dứt, một tiếng “rắc” giòn tan vang lên. Cây cung trong tay Việt Lâm đã gãy đôi từ lúc nào chẳng hay.
+`
+  },{
+    id: 1280,
+    title: "Hôn Nhân Kiếp Trước Kiếp Này",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/5c5c11b4a514ffe904ae1f4877225da7.jpg",
+    link: "ngontinh/hon-nhan-kiep-truoc-kiep-nay.html",
+    type: "ngontinh",
+    desc: `Tôi và Lục Tây Châu từng là cặp vợ chồng nổi tiếng nhất giới thượng lưu, nhưng rốt cuộc tất cả chỉ là một trò cười.
+
+Anh ấy nổi giận vì người con gái đã khắc sâu trong lòng, đuổi theo chuyến tàu cao tốc rồi gặp tai nạn thảm khốc, đôi chân tàn phế vĩnh viễn.
+
+Còn tôi thì thầm yêu người bạn thanh mai trúc mã suốt mười năm thanh xuân mà chưa một lần dám thổ lộ. Từ khi bước vào cuộc hôn nhân ấy, ngày nào chúng tôi cũng sống trong dằn vặt và căm hận nhau.
+
+Tôi từng lạnh giọng mỉa mai anh ấy: “Đứng còn không vững mà đòi học người ta chạy theo vợ à?”
+
+Anh ấy chỉ cười nhạt, châm lại ngay: “Ai như cô, đến chuyện nói ra tình cảm cũng chẳng dám mở lời.”
+
+Đến khi mở mắt lần nữa, tôi mới biết mình đã quay ngược thời gian, trở về những năm cấp ba. Lần này, tôi tự nhủ nhất định phải lấy hết can đảm để tỏ tình với người bạn thanh mai trúc mã ấy.
+
+Vào buổi tối hôm đó, cậu thiếu niên có đôi chân lành lặn đã dồn tôi sát vào bức tường lạnh lẽo, đôi mắt đỏ hoe vì giận. Giọng cậu nghẹn lại, đầy ghen tuông: “Em thật sự muốn ở bên hắn đến vậy sao? Coi như tôi đã chết rồi phải không?”
+`
+  },{
+    id: 1281,
+    title: "Nhặt Được Alpha Giá Hai Mươi Đồng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/0e834dfc7b7b598efbd02b5d24ba0b7c.jpg",
+    link: "dammy/nhat-duoc-alpha-gia-hai-muoi-dong.html",
+    type: "dammy",
+    desc: `Tôi nhặt được một Omega bị tổn thương tuyến thể ở nhà đấu giá, tính ra chỉ tốn vỏn vẹn hai mươi đồng.
+
+Trong lồng, người đàn ông ấy có ánh mắt lạnh lùng, nhưng dung mạo lại đẹp đến kinh người.
+
+Tôi rất hài lòng, ngày nào cũng chăm sóc tỉ mỉ, dỗ dành anh ta kết hôn với mình.
+
+Đêm tân hôn, tôi vốn định phát huy bản lĩnh đàn ông.
+
+Thế mà anh lại đưa tay lật tôi ngược lại, giọng khàn khàn: “Đừng trốn.”
+
+“Đợi em mang thai, anh sẽ đưa em về nhà… được không?”
+
+Tôi: “???”
+
+Khoan đã, về nhà cái gì chứ, chẳng phải anh nói mình mất trí nhớ rồi sao?
+
+Còn nữa! Tôi mua là Omega chứ đâu phải Alpha! Chẳng lẽ nhà đấu giá lừa tôi?`
+  },{
+    id: 1282,
+    title: "Hồi Sinh Ngàn Kiếp Bắt Gian Quý Phi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/81ed6979824cc72a8e279a190656af3d.jpg",
+    link: "cotrang/hoi-sinh-ngan-kiep-bat-gian-quy-phi.html",
+    type: "cotrang",
+    desc: `Ta bắt gặp chuyện Quý phi tư thông với Hầu gia.
+
+Hắn bóp chặt cổ ta, dồn sức ép xuống, đồng thời kề sát tai ta thì thầm: “Nhanh thôi, nhanh thôi là xong.”
+
+Đây đã là lần thứ ba ta bị hắn giết người diệt khẩu.
+`
   },
 
 
