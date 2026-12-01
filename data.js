@@ -26391,6 +26391,164 @@ Hắn bóp chặt cổ ta, dồn sức ép xuống, đồng thời kề sát tai
 
 Đây đã là lần thứ ba ta bị hắn giết người diệt khẩu.
 `
+  },{
+    id: 1283,
+    title: "Tạm Biệt Thanh Xuân Trên Vòng Đu Quay",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/5a5ac4b431cb43e944ec8db00297cc1f.jpg",
+    link: "ngontinh/tam-biet-thanh-xuan-tren-vong-du-quay.html",
+    type: "ngontinh",
+    desc: `Tôi chỉ biết đến sự tồn tại của người yêu cũ của chồng mình khi hai chúng tôi đã là vợ chồng.
+
+Đêm trước ngày lên xe hoa, cô gái ấy lái xe xuyên đêm tìm đến anh, trao thân chỉ để tiễn đưa tuổi thanh xuân của mình.
+
+Đến khi chuyện bại lộ, chồng tôi quay sang van xin tôi giữ kín bí mật: “Nếu chuyện này vỡ lở, cuộc đời cô ấy coi như chấm hết.”
+`
+  },{
+    id: 1284,
+    title: "Trà Xanh Giả Gái Thành Chân Ái",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/9f6d4138d3a83ad83bb0e9114de660f5.jpg",
+    link: "dammy/tra-xanh-gia-gai-thanh-chan-ai.html",
+    type: "dammy",
+    desc: `Ta là nam cải nữ trang, thay đích tỷ gả cho nam chính “Long Ngạo Thiên”.
+
+Phận ta vốn chỉ là một nam phụ pháo hôi làm nền. Thế nhưng sau khi thức tỉnh, để bấu víu lấy cái đùi vàng của hắn, ta chẳng tiếc hạ mình lấy lòng, cam tâm làm kẻ quỵ lụy phủ phục dưới chân hắn suốt mười năm ròng rã.
+
+Mãi cho tới một ngày, hắn dắt về một thiếu niên tên Tống Liên, diện mạo giống ta tới mười phần. Ta những tưởng bản tính hắn vốn là khối đá lạnh chẳng thể sưởi ấm, vậy mà chỉ cần đầu ngón tay Tống Liên hơi trầy xước, hắn đã hoảng hốt đến mức thất thái hơn bất cứ lúc nào.
+
+Vào ngày hắn phi thăng, ta giơ lưng đỡ giùm hắn một mũi tên lén, bị một tiễn xuyên qua lồng ngực, ngã gục ngay trước mặt hắn.
+
+Đứng trước Thiên đạo, Người cất tiếng hỏi hắn: “Kẻ trước mặt ngươi thế nào?”
+
+Hắn đáp: “Không yêu, chẳng chút cảm giác.”
+
+Hắn phi thăng thuận lợi, còn ta bị vùi lấp nơi bãi tha ma lạnh lẽo.
+
+Mười hai năm sau, câu đầu tiên hắn cất lời khi chứng đạo trở về lại là: “Lâm Cẩm Nguyên đâu?”
+
+“Chết lâu rồi.”
+
+Linh hồn vất vưởng suốt mười hai năm của ta đã tận mắt chứng kiến vị “Long Ngạo Thiên” kia phát điên, điên cuồng đào bới mộ phần của ta.
+`
+  },{
+    id: 1285,
+    title: "Diễn Trò Thành Thật",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/9276c3071f5a5453a52bd66169c6bcbc.jpg",
+    link: "cotrang/dien-tro-thanh-that.html",
+    type: "cotrang",
+    desc: `Thái tử cho rằng gia tộc ta sắp suy tàn, nên vội vã đòi từ hôn.
+
+Hắn dắt theo người mà hắn gọi là “chân ái”, một nữ tử yếu ớt đến mức chẳng tự lo nổi cho bản thân, rồi ngang nhiên đứng trước mặt ta, giọng đầy oán giận: “Vu Anh Tư! Ta nói cho ngươi biết, gia tộc ngươi sắp sụp đổ đến nơi rồi! Ta nhất định phải hủy hôn ước với ngươi, để cưới Nguyệt Oánh làm thê tử!”
+
+Trước đó, Hoàng thượng đã công khai hạ chiếu trách phạt phụ thân ta. Cả Kinh thành bàn tán xôn xao, ai nấy đều tin rằng những ngày vinh hoa phú quý của nhà ta cuối cùng cũng đến hồi kết.
+
+Ta chỉ khẽ thở dài một tiếng. Trong lòng ngực, ta vẫn ôm chặt bức thư tay do chính Hoàng thượng viết riêng cho ta.
+
+Trong thư, Hoàng thượng dặn rất rõ: “Tiểu Anh Tư của ta, Hoàng cữu cữu và cha con chỉ đang hợp sức diễn một vở kịch cho thiên hạ xem thôi. Con cứ yên tâm, Trẫm mãi mãi là chỗ dựa vững chắc nhất của gia tộc con. Những kẻ dám chèn ép, ức hiếp con, sau này chúng ta sẽ từ từ tính sổ với từng kẻ một!”
+`
+  },{
+    id: 1286,
+    title: "Ba Điều Kiện Đắt Giá Của Con Dâu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/c23c1284f66d62dbb907a31daa1e1cca.jpg",
+    link: "ngontinh/ba-dieu-kien-dat-gia-cua-con-dau.html",
+    type: "ngontinh",
+    desc: `Cô con dâu tương lai vừa đặt chân vào nhà tôi lần đầu tiên đã đưa ra ngay ba quy tắc.
+
+Thứ nhất, sau khi hai đứa đính hôn xong, toàn bộ thẻ ngân hàng trong nhà phải được giao hết cho cô ta nắm giữ.
+
+Thứ hai, tiền sinh hoạt của vợ chồng tôi sẽ do cô ta phát theo từng tháng, còn số tiền nhiều hay ít hoàn toàn tùy vào thái độ và cách cư xử của chúng tôi.
+
+Thứ ba, bữa nào cũng phải chuẩn bị tối thiểu năm món mặn cùng một món canh, đặc biệt là trong vòng một tuần thì tuyệt đối không được nấu trùng món.
+
+Cô ta còn tuyên bố rõ ràng rằng, chỉ khi gia đình tôi đồng ý trọn vẹn cả ba điều kiện ấy, cô ta mới chấp nhận kết hôn với con trai tôi.
+
+Con trai tôi nắm chặt tay tôi, giọng van nài khẩn thiết: “Mẹ, con theo đuổi cô ấy suốt năm năm trời rồi. Ngoài cô ấy ra, cả đời này con không muốn cưới ai khác nữa đâu.”
+
+Tôi ngỡ ngàng rụt tay về, hỏi lại: “Ai là mẹ cậu? Anh nhận nhầm người rồi phải không?”
+`
+  },{
+    id: 1287,
+    title: "Động Phàm Tâm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e748d86f763b3c3beeacdd3d47aed043.jpg",
+    link: "dammy/dong-pham-tam.html",
+    type: "dammy",
+    desc: `Kinh thành đồn rằng Thái tử gia Kỷ Nam Tiêu là một “Phật tử thanh tâm quả dục”, không gần nữ sắc mà cũng chẳng màng nam sắc.
+
+Ngày ngày hắn nhốt mình trong thiền phòng, ăn chay niệm kinh, như thể muốn siêu thoát khỏi trần thế.
+
+Điều đó khiến cả nhà họ Kỷ lo đến phát điên.
+
+Lão gia nhà họ Kỷ thậm chí còn tuyên bố một câu chấn động bốn phương: “Bất kể nam hay nữ, ai khiến được cháu ta động phàm tâm mà hoàn tục, ta tặng ngay 5% cổ phần Kỷ thị.”
+
+Ba tôi nghe xong thì lòng rạo rực.
+
+Bà cố tám mươi tám tuổi của tôi lập tức ra tay.
+
+Tối hôm đó, bà cụ cùng chị gái tôi liên thủ trói tôi chặt như cái bánh ú, rồi “chuyển phát nhanh” thẳng lên giường Kỷ Nam Tiêu.
+
+Tôi bò lết như con giòi, u ám xoắn vặn, khó khăn lắm mới lết được đến gần cửa.
+
+Đúng lúc ấy, một đôi giày vải màu nhạt xuất hiện ngay trước mắt tôi.
+
+Tôi ngẩng đầu, đối diện với gương mặt thanh lãnh như trăng rằm của Kỷ Nam Tiêu.
+
+Mồ hôi lạnh túa ra, tôi ngập ngừng: “Hi... Nếu tôi nói tôi mộng du đi ngang qua, anh có tin không?”
+
+Hắn cúi xuống, ngón tay kẹp lấy cằm tôi, chân mày hơi nhíu lại.
+
+Ngay lúc tôi tưởng bão tố sắp ập đến, hắn lại nhẹ giọng hỏi: “Thí chủ, cậu có tin vào tình yêu sét đánh không?”
+
+Tôi bàng hoàng: “…Hả?!”
+`
+  },{
+    id: 1288,
+    title: "Trở Thành Phó Quan Binh Bộ Sau Khi Bị Vương Gia Hưu Bỏ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/a29d10c7020496236d47597acaf39b7a.jpg",
+    link: "cotrang/tro-thanh-pho-quan-binh-bo-sau-khi-bi-vuong-gia-huu-bo.html",
+    type: "cotrang",
+    desc: `Cả kinh thành ai cũng biết Tam Vương gia ghét bỏ vị thê tử của hắn đến mức nào.
+
+Chỉ riêng ta là chẳng hay biết gì. Mãi đến một ngày kia, đầu óc bỗng chốc tỉnh táo hẳn ra, ta mới giật mình nhận ra sự chán ghét hắn dành cho ta vừa rõ ràng, vừa tàn nhẫn đến nhường nào.
+`
+  },{
+    id: 1289,
+    title: "Ánh Nắng Chiếu Rọi Đường Đi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/b6e8d1f0d8642891d5d09fbdfc983591.jpg",
+    link: "ngontinh/anh-nang-chieu-roi-duong-di.html",
+    type: "ngontinh",
+    desc: `Chuyện ôm nhầm con vốn chỉ thấy trên phim ảnh, ai ngờ lại rơi đúng vào đầu tôi.
+
+Lúc cha mẹ ruột dẫn theo cô con gái bị ôm nhầm tìm đến, tôi đang cầm gậy đứng trong ngõ hẻm, phì phèo thuốc lá giữa đám côn đồ.
+
+Cảnh tượng ấy làm họ sững người. Gần như theo bản năng, họ chắn ngay trước mặt cô gái có vẻ ngoài yếu đuối, ngoan hiền kia.
+`
+  },{
+    id: 1290,
+    title: "Bạn Cùng Phòng Là Giả Thiếu Gia Giả Nghèo",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/b93d98eddbfc29b21b7342918d4e29f5.jpg",
+    link: "dammy/ban-cung-phong-la-gia-thieu-gia-gia-ngheo.html",
+    type: "dammy",
+    desc: `Ngày đầu tiên bước chân vào đại học, tôi nghe phong phanh rằng sinh hoạt phí mỗi tháng của bạn cùng phòng chỉ vỏn vẹn tám trăm tệ.
+
+Thấy tội nghiệp, tôi hết lòng quan tâm, chăm chút cho cậu từng li từng tí.
+
+Thậm chí, tôi còn nhận lời đóng giả làm bạn trai để cậu đem ra xin gia đình chu cấp thêm.
+
+Cuối cùng, bố mẹ cậu cũng gật đầu cho thêm hai trăm.
+
+Về sau tôi mới ngã ngửa ra rằng, đơn vị tính phía sau những con số ấy lại là nghìn.
+
+Đến lúc mọi chuyện vỡ lở, Tạ Cảnh Hành giữ chặt lấy cổ tay tôi, ép sát người tới gần: “Cậu từng hứa sẽ chăm sóc tôi cả đời mà.”
+
+Vẻ cố chấp hằn sâu trong đáy mắt cậu khiến sống lưng tôi lạnh toát.`
+  },{
+    id: 1291,
+    title: "Chủ Tử Của Ta Là Một Yêu Quái",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/4edbad5eb4dc896f5b64e7f9dd62fa3c.jpg",
+    link: "cotrang/chu-tu-cua-ta-la-mot-yeu-quai.html",
+    type: "cotrang",
+    desc: `Cha ta gả ta cho một lão thái giám, đổi lấy một đấu gạo cùng hai lạng thịt heo. Đêm tân hôn, lão nhìn ta rồi nhíu mày, chê ta nhỏ bé gầy yếu quá.
+
+Lão nào biết, ta mới có tám tuổi.`
   },
 
 
