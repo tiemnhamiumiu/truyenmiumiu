@@ -26549,6 +26549,60 @@ Vẻ cố chấp hằn sâu trong đáy mắt cậu khiến sống lưng tôi l�
     desc: `Cha ta gả ta cho một lão thái giám, đổi lấy một đấu gạo cùng hai lạng thịt heo. Đêm tân hôn, lão nhìn ta rồi nhíu mày, chê ta nhỏ bé gầy yếu quá.
 
 Lão nào biết, ta mới có tám tuổi.`
+  },{
+    id: 1292,
+    title: "Thủy Triều Rút Xuống",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/31144046eef71e4d2ec493c36e415371.jpg",
+    link: "ngontinh/thuy-trieu-rut-xuong.html",
+    type: "ngontinh",
+    desc: `Để trả thù cô em gái cùng cha khác mẹ, tôi chủ động tiếp cận Trang Dục, chàng trai mà cô ta đã thầm thương trộm nhớ suốt bao năm.
+
+Đợi đến khi anh nếm đủ vị ngọt của tình yêu, tôi dứt khoát buông lời chia tay, lạnh lùng không chút do dự.
+
+Nhiều năm sau, tôi tình cờ thấy Trang Dục xuất hiện trên truyền hình, trong một buổi phỏng vấn.
+
+“Nghe nói hồi còn đi học, luật sư Trang từng có một mối tình khắc cốt ghi tâm, có lúc còn định bỏ dở việc học vì cô gái ấy?”
+
+Trang Dục chỉ nhếch môi cười nhạt: “Ngày đó trẻ người non dạ, chưa hiểu chuyện đời.”
+
+Vậy mà đến lúc bất ngờ gặp lại tôi, anh đã ép tôi vào góc tường, tay siết chặt tờ hồ sơ cấp cứu ghi lại lần tôi uống thuốc ngủ quá liều.
+
+Vẻ điềm tĩnh thường ngày của anh biến mất hoàn toàn, anh gằn từng chữ: “Cô Lâm, chuyện này rốt cuộc là thế nào?”
+
+Ánh mắt tôi lướt qua chiếc nhẫn sáng loáng trên ngón áp út của anh, tôi khẽ cười nhạt rồi đáp lại: “Ngày đó trẻ người non dạ, chưa hiểu chuyện đời.”
+`
+  },{
+    id: 1293,
+    title: "Bảy Năm Yêu Thầm Của Ảnh Đế Lạnh Lùng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/cb9dc3fc8f2351642a70b7bf196115cc.jpg",
+    link: "dammy/bay-nam-yeu-tham-cua-anh-de-lanh-lung.html",
+    type: "dammy",
+    desc: `Nửa đêm, ảnh đế Tạ Yến Chi bất ngờ chia sẻ một mục từ khóa: 【Làm sao để người thầm mến cho mình một danh phận?】.
+
+Chỉ sau vài phút, máy chủ Weibo đã sập hoàn toàn.
+
+Phải biết rằng suốt hơn mười năm ra mắt, Tạ Yến Chi chưa từng vướng phải bất kỳ tin đồn tình ái nào. Chẳng lẽ ảnh đế vốn lạnh lùng, cấm dục bao năm cuối cùng cũng đã biết rung động?
+
+Giữa lúc công chúng còn đang xôn xao đoán xem đối tượng thầm mến của Tạ Yến Chi là ai, một tiểu hoa đán nổi tiếng liền đăng tải dòng trạng thái mới trên Weibo: 【Nếu một ngày nào đó tôi hẹn hò, mọi người có còn ủng hộ tôi không?】.
+
+Nhìn Tạ Yến Chi đang càng lúc càng cuồng nhiệt lột đồ trên người mình, tôi lên tiếng: “Ai cho phép anh tự ý chia sẻ bài viết lên Weibo như thế?”
+
+Tạ Yến Chi đáp lại bằng vẻ mặt đầy lý lẽ: “Anh đã thầm thương em suốt bảy năm trời, nếu còn không được cho danh phận, người hâm mộ sẽ tưởng anh thích đàn ông mất.”
+
+Tôi liếc xéo Tạ Yến Chi: “Vốn dĩ anh là như vậy thật mà!”`
+  },{
+    id: 1294,
+    title: "Cẩm Sắt Tình Sầu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/ee335a515c28400444e2dbb5c0b100ef.jpg",
+    link: "cotrang/cam-sat-tinh-sau.html",
+    type: "cotrang",
+    desc: `Ta thay tỷ tỷ bước lên kiệu hoa, gả cho vị Vương gia nhàn tản kia.
+
+“Lễ thành! Đưa vào động phòng!”
+
+Đêm tân hôn của người khác thì nến hoa rực rỡ, tình chàng ý thiếp nồng đượm.
+
+Còn đêm tân hôn của ta, lại là cùng tân lang vui vẻ ngồi ăn khuya.`
   },
 
 
