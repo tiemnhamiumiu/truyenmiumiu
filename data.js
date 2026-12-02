@@ -26603,6 +26603,98 @@ Tôi liếc xéo Tạ Yến Chi: “Vốn dĩ anh là như vậy thật mà!”`
 Đêm tân hôn của người khác thì nến hoa rực rỡ, tình chàng ý thiếp nồng đượm.
 
 Còn đêm tân hôn của ta, lại là cùng tân lang vui vẻ ngồi ăn khuya.`
+  },{
+    id: 1295,
+    title: "Đứa Trẻ Bị Ruồng Bỏ Và Người Dì Nhỏ Đến Từ Tương Lai",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/af2d31f5a5f133691687e96b2f3ebace.jpg",
+    link: "ngontinh/dua-tre-bi-ruong-bo-va-nguoi-di-nho-den-tu-tuong-lai.html",
+    type: "ngontinh",
+    desc: `Năm tôi chín tuổi, bố mẹ bán tôi đi với giá một nghìn năm trăm tệ.
+
+Người bỏ tiền mua tôi chẳng phải lão góa vợ nào, cũng không phải gã ngốc ế vợ cần người nâng khăn sửa túi. Đó là một phụ nữ trẻ, chân đi giày cao gót, mặt đeo chiếc kính râm bản to.
+
+Cô tự nhận là dì nhỏ của tôi. Thiên hạ xung quanh ai cũng cười cô điên rồ, dại dột, vì một cô gái chưa từng lấy chồng mà lại đi nhận con người khác về nuôi.
+
+Nhưng chỉ mình tôi biết sự thật: “dì nhỏ” không phải đang nuôi một đứa cháu gái. Cô đang tự tay nuôi lại chính mình.
+`
+  },{
+    id: 1296,
+    title: "Thiếu Gia Giả Sợ Bị Bỏ Rơi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/fc3ca7e4fbd4b43fd984d1957e863ba9.jpg",
+    link: "dammy/thieu-gia-gia-so-bi-bo-roi.html",
+    type: "dammy",
+    desc: `Sau khi đứa em trai ruột được đón về nhà, cậu ấm giả liền tuyên bố mình sắp hắc hóa thành phản diện.
+
+Tôi bất lực gõ cửa phòng: “Này ông tổ, tự dưng lại nổi hứng hắc hóa làm gì thế?”
+
+Bên trong vang lên tiếng gào khóc nức nở: “Vì em là hàng giả! Mọi người sẽ chẳng còn thương em nữa!”
+
+Tôi bê khay thức ăn trên tay, nhỏ giọng dỗ dành: “Ăn cơm xong rồi hắc hóa tiếp có được không? Mẹ hầm canh cho em, bố trộn salad, thằng út cũng mới đi mua đồ ngọt về rồi.”
+
+Cánh cửa hé mở một khe nhỏ, để lộ gương mặt đỏ bừng vì khóc: “Thế còn anh? Anh định làm gì?”
+
+Chớp lấy thời cơ, tôi lách ngay vào phòng, cúi đầu đặt một nụ hôn khẽ lên khóe mắt đỏ hoe của cậu: “Là em.”
+
+“Em không biết anh đã nhịn bao lâu rồi đâu, cậu em trai à.”`
+  },{
+    id: 1297,
+    title: "Cướp Lại Con Gái Từ Tay Chủ Mẫu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/d4922be710ac3ea2a20820b53325418d.jpg",
+    link: "cotrang/cuop-lai-con-gai-tu-tay-chu-mau.html",
+    type: "cotrang",
+    desc: `Con gái ta vừa mới chào đời đã bị Lục lão phu nhân của phủ Vĩnh Xương hầu cướp đi mất.
+
+Chẳng có lý do gì khác, chỉ vì ta là Hoa khôi nương tử nổi danh một thời thành Vĩnh Ninh, là người thiếp nuôi bên ngoài của thế tử gia phủ Vĩnh Xương hầu.
+
+Ta là kỹ nữ dơ bẩn thấp hèn, không có tư cách nuôi dưỡng tiểu thư cao quý của Vĩnh Xương hầu phủ.
+
+Cho dù nàng là con gái do ta sinh ra.`
+  },{
+    id: 1298,
+    title: "Bài Học Yêu Đương Của Kẻ Phản Diện",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/cfa0594862387ef800633b6bcf4644d7.jpg",
+    link: "ngontinh/bai-hoc-yeu-duong-cua-ke-phan-dien.html",
+    type: "ngontinh",
+    desc: `Ảnh Tống Kỳ ôm hôn một cô gái khác bị tung lên mạng, vậy mà anh ta chẳng buồn giải thích với tôi cho ra hồn một câu.
+
+“Anh vào quán bar cũng chỉ để vui chút thôi, em đừng nghĩ nhiều quá. Mấy chuyện kiểu này anh thật sự không tránh được, em hiểu mà.”
+
+Nghe câu trả lời ấy, tôi chán nản vô cùng. Chán đến mức từ đó về sau, tôi không còn muốn nhắc lại những chuyện tai tiếng của anh ta thêm một lần nào nữa.
+
+Phải đến khi chuyện anh ta lén lút qua lại với cô đàn em khóa dưới bị phanh phui, anh ta mới cuống cuồng cả lên. Lúc ấy, anh ta mới chủ động gọi điện để phân trần với tôi.
+
+Chỉ có điều, đúng vào lúc cuộc gọi được nối máy, tôi lại đang ngoan ngoãn ngồi trên đùi anh trai của chính anh ta.
+
+Người đàn ông ấy khẽ nâng cằm tôi lên, trên môi là nụ cười đầy vẻ nuông chiều.
+
+“Nó tìm em vào lúc này, là muốn anh tiễn nó một đoạn luôn sao?”
+
+Đầu dây bên kia, Tống Kỳ lập tức nổ tung. Anh ta gầm lên, giận dữ đến mức giọng lạc đi: “Mẹ kiếp, em đang ở với đứa nào đấy?!”
+
+Nói sao nhỉ...
+
+Thì là anh trai của anh đó...`
+  },{
+    id: 1299,
+    title: "Bạn Cùng Phòng Thẳng Nam Bắt Tôi Mặc Váy",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/0a89f4050d024bf05f7d5f217baaa680.jpg",
+    link: "dammy/ban-cung-phong-thang-nam-bat-toi-mac-vay.html",
+    type: "dammy",
+    desc: `Bạn cùng phòng cứ nhất quyết bắt tôi mặc váy.
+
+Từ lâu tôi đã nghe đồn ký túc xá nam ở các trường đại học phía Bắc khá thoáng. Thế nhưng tôi chẳng ngờ, mới chân ướt chân ráo đến ngày đầu tiên, cậu bạn có vẻ ngoài dữ dằn nhất phòng đã thốt ra một câu động trời: “Lâu rồi tôi không làm đàn ông.”
+`
+  },{
+    id: 1230,
+    title: "Trăng Sáng Đợi Người Về",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/538e8cde57d3a53ab3b534dd9403afca.jpg",
+    link: "cotrang/trang-sang-doi-nguoi-ve.html",
+    type: "cotrang",
+    desc: `Thái tử hối hận vì đã định hôn ước với ta, bởi người hắn muốn rước về phủ hóa ra lại là tỷ tỷ của ta.
+
+Tỷ tỷ dịu dàng lau nước mắt cho ta, nhẹ giọng hỏi: “Thái tử này không ngoan, hay là chúng ta đổi sang Thái tử khác, được không?”
+
+Ta ngoan ngoãn nép vào lòng tỷ tỷ, lí nhí đáp: “Vậy tỷ tỷ quyết định đi.”`
   },
 
 
