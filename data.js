@@ -26685,7 +26685,7 @@ Thì là anh trai của anh đó...`
 Từ lâu tôi đã nghe đồn ký túc xá nam ở các trường đại học phía Bắc khá thoáng. Thế nhưng tôi chẳng ngờ, mới chân ướt chân ráo đến ngày đầu tiên, cậu bạn có vẻ ngoài dữ dằn nhất phòng đã thốt ra một câu động trời: “Lâu rồi tôi không làm đàn ông.”
 `
   },{
-    id: 1230,
+    id: 1300,
     title: "Trăng Sáng Đợi Người Về",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/538e8cde57d3a53ab3b534dd9403afca.jpg",
     link: "cotrang/trang-sang-doi-nguoi-ve.html",
