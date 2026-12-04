@@ -26695,6 +26695,219 @@ Từ lâu tôi đã nghe đồn ký túc xá nam ở các trường đại học
 Tỷ tỷ dịu dàng lau nước mắt cho ta, nhẹ giọng hỏi: “Thái tử này không ngoan, hay là chúng ta đổi sang Thái tử khác, được không?”
 
 Ta ngoan ngoãn nép vào lòng tỷ tỷ, lí nhí đáp: “Vậy tỷ tỷ quyết định đi.”`
+  },{
+    id: 1301,
+    title: "Đàn Ông Dễ Thay Đổi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e000ede3891dc6fc56e4348ba4658a64.jpg",
+    link: "ngontinh/dan-ong-de-thay-doi.html",
+    type: "ngontinh",
+    desc: `Từ sau khi tôi sinh con, chồng tôi tin chắc rằng đã nắm tôi gọn trong lòng bàn tay, thái độ với tôi vì thế cứ lạnh nhạt dần theo từng ngày.
+
+Chỉ vì tôi từ chối đi ăn tối cùng đám bạn của anh ta, anh ta đã giơ tay tát tôi ngay giữa chốn đông người. Anh ta còn mắng tôi là thứ làm màu, bảo tôi cần được chữa cái bệnh công chúa.
+
+Nhưng rồi anh ta sẽ sớm nhận ra, một khi rời khỏi tôi, anh ta chẳng bằng một cái rắm.`
+  },{
+    id: 1302,
+    title: "Bạn Đồng Hành Ấm Giường Của Thiếu Gia Bỏ Trốn Rồi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/71c5f5f7ba61dfcf47cda0ebcddb4554.jpg",
+    link: "dammy/ban-dong-hanh-am-giuong-cua-thieu-gia-bo-tron-roi.html",
+    type: "dammy",
+    desc: `Thân phận của tôi là bạn đồng hành bên cạnh thiếu gia. Bên ngoài ai nấy đều tấm tắc khen tôi tuổi còn nhỏ đã có chí tự lập, sớm biết kiếm tiền.
+
+Nghe những lời đó, mặt tôi chỉ biết đỏ bừng, nào dám thú nhận rằng mình là kiểu bạn đồng hành “ba ấm”: ấm chăn, ấm lưỡi, ấm cả thân thể.
+
+Đến năm thiếu gia thương tôi nhất, tôi lại lẳng lặng cầm tiền rồi cao chạy xa bay.
+
+Người đàn ông vốn luôn điềm tĩnh ấy lập tức mất hết kiểm soát, phát điên lùng sục tôi khắp nơi. Tìm thấy tôi rồi, anh hết hôn lại cắn, quấn lấy tôi chẳng chịu buông.
+
+Giữa cơn choáng váng, tôi chỉ biết cất giọng cầu xin. Bên tai lại vang lên chất giọng khàn đặc của thiếu gia: “Nhìn vào gương xem anh đang làm gì em đi? Đứng không vững nữa rồi à bảo bối, để anh bế nhé?”
+`
+  },{
+    id: 1303,
+    title: "Trả Lại Mắt Sáng Cho Chiến Thần",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/148b813de2a2bb9b81f749d2295063c0.jpg",
+    link: "cotrang/tra-lai-mat-sang-cho-chien-than.html",
+    type: "cotrang",
+    desc: `Ta xuyên vào một cuốn truyện tiên hiệp, hóa thành kẻ qua đường vô danh tiểu tốt. Hệ thống lại bắt ta phải đi công lược nam phụ của nguyên tác là Tần Lạc Trần, vị chiến thần lạnh lùng nổi tiếng si tình, từng khiến bao độc giả rơi lệ.
+
+Soi mình trong gương, ta chỉ thấy một dung mạo bình thường, chẳng có điểm nào nổi bật.
+
+Ta chán nản nói: “Thôi đi, ai thích công lược thì tự mà làm, ta không có hứng thú.”
+
+Người khác xuyên sách, nếu không có nhan sắc nghiêng nước nghiêng thành thì cũng tài năng xuất chúng, ít nhất cũng sẵn lòng ái mộ của đối tượng công lược. Còn ta chẳng có lấy một ưu thế nào, lấy gì mà tranh với nữ chính?
+
+Ta vốn chỉ định sống ẩn dật nơi núi rừng, đợi đến ngày hết hạn thì bị xóa sổ cũng đành. Nào ngờ một hôm, hệ thống lại ném thẳng nam phụ tới trước cửa nhà ta.
+
+Nó lắc đầu bất mãn, phân bua: “Chẳng phải ngươi chỉ sợ hắn chê mình xấu thôi sao? Để ta làm cho mắt hắn mù đi là xong chuyện chứ gì.”
+
+Ta nghẹn lời: “…”
+
+Cứ thế, ngày ngày ta chăm sóc vết thương cho hắn, sớm tối kề bên, chẳng hề thấy đôi mắt mù lòa kia gây bất tiện gì. Những đêm mưa gió sấm chớp, hắn lại lần mò lên giường, ôm chặt lấy ta đang run rẩy vì sợ.
+
+Ta đành phải thừa nhận, trong lòng mình đã sớm có bóng hình hắn.
+
+Thế nhưng một ngày kia, vị nữ chính tuyệt sắc ấy tìm đến tận nơi. Chỉ thoáng nhìn, ta đã hiểu vì sao hắn luôn khắc khoải nhớ nàng đến vậy, bởi dung mạo nàng quả thực quá đỗi xinh đẹp.
+
+Mắt nàng đỏ hoe, giọng nghẹn ngào đến mức người nghe cũng thấy chua xót: “Sư huynh, theo muội về nhà đi.”
+`
+  },{
+    id: 1304,
+    title: "Bạch Nguyệt Quang Cứu Rỗi Nữ Chính",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/a886aab7f803deb859a7992c159f68ac.jpg",
+    link: "ngontinh/bach-nguyet-quang-cuu-roi-nu-chinh.html",
+    type: "ngontinh",
+    desc: `Trong một cuốn tiểu thuyết tổng tài bá đạo, tôi là mối tình đầu, là bạch nguyệt quang của nam chính.
+
+Sự kiểm soát ngột ngạt của nam chính khiến tôi không chịu đựng nổi nữa, nên tôi dứt khoát nói lời chia tay, rồi lên đường sang Mỹ du học.
+
+Để tôi phải ôm hận trong lòng, anh ta lập tức đi tìm một cô gái có phong cách hoàn toàn đối lập với tôi và bắt đầu yêu đương.
+
+Từ những tấm ảnh ôm ấp mặn nồng cho đến cả ảnh riêng tư trên giường, tất cả đều được chuyển đến tay tôi với sự ngầm cho phép của anh ta.
+
+Tôi vừa về đến nước thì anh ta đã cố tình sắp đặt để tôi tận mắt thấy cảnh anh ta tình tứ với nữ chính, rồi thản nhiên buông lời khiêu khích: “Mùi vị của cô ta vốn đã tuyệt hơn em rất nhiều.”
+
+Tôi bình tĩnh cởi áo khoác của mình, choàng lên người nữ chính đang mặc bộ đồ khá hở hang để che chắn cho cô ấy, rồi ngẩng lên nhìn thẳng vào anh ta.
+
+“Anh chỉ có mấy thủ đoạn hạ lưu thế này thôi à?”
+
+Tôi đứng đối diện Thương Lục Châu, vẻ mặt bình thản.
+
+“Thẩm Phù, em định quyến rũ tôi đấy à?”
+
+“Vậy thì thử đi, làm cho tôi vui lên xem nào.”
+
+Đến lúc này tôi mới thật sự bật cười, một tiếng cười lạnh đến thấu xương.
+
+“Chim thì bé tí mà lúc nào cũng khoác lác to miệng.”
+
+Sắc mặt anh ta lập tức đổi khác, cứng đờ lại trông vô cùng khó coi.
+
+Mắng xong một tràng dõng dạc, đủ cả tri thức lẫn lập luận sắc bén, tôi dẫn nữ chính quay người rời đi.`
+  },{
+    id: 1305,
+    title: "Kẻ Thù Vượt Ngàn Dặm Tới Phá Đám Xem Mắt",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/5034bdef3d1f57a51dbf544bbf634740.jpg",
+    link: "dammy/ke-thu-vuot-ngan-dam-toi-pha-dam-xem-mat.html",
+    type: "dammy",
+    desc: `Đúng ngày lễ Tình nhân, kẻ thù không đội trời chung của tôi bất ngờ gửi tới một phong bì đỏ trị giá 5.200 tệ.
+
+Tôi nhắn lại: [Phát rồ à?]
+
+[Hôm nay không rảnh cãi nhau, đang đi xem mắt đây.]
+
+Nào ngờ tối hôm đó, Lục Dã đã vượt quãng đường xa nghìn dặm xông thẳng tới nhà tôi, ánh mắt âm u nhìn chằm chằm: “Xem mắt cái gì? Không phải cậu từng nói thích tôi sao?”
+
+Tôi bật cười thành tiếng: “Nói thích chỉ để chọc tức cậu thôi, tôi là trai thẳng chính hiệu! Không đẩy thuyền gì hết, xin phép từ chối khéo nhé~”
+
+Yết hầu Lục Dã khẽ lăn nhẹ, hắn bất ngờ cúi người siết chặt cổ tay tôi, giọng nói trầm khàn vang lên: “Ừ, không đẩy thuyền. Đẩy em.”
+`
+  },{
+    id: 1306,
+    title: "Mây Trôi Đâu Biết Lối Về",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/67574ea3cec564764df67ff998bb5c3b.jpg",
+    link: "cotrang/may-troi-dau-biet-loi-ve.html",
+    type: "cotrang",
+    desc: `Ngày ta cận kề cái chết, Thành An đã gom góp, vay mượn được một lượng bạc để chuộc ta về làm thê tử.
+
+Căn nhà dột nát của hắn không còn nổi một hạt gạo, trên lưng lại còn gánh thêm mấy thang thuốc nợ. Dù vậy, hắn vẫn một mực kiên quyết giữ lấy cái mạng mong manh này của ta.
+
+Về sau, ta khẽ nói với hắn: “Nếu chàng không chê ta từng phải làm thông phòng cho kẻ khác, ta nguyện cùng chàng gắn bó đến trọn đời.”
+
+Thành An gật đầu thật mạnh: “Đã hứa rồi nhé, trọn đời bên nhau.”`
+  },{
+    id: 1307,
+    title: "Nửa Đêm Gửi Nhầm Ảnh Giường Cho Người Yêu Cũ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/6636a16748e69e3f8db1c7e817cdd705.jpg",
+    link: "ngontinh/nua-dem-gui-nham-anh-giuong-cho-nguoi-yeu-cu.html",
+    type: "ngontinh",
+    desc: `Tôi vốn định nhắn rủ cô bạn thân sang ngủ chung, ai ngờ tay trượt một cái, tin nhắn lại bay thẳng tới ảnh đế Chu Đình Việt, cũng chính là người yêu cũ của tôi.
+
+[Cưng ơi, sang chơi không? Giường của bé vừa rộng vừa êm nè.]
+
+Đầu dây bên kia phản hồi gần như tức khắc, không chậm trễ một giây.
+
+[?]
+
+[Em nhắn nhầm hay cố ý đấy? Thẩm Duẫn Khanh, em lại định giở trò gì nữa hả!]
+
+[Chẳng phải ngày trước chính em đòi chia tay à? Giờ lại quay sang thả thính tôi, em thấy vui lắm sao?]
+
+[Sao nào? Bạn trai hiện giờ chẳng đoái hoài tới em nên em mới nhớ đến tôi chứ gì?]
+
+[Buồn cười thật, em tưởng gửi thứ này cho tôi thì tôi sẽ lại phấn khích đến mất ngủ cả đêm như trước chắc?]
+
+[Em đừng mơ hão nữa, tôi không sa bẫy em đâu! Hừ, chỉ có chó mới muốn quay lại.]
+
+Đã ba tiếng đồng hồ trôi qua.
+
+[Gì vậy trời, gã đàn ông chết tiệt này bị bệnh chắc? Dám phớt lờ em luôn à.]
+
+[Em... đã gửi tin này cho tôi, vậy có nghĩa là... tôi vẫn còn cơ hội đúng không?]
+
+[Đúng như người ta nói, yêu thầm vốn là trận chiến hỗn loạn của riêng một người.]
+
+[Để tôi theo đuổi em lại nhé? Đồng ý quay lại thì gõ 1.]
+
+Năm tiếng sau, gã ngốc ấy tự trả lời tin nhắn của chính mình.
+
+[11111, gâu gâu, từ giờ phút này anh chính là cún cưng của vợ!]
+
+[Vợ ơi vợ ơi, cún con biết lỗi rồi hu hu hu, cún con không sống nổi nếu thiếu vợ.]
+
+[Anh không dám cứng miệng nữa đâu, vợ yêu ngó anh một chút thôi mà hu hu hu hu.]
+
+[Vợ ơi, cún con đau lòng tan nát, xin vợ rủ lòng thương!!]
+
+Sáng hôm sau, bảng tìm kiếm nóng nổ tung.
+
+Toàn mạng xã hội đều biết chuyện vị ảnh đế lừng danh đã thức trắng đêm, kêu gọi hàng triệu người hâm mộ bày kế để anh ta theo đuổi lại vợ cũ.`
+  },{
+    id: 1308,
+    title: "Trà Xanh Trọng Sinh Khắc Tên Định Mệnh Trên Đài Xét Xử Ký Ức",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/60d5044bab82fde28b43179e3e9531d1.jpg",
+    link: "dammy/tra-xanh-trong-sinh-khac-ten-dinh-menh-tren-dai-xet-xu-ky-uc.html",
+    type: "dammy",
+    desc: `Tôi vốn là một “trà xanh” điển hình trong cuốn tiểu thuyết mang mô típ “truy thê hỏa táng tràng”.
+
+Sau khi nhân vật chính thụ hồi sinh trở lại kiếp này, anh ta đã vạch trần toàn bộ những mưu hèn kế bẩn mà tôi từng thực hiện. Để đẩy tôi vào đường cùng, đến mức thân bại danh liệt, anh ta không ngần ngại công khai trọn vẹn ký ức của chính mình ngay trước tòa xét xử.
+
+Thế là chỉ trong một khoảnh khắc ngắn ngủi, từ một kẻ được vạn người mê mẫn, tôi lập tức biến thành cái gai trong mắt thiên hạ, bị vạn người căm ghét.
+
+Giữa vô vàn lời chửi rủa vang dội khắp không gian dư luận, tôi bị người ta áp giải lên đài xét xử.
+
+Tuy nhiên, điều anh ta chẳng hề ngờ tới là ngay sau khi ký ức của tôi được trình chiếu công khai, những cư dân mạng vừa mới một giây trước còn chửi mắng thậm tệ, sang giây tiếp theo đã đồng loạt nín thinh, chìm vào sự lặng ngắt đầy kinh ngạc.
+
+[Tại sao cậu ấy đã dốc hết nỗ lực đến mức ấy rồi mà cuộc đời nhận lại vẫn thảm hại như vậy?]
+
+[Đừng tiếp tục chiếu cho tôi xem mấy thứ này nữa, tôi thực sự đồng cảm với cậu ấy rồi, đồng cảm tới mức thấy đau lòng vô cùng đây này!]
+
+[Cậu ấy có dùng chút thủ đoạn thì đã làm sao chứ? Chơi đùa với đám người thuộc tầng lớp thượng đẳng kia một tẹo thì ảnh hưởng tới ai?]
+
+Tôi chẳng buồn phủ nhận sự xấu xa, dã tâm cùng tính cách ích kỷ của bản thân.
+
+Thế nhưng cho dù tôi có như vậy đi chăng nữa, trên đời này vẫn luôn có vô số người sẵn lòng trao trọn tình yêu cho tôi.
+`
+  },{
+    id: 1309,
+    title: "Trốn Cung Nhặt Được Quân Vương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e09cf37d13c9bda76250c6da202b7a0e.jpg",
+    link: "cotrang/tron-cung-nhat-duoc-quan-vuong.html",
+    type: "cotrang",
+    desc: `Để không phải vào cung làm phi, ta giả bệnh rồi trốn vào nơi núi sâu rừng già.
+
+Trong những ngày ở ẩn, ta tình cờ cứu được một nam nhân đang thoi thóp bên bờ vực cái chết. Để báo ơn cứu mạng, hắn tự nguyện ở lại bên ta, việc nặng nhọc nào cũng gánh vác mà không một lời kêu ca.
+
+Thế nhưng gần đây, hắn cứ đi từ sáng sớm đến tối mịt mới về, hỏi gì cũng chỉ đáp lấp lửng, nói nửa chừng rồi thôi.
+
+Muốn biết rõ rốt cuộc chuyện gì đang xảy ra, ta lén đi theo hắn ra ngoài. Không ngờ lại thấy một nam nhân khác quỳ rạp dưới đất, cung kính gọi hắn là “Hoàng thượng”.
+
+Đường núi gập ghềnh, ta lỡ giẫm lên vạt váy của chính mình.
+
+Đang chực ngã ngửa xuống mương thì có một cánh tay rắn chắc kịp thời vòng qua, ôm lấy eo ta.
+
+Ngoảnh đầu lại, người ấy đang nhìn ta mà cười rạng rỡ.
+
+“Hoàng hậu của trẫm đây là muốn trốn đi đâu?”`
   },
 
 
