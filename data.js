@@ -26908,6 +26908,70 @@ Muốn biết rõ rốt cuộc chuyện gì đang xảy ra, ta lén đi theo h�
 Ngoảnh đầu lại, người ấy đang nhìn ta mà cười rạng rỡ.
 
 “Hoàng hậu của trẫm đây là muốn trốn đi đâu?”`
+  },{
+    id: 1310,
+    title: "Cô Gái Nhà Quê Đỗ Thủ Khoa Toàn Tỉnh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    link: "ngontinh/co-gai-nha-que-do-thu-khoa-toan-tinh.html",
+    type: "ngontinh",
+    desc: `Để trả thù cô em gái cùng cha khác mẹ, tôi chủ động tiếp cận Trang Dục, chàng trai mà cô ta đã thầm thương trộm nhớ suốt bao năm.
+
+Đợi đến khi anh nếm đủ vị ngọt của tình yêu, tôi dứt khoát buông lời chia tay, lạnh lùng không chút do dự.
+
+Nhiều năm sau, tôi tình cờ thấy Trang Dục xuất hiện trên truyền hình, trong một buổi phỏng vấn.
+
+“Nghe nói hồi còn đi học, luật sư Trang từng có một mối tình khắc cốt ghi tâm, có lúc còn định bỏ dở việc học vì cô gái ấy?”
+
+Trang Dục chỉ nhếch môi cười nhạt: “Ngày đó trẻ người non dạ, chưa hiểu chuyện đời.”
+
+Vậy mà đến lúc bất ngờ gặp lại tôi, anh đã ép tôi vào góc tường, tay siết chặt tờ hồ sơ cấp cứu ghi lại lần tôi uống thuốc ngủ quá liều.
+
+Vẻ điềm tĩnh thường ngày của anh biến mất hoàn toàn, anh gằn từng chữ: “Cô Lâm, chuyện này rốt cuộc là thế nào?”
+
+Ánh mắt tôi lướt qua chiếc nhẫn sáng loáng trên ngón áp út của anh, tôi khẽ cười nhạt rồi đáp lại: “Ngày đó trẻ người non dạ, chưa hiểu chuyện đời.”
+`
+  },{
+    id: 1311,
+    title: "Bị Hủy Hôn Tôi Trở Thành Kim Chủ Của Thượng Tá",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    link: "dammy/bi-huy-hon-toi-tro-thanh-kim-chu-cua-thuong-ta.html",
+    type: "dammy",
+    desc: `Mẹ nhắn tin báo tôi bị hủy hôn, lý do là tôi chỉ là một Beta.
+
+Hả? Tôi làm Beta đâu phải chuyện ngày một ngày hai, sao trước giờ chẳng ai nhắc tới?
+
+Hôm đó, tôi xách một túi đào đứng chắn ngay cổng quân bộ, chặn đường anh trai của vị hôn phu cũ: “Anh có quản chuyện này không?”
+
+Đối phương ngơ ngác nhìn tôi: “Quản cái gì?”
+
+Tôi nghiến răng, nén cục tức trong cổ họng: “Ngày xưa nhà các anh hứa chỉ cần tôi thi đỗ trường quân sự là sẽ tặng cả nhà máy dược làm quà đính hôn. Giờ thằng em anh lật lọng hủy hôn, bố mẹ anh cũng trốn biệt tăm, tôi chỉ còn cách tìm anh tính sổ.”
+
+“Được, tôi quản. Nhà máy dược có thể sang tên cho em, nhưng em phải đồng ý ba điều kiện của tôi.”
+
+“Nói đi.” Tôi cũng muốn xem anh ta đưa ra được yêu sách kinh thiên động địa gì.
+
+“Thứ nhất, đổi nguyện vọng sang hệ Chế tạo Cơ giáp. Thứ hai, phải đứng nhất toàn khóa rồi vào Trung tâm Chế tạo Cơ giáp của quân bộ. Thứ ba, gả cho tôi.”
+
+Tôi: Hả???
+
+Túi đào trên tay rơi bộp xuống đất, những quả đào lăn lóc khắp mặt đường.`
+  },{
+    id: 1312,
+    title: "Đặt Trước Phò Mã Từ Năm Bốn Tuổi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    link: "cotrang/dat-truoc-pho-ma-tu-nam-bon-tuoi.html",
+    type: "cotrang",
+    desc: `Ngày ca ca của ta lên ngôi hoàng đế, trong triều không ai là không bất an.
+
+Từ một hoàng tử lớn lên chốn lãnh cung mà bước lên được ngôi cửu ngũ chí tôn, mấy ai ngờ huynh ấy lại cứng rắn đến thế. Vì muốn nắm chặt binh quyền, huynh ấy còn nhẫn tâm đẩy cả thanh mai trúc mã của mình ra làm quân cờ liên hôn.
+
+Người đời đều bảo, đúng là kẻ vô tình bạc nghĩa.
+
+Nhưng chỉ có ta biết, ta và huynh ấy đều là người xuyên không đến nơi này.
+
+Ta chịu bước vào ván cờ ấy, là vì nam nhân ta nhắm tới có thân phận vô cùng đặc biệt. Hơn nữa, trong lòng hắn đã sẵn có bóng hình khác, hoàn toàn không để ta vào mắt.
+
+Cho nên, ta đành phải dùng chút thủ đoạn.`
   },
 
 
