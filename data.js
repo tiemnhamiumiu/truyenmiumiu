@@ -26911,7 +26911,7 @@ Ngoảnh đầu lại, người ấy đang nhìn ta mà cười rạng rỡ.
   },{
     id: 1310,
     title: "Cô Gái Nhà Quê Đỗ Thủ Khoa Toàn Tỉnh",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e000ede3891dc6fc56e4348ba4658a64.jpg",
     link: "ngontinh/co-gai-nha-que-do-thu-khoa-toan-tinh.html",
     type: "ngontinh",
     desc: `Để trả thù cô em gái cùng cha khác mẹ, tôi chủ động tiếp cận Trang Dục, chàng trai mà cô ta đã thầm thương trộm nhớ suốt bao năm.
@@ -26933,7 +26933,7 @@ Vẻ điềm tĩnh thường ngày của anh biến mất hoàn toàn, anh gằn
   },{
     id: 1311,
     title: "Bị Hủy Hôn Tôi Trở Thành Kim Chủ Của Thượng Tá",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/71c5f5f7ba61dfcf47cda0ebcddb4554.jpg",
     link: "dammy/bi-huy-hon-toi-tro-thanh-kim-chu-cua-thuong-ta.html",
     type: "dammy",
     desc: `Mẹ nhắn tin báo tôi bị hủy hôn, lý do là tôi chỉ là một Beta.
@@ -26958,7 +26958,7 @@ Túi đào trên tay rơi bộp xuống đất, những quả đào lăn lóc kh
   },{
     id: 1312,
     title: "Đặt Trước Phò Mã Từ Năm Bốn Tuổi",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/148b813de2a2bb9b81f749d2295063c0.jpg",
     link: "cotrang/dat-truoc-pho-ma-tu-nam-bon-tuoi.html",
     type: "cotrang",
     desc: `Ngày ca ca của ta lên ngôi hoàng đế, trong triều không ai là không bất an.
@@ -26972,6 +26972,121 @@ Nhưng chỉ có ta biết, ta và huynh ấy đều là người xuyên không 
 Ta chịu bước vào ván cờ ấy, là vì nam nhân ta nhắm tới có thân phận vô cùng đặc biệt. Hơn nữa, trong lòng hắn đã sẵn có bóng hình khác, hoàn toàn không để ta vào mắt.
 
 Cho nên, ta đành phải dùng chút thủ đoạn.`
+  },{
+    id: 1313,
+    title: "Thiên Kim Thật Không Làm Kẻ Thế Thân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/a886aab7f803deb859a7992c159f68ac.jpg",
+    link: "ngontinh/thien-kim-that-khong-lam-ke-the-than.html",
+    type: "ngontinh",
+    desc: `Tôi chính là thiên kim thật của gia tộc này.
+
+Ở kiếp trước, ngay sau ngày được đón về nhà, tôi và cô thiên kim giả cùng rơi vào tay bọn buôn người.
+
+Chúng gọi điện cho bố mẹ và anh trai tôi để đòi tiền chuộc.
+
+Khi ấy, anh trai lo lắng đến mức hạ giọng dỗ dành cô thiên kim giả: “Em cứ yên tâm, anh nhất định sẽ cứu em ra ngay!”
+
+Đến khi cô ta đã được giải cứu bình an, bọn bắt cóc gọi tiếp để đòi tiền, thì anh lại cười nhạo, chẳng chút xót thương: “Mới về nhà đã gây ra họa lớn thế này, số tiền chuộc ấy tuyệt đối không thể giao. Nhượng bộ một lần, lũ ngoài kia sẽ càng được thể lấn tới, báo cảnh sát đi thôi!”
+
+Thế là tôi chết trong một căn kho tối tăm, dưới tay những kẻ ác.
+
+Lần nữa mở mắt, tôi đã quay về đúng lúc bọn buôn người tìm đến trước mặt mình.
+
+“Cô bé, cháu có biết cậu bé trong bức ảnh này không?”
+
+Kiếp trước, tôi ngây ngô đáp rằng đó là anh trai mình, và phải trả giá bằng cả chuỗi ngày bị đày đọa.
+
+Kiếp này, tôi mỉm cười thật ngọt: “Dì ơi, anh ấy đang ở đằng kia kìa, dì mau qua tìm anh ấy đi ạ.”
+`
+  },{
+    id: 1314,
+    title: "Thiếu Gia Bệnh Kiều Là Của Riêng Tôi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/5034bdef3d1f57a51dbf544bbf634740.jpg",
+    link: "dammy/thieu-gia-benh-kieu-la-cua-rieng-toi.html",
+    type: "dammy",
+    desc: `Tôi lớn lên bên cạnh cậu chủ từ thuở nhỏ, chẳng khác gì thanh mai trúc mã.
+
+Để phòng lúc tôi không chịu nổi, cậu ấy từng đặt riêng cho tôi một mật khẩu an toàn, chỉ cần thốt ra là cậu ấy sẽ lập tức dừng lại.
+
+Thế nhưng tối hôm dự tiệc họp lớp, vì quá chén nên tôi đã về trễ mất nửa tiếng.
+
+Dẫu tôi có gào lên đến khàn đặc cả cổ họng, cậu chủ vẫn mặc kệ.
+
+Cậu ấy đưa ngón tay khẽ lau đi giọt nước mắt nơi đuôi mắt tôi, giọng nói lạnh băng: “An Thành, em không ngoan.”
+`
+  },{
+    id: 1315,
+    title: "Ba Ngàn Lượng Bạc",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/67574ea3cec564764df67ff998bb5c3b.jpg",
+    link: "cotrang/ba-ngan-luong-bac.html",
+    type: "cotrang",
+    desc: `Thế tử gia Yến Nghiễn có hai chuyện trong quá khứ chẳng lấy gì làm vẻ vang.
+
+Thứ nhất, hắn từng làm nhạc sư chốn phong trần suốt một thời gian dài.
+
+Thứ hai, hồi còn làm nhạc sư ở thanh lâu, từng có một cô nương non dại, chẳng biết trời cao đất rộng là gì, nung nấu ý định chuộc thân cho hắn.
+
+Cô nương non dại năm ấy, chính là ta.
+
+Có một điều Yến Nghiễn chưa từng biết: ta thực sự đã dốc lòng tích đủ ba ngàn lượng bạc để đến chuộc hắn.
+
+Tiếc rằng khi ấy, hắn đã không còn cần đến ta nữa.
+
+Rốt cuộc, ba ngàn lượng bạc ấy, ta mang đi chuộc một nam nhân khác.
+`
+  },{
+    id: 1316,
+    title: "Anh Em Kết Nghĩa Của Bố",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/6636a16748e69e3f8db1c7e817cdd705.jpg",
+    link: "ngontinh/anh-em-ket-nghia-cua-bo.html",
+    type: "ngontinh",
+    desc: `Tôi đang tranh thủ cày game trong nhà vệ sinh thì sếp nhắn tin, bảo tôi chạy đi mua gấp cho anh ấy một chiếc áo thun.
+
+Đầu óc tôi lúc ấy còn u mê vì mấy thứ nội dung linh tinh đọc trên mạng, nên hai chữ áo thun lọt vào tai liền biến thành bao cao su.
+
+Mười phút sau, tôi hùng hổ ôm hộp bao cao su xông thẳng vào văn phòng, vừa hay đụng mặt anh sếp đang cởi trần.
+
+Anh sếp ngơ ngác nhìn tôi, vẻ mặt đầy dấu chấm hỏi, rồi gắt lên: “Tôi bảo em đi mua áo thun, em mua cái thứ quỷ quái gì về đây thế này?”
+
+Tôi đành ngượng ngùng nhận lỗi: “Xin lỗi anh, tại đầu óc em đen tối quá, nhìn cái gì cũng thấy ra màu đen.”
+`
+  },{
+    id: 1316,
+    title: "Vợ Chồng Gương Vỡ Lại Lành Nhờ Vụ Tai Nạn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/60d5044bab82fde28b43179e3e9531d1.jpg",
+    link: "dammy/vo-chong-guong-vo-lai-lanh-nho-vu-tai-nan.html",
+    type: "dammy",
+    desc: `Đúng vào ngày đầu tiên của thời gian chờ ly hôn, Alpha nhà tôi vừa bước chân ra khỏi nhà đã bị xe tông đến mất trí nhớ.
+
+Chử Nam Đình một mực khẳng định phải ôm hôn thân mật mới giúp khôi phục ký ức. Trớ trêu thay, cuộc hôn nhân này năm xưa vốn dĩ là tôi cưỡng ép mà có.
+
+“Anh chắc chứ?”
+
+Thấy Chử Nam Đình không tin, tôi liền mở đoạn video cũ cho anh xem.
+
+Chử Nam Đình chăm chú nhìn màn hình, rồi chỉ vào kẻ đang bị trói gần đó: “Còn cái người đứng cạnh xem trò vui kia là trà xanh chết tiệt nào vậy?”
+
+Tôi cạn lời đáp: “Bạch nguyệt quang của anh đấy.”`
+  },{
+    id: 1317,
+    title: "Đôi Mắt Thấu Vận Mệnh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e09cf37d13c9bda76250c6da202b7a0e.jpg",
+    link: "cotrang/doi-mat-thau-van-menh.html",
+    type: "cotrang",
+    desc: `Từ khi chào đời, ta đã mang một đôi mắt khác người, có thể nhìn thấu cả quá khứ lẫn tương lai của người đối diện.
+
+Thuở nhỏ ta lớn lên trong Hầu phủ với thân phận kẻ hầu người hạ, nhưng lại được Hầu gia quý mến mà nhận làm nghĩa nữ. Đến tiểu thư cũng đối đãi với ta thân thiết như tỷ muội ruột thịt.
+
+Hôm tiểu thư ném tú cầu kén rể, nàng còn phân vân nên quay sang hỏi ý ta. Ta khuyên nàng chọn chàng thư sinh đang lúc sa cơ lỡ vận kia.
+
+Nào ngờ nàng nghe xong liền nổi giận, ngay trước mặt bao người giáng cho ta một cái tát sưng mặt. Rồi nàng dứt khoát chọn vị công tử xuất thân danh gia vọng tộc, người mà Hầu gia vốn đã nhắm sẵn cho ta.
+
+Hóa ra bấy lâu nay nàng chưa từng thật lòng quý ta. Nàng chỉ một mực cho rằng mối hôn sự Hầu gia sắp đặt cho ta mới là lựa chọn tốt nhất.
+
+Nàng nào hay, ta đã nhìn thấy quá khứ mục nát ẩn sau vẻ ngoài nho nhã của vị công tử ấy.
+
+Càng không ngờ rằng, ta cũng đã thấy tương lai của nàng sẽ mãi mãi chìm trong bóng tối mịt mùng.
+`
   },
 
 
