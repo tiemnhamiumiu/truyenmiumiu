@@ -27087,6 +27087,168 @@ Nàng nào hay, ta đã nhìn thấy quá khứ mục nát ẩn sau vẻ ngoài 
 
 Càng không ngờ rằng, ta cũng đã thấy tương lai của nàng sẽ mãi mãi chìm trong bóng tối mịt mùng.
 `
+  },{
+    id: 1319,
+    title: "Cùng Nhau Đi Tới Ngày Mai",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/cung-nhau-di-toi-ngay-mai.jpg",
+    link: "ngontinh/cung-nhau-di-toi-ngay-mai.html",
+    type: "ngontinh",
+    desc: `Tôi là thiên kim nhà họ Tô.
+
+Năm tôi mười ba tuổi, người bảo mẫu bất ngờ nói ra rằng tôi mới chính là con gái ruột của bà ta, chẳng qua bị tráo đổi từ nhỏ mà thôi. Chưa dừng ở đó, bà ta còn đòi tôi phải đưa tiền để nuôi hai mẹ con bà ta cùng người anh trai ruột của tôi.
+
+Tôi im lặng nhìn bà ta một lúc, rồi quay lưng đi tố cáo toàn bộ chuyện này.
+`
+  },{
+    id: 1320,
+    title: "Vượt Quá Giới Hạn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/vuot-qua-gioi-han.jpg",
+    link: "dammy/vuot-qua-gioi-han.html",
+    type: "dammy",
+    desc: `Vệ sĩ của tôi từng lăn lộn trong giới lính đánh thuê.
+
+Mạnh mẽ, tàn nhẫn, kiệm lời, và chưa bao giờ làm điều gì vượt quá phận sự.
+
+Hắn giống hệt một con chó rất biết điều, bảo gì nghe nấy.
+
+Cũng nhờ vậy mà một Omega như tôi mới có thể an tâm giữ một Alpha như hắn bên người.
+
+Tôi chỉ giao cho hắn duy nhất một quy tắc: “Ở bên tôi, nửa bước cũng không được rời.”
+
+Thế nhưng đêm hôm ấy, con chó ngoan ngoãn này lại bất ngờ quay sang cắn chủ.
+
+Chiếc vòng chống cắn bị hắn dùng tay giật đứt ngay tại chỗ.
+
+“Thiếu gia, mệnh lệnh của ngài là…”
+
+“Không được rời xa tôi dù chỉ một tấc, phải vậy không?”`
+  },{
+    id: 1321,
+    title: "Đích Nữ Trọng Sinh Cùng Vương Gia Trả Thù Kẻ Phản Bội",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/dich-nu-trong-sinh-cung-vuong-gia-tra-thu-ke-phan-boi.jpg",
+    link: "cotrang/dich-nu-trong-sinh-cung-vuong-gia-tra-thu-ke-phan-boi.html",
+    type: "cotrang",
+    desc: `Đêm tân hôn, thứ muội của ta tự nguyện leo lên giường, một lòng muốn làm thiếp cho phu quân của ta.
+
+Ta chẳng hề nao núng, ngược lại, vị phu quân mà ta kỳ công chọn lựa lại là người luống cuống hơn cả.
+
+Y giơ chân đá thứ muội một cú, quát lên: “Ngươi ư? Ngay cả chó cũng chẳng thèm!”
+
+Đến khi nhìn thấy ta, y lại rưng rưng nước mắt, mếu máo gọi: “Nương tử, ta sợ quá...”
+`
+  },{
+    id: 1322,
+    title: "Đưa Chồng Giả Chết Vào Lò Thiêu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/dua-chong-gia-chet-vao-lo-thieu.jpg",
+    link: "ngontinh/dua-chong-gia-chet-vao-lo-thieu.html",
+    type: "ngontinh",
+    desc: `Chồng tôi mắc ung thư gan giai đoạn cuối. Vì sợ liên lụy đến vợ, anh ta đã quẫn trí nhảy sông tự vẫn.
+
+Giữa lúc nguy cấp ấy, dù chẳng hề biết bơi, tôi vẫn liều mình lao xuống dòng nước với hy vọng cứu được anh ta.
+
+Để khơi dậy ý chí sống cho chồng, tôi cuống quýt hét lên rằng mình vừa trúng giải độc đắc vé số.
+
+Ngờ đâu gã đàn ông ấy lập tức trở mặt. Hắn vừa giả vờ giãy giụa, vừa ra sức dìm tôi xuống đáy sông.
+
+Thi thể tôi còn chưa kịp nguội lạnh, hắn đã cuỗm sạch tiền của tôi, rồi đưa mối tình đầu ra nước ngoài định cư.
+
+Hóa ra từ đầu đến cuối, tất cả chỉ là một màn giả chết do chính hắn dựng lên, với mục đích duy nhất là rũ bỏ tôi.
+
+Đến khi mở mắt ra thêm một lần nữa, tôi mới nhận ra mình đã quay trở về đúng cái ngày chồng nhảy sông tự vẫn.
+
+Anh ta mê giả chết đến vậy sao?
+
+Thế thì kiếp này, chính tay tôi sẽ đưa anh ta xuống thẳng địa ngục!
+`
+  },{
+    id: 1323,
+    title: "Giáo Sư Bùi Cũng Muốn Bị Trói",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/giao-su-bui-cung-muon-bi-troi.jpg",
+    link: "dammy/giao-su-bui-cung-muon-bi-troi.html",
+    type: "dammy",
+    desc: `Tôi là một đại ca giang hồ.
+
+Vì muốn ngủ với người anh rể xinh đẹp mới bị vợ bỏ, suốt sáu năm trời tôi phải đóng vai một gã thợ sửa xe hiền lành, chất phác trước mặt anh. Ban ngày lễ phép gọi anh rể, ban đêm lại lén lút “hôn” anh.
+
+Rồi đến một ngày không nhịn được nữa, tôi trói chặt anh rể lên giường ngay giữa thanh thiên bạch nhật: “Giáo sư Bùi đã từng thử đàn ông chưa?”
+
+“Thử rồi.”`
+  },{
+    id: 1324,
+    title: "Mang Thai Con Của Sơn Tặc Tú Tài Nghèo Dành Cả Đời Che Chở",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/mang-thai-con-cua-son-tac-tu-tai-ngheo-danh-ca-doi-che-cho.jpg",
+    link: "cotrang/mang-thai-con-cua-son-tac-tu-tai-ngheo-danh-ca-doi-che-cho.html",
+    type: "cotrang",
+    desc: `Giữa đường lên chùa lễ Phật, mẫu thân ta gặp phải tai họa, bị kẻ xấu cưỡng ép mà đánh mất sự trong sạch.
+
+Tin ấy truyền về phủ, người nhà họ Đổng cho rằng bà đã làm mất hết thể diện gia tộc, bèn vội vàng gả bà cho một chàng tú tài nghèo.
+
+Chẳng ai ngờ, ngay trong đêm động phòng hoa chúc, mẫu thân lại nôn nghén.
+
+Lúc ấy, bà đã sẵn lòng chịu cảnh bị vị tú tài kia đuổi thẳng ra khỏi cửa.
+
+Nào ngờ, người nam nhân ấy chỉ dịu dàng ôm bà vào lòng, nhỏ giọng dỗ dành: “Đừng sợ, chuyện này không phải lỗi của nàng. Nàng mới là người bị hại.”
+
+Về sau, mẫu thân ta trở thành phu nhân Trạng Nguyên, còn ta cũng có một người cha đỗ Trạng Nguyên.
+`
+  },{
+    id: 1325,
+    title: "Chồng Giả Chết, Tôi Đưa Anh Đi Hỏa Táng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/chong-gia-chet-toi-dua-anh-di-hoa-tang.jpg",
+    link: "ngontinh/chong-gia-chet-toi-dua-anh-di-hoa-tang.html",
+    type: "ngontinh",
+    desc: `Tôi xuyên vào một cuốn tiểu thuyết, và trở thành nữ chính của câu chuyện xoay quanh chủ đề “người mẹ vĩ đại”. Chồng trên danh nghĩa của tôi dựng màn giả chết, bỏ lại cho tôi một bà mẹ chồng già yếu, một đứa con nhỏ và cả núi nợ.
+
+Nguyên chủ vốn là người phụ nữ lương thiện, kiên nhẫn gánh hết mọi việc trong nhà, vừa nuôi con khôn lớn vừa chăm bà mẹ chồng bị đột quỵ. Cuối cùng, vì làm lụng quá sức, cô ấy mắc bệnh suy tim nặng, rồi chết trong uất ức khi đứa con trai nuôi nhẫn tâm rút ống thở để chiếm tài sản.
+
+Nhưng tôi hoàn toàn không phải kiểu người biết cam chịu như nguyên chủ, nên sẽ chẳng để mọi chuyện cứ thế diễn ra theo đúng nguyên tác.
+
+Việc đầu tiên tôi làm ngay khi vừa tỉnh táo lại là nhấc điện thoại lên, gọi cho nhà hỏa táng.
+
+Lúc bà mẹ chồng tỉnh dậy sau cơn mê man, câu đầu tiên bà ta hỏi là con trai mình đã được đưa về quê an táng chưa.
+
+Tôi bình thản vỗ nhẹ lên chiếc bình tro cốt đang ôm trong tay: “Mẹ à, việc gì phải bày vẽ phiền phức thế. Bên nhà hỏa táng đang có đợt giảm giá, nên con đưa con trai mẹ đi thiêu luôn rồi.”
+`
+  },{
+    id: 1326,
+    title: "Sói Nhỏ Trấn Giữ Chợ Đêm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/soi-nho-tran-giu-cho-dem.jpg",
+    link: "dammy/soi-nho-tran-giu-cho-dem.html",
+    type: "dammy",
+    desc: `Giản Thần là bạn trai cũ của tôi. Hắn mang dáng vẻ của một cậu em trai sói con vừa hung dữ vừa mãnh liệt, khiến chuyện tình của hai đứa từng nồng cháy đến cực điểm.
+
+Thế nhưng ngay khi tôi vừa tốt nghiệp đại học, Giản Thần đột ngột nói lời chia tay, rồi biến mất tăm hơi trước khi tôi kịp định thần.
+
+Ba năm ròng rã tìm kiếm, cuối cùng tôi cũng gặp lại hắn giữa khu chợ đêm sầm uất bậc nhất Lâm Thị, khi hắn đang hì hụi lắc chảo.
+
+Bắt gặp ánh mắt của tôi, đồng tử hắn chỉ khẽ dao động một nhịp rồi nhanh chóng trở lại vẻ bình thản: “Cậu muốn bánh xào hay mì xào?”
+
+“Tôi muốn cả ông chủ, có bán không?”`
+  },{
+    id: 1327,
+    title: "Mẫu Thân Ta Là Nữ Tướng Quân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/mau-than-ta-la-nu-tuong-quan.jpg",
+    link: "cotrang/mau-than-ta-la-nu-tuong-quan.html",
+    type: "cotrang",
+    desc: `Năm ta lên năm, mẫu thân tuyên bố muốn hòa ly với phụ thân.
+
+Ngọn nguồn của chuyện này là việc phụ thân đòi nâng thiếp thất lên làm bình thê.
+
+“Á Âm về với ta đã hai năm, nàng ấy hiểu chuyện, biết lễ nghĩa, lại chu đáo. Ta cho nàng làm bình thê thì có gì sai? Ngươi là chủ mẫu mà lòng dạ lại hẹp hòi đến vậy sao!”
+
+Nghe xong, mẫu thân quay người tiến cung gặp Thánh Thượng, xin một đạo thánh chỉ hòa ly.
+
+Phụ thân vì thế giận không nguôi, đi đâu cũng rêu rao bôi nhọ thanh danh của mẫu thân, còn lớn tiếng khẳng định: “Lục Vân Tiêu vốn không thể rời xa ta. Các người cứ chờ xem, sớm muộn gì nàng cũng phải quay về bên ta.”
+
+Nhưng ông ta đã hoàn toàn đoán sai.
+
+Rời khỏi ông ta, mẫu thân như chim sổ lồng bay vào bầu trời rộng, sống những ngày tháng tự do tự tại.
+
+Về sau, chính phụ thân phải quỳ rạp dưới đất, nước mắt đầm đìa, van xin mẫu thân đổi ý.
+
+Mẫu thân chỉ nhếch môi cười nhạt, mũi trường thương lạnh lẽo trong tay nàng chĩa thẳng vào cổ ông ta.
+
+“Còn không mau cút đi, coi chừng cái mạng nhỏ của ngươi.”`
   },
 
 

@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sói Nhỏ Trấn Giữ Chợ Đêm</title>
+
+  <link rel="stylesheet" href="../codetruyen/style.css">
+<link rel="icon" type="image/png" href="../codetruyen/icon.jpg">
+</head>
+
+<body>
+<header class="menu">
+  <a href="../index.html">Trang chủ</a>
+  <a href="../ngontinh.html">Ngôn tình</a>
+  <a href="../dammy.html">Đam mỹ</a>
+    <a href="../cotrang.html">Cổ trang</a>
+  <a href="https://tiemnhamiumiu.neocities.org/" id="xoiThitLink">Xôi Thịt</a>
+</header>
+
+<div class="topbar">
+  Sói Nhỏ Trấn Giữ Chợ Đêm
+</div>
+<div class="container">
+<div id="lockedContent">
+
+<div class="audio-card" id="audioCard" data-audio="https://ia601909.us.archive.org/17/items/tiemnhamiumiu_dammy/soi-nho-tran-giu-cho-dem.mp3" data-marker="15:08" data-marker-label="15:08">
+
+<div class="audio-header">
+<div class="audio-icon">🎧</div>
+<div class="audio-title">
+<div class="audio-name">Sói Nhỏ Trấn Giữ Chợ Đêm</div>
+<div class="audio-subtitle">Nghe truyện bằng audio</div>
+</div>
+</div>
+
+<div id="storyAudio" aria-hidden="true">
+<div id="youtubePlayer"></div>
+</div>
+
+<div class="audio-progress-wrap">
+<div id="audioTimeBubble" class="audio-time-bubble">15:08</div>
+<input id="audioProgress" class="audio-progress" type="range" min="0" max="1" value="0" step="0.1">
+</div>
+
+<div class="audio-time">
+<span id="currentTime">00:00</span>
+<span id="duration">00:00</span>
+</div>
+
+<div class="audio-main-controls">
+<button id="back10Btn" class="audio-control-btn" type="button">↶ <span>10s</span></button>
+<button id="playPauseBtn" class="audio-play" type="button">▶</button>
+<button id="forward10Btn" class="audio-control-btn" type="button"><span>10s</span> ↷</button>
+</div>
+
+<div class="audio-speed">
+<span class="speed-title">Tốc độ</span>
+<button class="speed-btn active" data-speed="1" type="button">1x</button>
+<button class="speed-btn" data-speed="1.25" type="button">1.25x</button>
+<button class="speed-btn" data-speed="1.5" type="button">1.5x</button>
+<button class="speed-btn" data-speed="2" type="button">2x</button>
+</div>
+
+
+<!-- =========================
+     THẺ NHẠC NỀN
+========================= -->
+
+<div class="background-music">
+
+<button id="musicToggleBtn" class="music-toggle-btn" type="button">
+<span class="music-toggle-left">🎵 <span>Chọn Nhạc nền</span></span>
+
+<span id="musicArrow" class="music-arrow">▼</span>
+</button>
+
+<div id="musicPanel" class="music-panel" style="display:none;">
+
+<div class="music-panel-title">🎶 Chọn nhạc nền</div>
+
+<div id="musicList" class="music-list"></div>
+
+<div id="selectedMusic" class="selected-music">
+Chưa chọn nhạc nền
+</div>
+
+<div class="music-volume-row">
+<span class="music-volume-icon">🔊</span>
+
+<input id="musicVolume" class="music-volume" type="range" min="0" max="1" step="0.01" value="0.35">
+
+<span id="musicVolumeValue" class="music-volume-value">35%</span>
+</div>
+
+<div class="music-controls">
+<button id="musicPlayPauseBtn" class="music-control-btn" type="button" disabled>▶ Phát nhạc</button>
+
+<button id="musicUseBtn" class="music-control-btn music-use-btn" type="button" disabled>☑ Dùng nhạc nền</button>
+</div>
+
+</div>
+</div>
+
+<div class="audio-marker">
+<div class="marker-info">
+<div class="marker-icon">📍</div>
+<div>
+<div class="marker-title">Mốc nghe</div>
+<div class="marker-description">Nhấn để nghe từ đoạn được chia sẻ từ TikTok/Facebook</div>
+</div>
+</div>
+
+<button id="markerBtn" class="marker-btn" type="button">
+▶ <span id="markerTime">15:08</span>
+</button>
+</div>
+
+</div>
+
+<div id="facebook-read" class="facebook-read">
+<a href="#facebook-point" class="fb-btn">👉 Nhấn vào đây để đọc truyện tiếp nếu bạn từ Facebook sang</a>
+</div>
+<div id="story">Giản Thần là bạn trai cũ của tôi. Hắn mang dáng vẻ của một cậu em trai sói con vừa hung dữ vừa mãnh liệt, khiến chuyện tình của hai đứa từng nồng cháy đến cực điểm.
+
+Thế nhưng ngay khi tôi vừa tốt nghiệp đại học, Giản Thần đột ngột nói lời chia tay, rồi biến mất tăm hơi trước khi tôi kịp định thần.
+
+Ba năm ròng rã tìm kiếm, cuối cùng tôi cũng gặp lại hắn giữa khu chợ đêm sầm uất bậc nhất Lâm Thị, khi hắn đang hì hụi lắc chảo.
+
+Bắt gặp ánh mắt của tôi, đồng tử hắn chỉ khẽ dao động một nhịp rồi nhanh chóng trở lại vẻ bình thản: “Cậu muốn bánh xào hay mì xào?”
+
+“Tôi muốn cả ông chủ, có bán không?”
+
+-----
+
+Giản Thần lạnh nhạt buông gọn một chữ: “Biến.”
+
+Dưới ánh nhìn tò mò của đám thực khách xung quanh, tôi hơi ngượng, đành đưa tay gãi nhẹ sống mũi.
+
+“Có mua không? Không mua thì tránh sang một bên, buồn cười thật, chạy ra tận đây để tán tỉnh à?” Hắn gắt lên.
+
+Cô gái đứng xếp hàng ngay phía sau vốn đang say sưa quay phim Giản Thần, nghe vậy liền mím chặt môi, liếc tôi bằng ánh mắt đầy tức giận.
+
+Tôi vội lên tiếng gọi món: “Cho một phần bánh xào, khẩu vị của tôi anh biết rồi đấy.”
+
+Bàn tay đang lắc chảo của Giản Thần khựng lại trong giây lát: “Mười hai tệ, tự quét mã thanh toán đi.”
+
+Trả tiền xong, tôi tìm một chiếc bàn trống ngồi xuống, ánh mắt dán chặt vào bóng lưng tất bật trong chiếc xe đẩy chật hẹp.
+
+Động tác của hắn vô cùng thuần thục, một tay xóc chảo, tay kia thoăn thoắt chuẩn bị nguyên liệu. Giữa làn khói bếp nghi ngút, những đường cơ bắp rắn rỏi trên cánh tay hắn hiện lên rõ mồn một, khiến sống mũi tôi bỗng cay xè.
+
+“Bánh xào xong rồi.” Giản Thần hô lớn, ánh mắt lướt nhanh qua chỗ tôi.
+
+Tôi vội chạy tới bưng đồ ăn, nhưng vừa chạm tay vào chiếc đĩa dính đầy dầu mỡ, lông mày đã bất giác nhíu lại.
+
+Liếc thấy khóe môi Giản Thần khẽ nhếch lên, tôi vội giấu đi vẻ khó chịu, bưng đĩa quay về bàn ngồi xuống.
+
+Ngày trước, Giản Thần cũng thường tự tay làm bánh xào, chiều theo cái dạ dày ham đồ béo ngậy và đậm vị của tôi.
+
+Món bánh khi ấy được thái sợi mỏng tang, xào cùng cải thảo, giá đỗ, thanh cua, thêm hai thìa tương ớt rồi phủ một lớp trứng rán vàng ươm lên trên. Tất cả được bày biện cầu kỳ trên chiếc đĩa sứ tinh xảo, nhìn thôi đã thấy thèm.
+
+Tôi cầm đôi đũa dùng một lần, gạt qua gạt lại đĩa bánh đang bốc khói mà chẳng buồn gắp. Trong đĩa lẫn đầy sợi cà rốt và hành tây, toàn những thứ tôi ghét cay ghét đắng, bên dưới lại còn lót một lớp túi nilon trông đến là mất vệ sinh.
+
+Thế nhưng khi ngước lên nhìn bóng dáng đang cặm cụi đảo chảo đằng kia, lòng tôi lại nhói lên từng hồi. Tôi đành cắn răng gắp một miếng bỏ vào miệng.
+
+Mùi dầu ăn rẻ tiền xộc lên khiến tôi ngán đến tận cổ. Giữa đám thực khách đang xì xụp ăn ngon lành xung quanh, tôi lạc lõng chẳng khác nào một kẻ đang mang bệnh.
+
+Chẳng còn cách nào khác, tôi rút điện thoại ra lướt tạm vài tập tài liệu để giết thời gian.
+
+Mãi đến một giờ sáng, khu chợ đêm mới bắt đầu thưa thớt bóng người. Nguyên liệu trên xe của Giản Thần cũng vừa vặn bán hết, hắn liền bắt tay vào thu dọn.
+
+Bước ra khỏi xe hàng, hắn đi dọn bát đũa trên các bàn. Đến chỗ tôi, hắn trút thẳng cả đĩa bánh xào còn nguyên vẹn vào thùng rác, chẳng thèm liếc tôi lấy một cái, chỉ cúi nhìn phần thức ăn bị bỏ đi với vẻ tiếc nuối.
+
+“Rõ ràng anh biết tôi không ăn được cà rốt với hành tây mà.” Tôi lên tiếng, nửa như biện minh, nửa như trách hắn vô tâm.
+
+Giản Thần vẫn cúi gằm mặt lau bàn, giọng bình thản đến lạ: “Tôi quên rồi.”
+
+Một luồng chua xót pha lẫn giận dữ bỗng bùng lên trong lồng ngực tôi.
+
+Tôi lao tới túm chặt cánh tay hắn: “Giản Thần, có giỏi thì anh nhìn thẳng vào mắt tôi mà nói lại câu đó đi!”
+
+Giản Thần giật phắt tay ra rồi quay sang đối diện với tôi, đáy mắt lạnh lẽo như vừa trải qua một trận bão tuyết.
+
+“Cậu thích ăn gì, ghét ăn gì, tôi đều quên sạch từ lâu rồi.” Hắn đáp gọn.
+
+Trái tim tôi đột ngột lạnh toát, như vừa có một cơn gió đông thổi thốc qua. Phải rồi, hắn vốn là kẻ đã dứt áo ra đi không một lời từ biệt, suốt ba năm trời cắt đứt mọi liên lạc với tôi.
+
+Phản ứng phũ phàng này, đáng lẽ tôi phải lường trước từ sớm mới phải.
+
+“Không sao cả, tôi sẽ từ từ nhắc cho anh nhớ lại.” Tôi khẽ thở dài, cố nặn ra một nụ cười gượng gạo.
+
+Giản Thần coi như không nghe thấy, xoay lưng bước vào xe hàng tiếp tục thu dọn. Cởi bỏ chiếc tạp dề, hắn ngồi lên ghế lái rồi vặn mạnh tay ga, khiến chiếc xe cà tàng rên lên những tiếng kẽo kẹt nặng nề.
+
+“Đợi đã!” Tôi vội chạy tới chặn ngay trước đầu xe: “Tôi cất công lặn lội tới đây tìm anh, ở thành phố này tôi chẳng quen biết ai cả, anh nhẫn tâm bỏ mặc tôi lại đây thật sao?”
+
+“Ra khỏi cổng chợ đêm rồi rẽ phải, đi thẳng năm trăm mét là có khách sạn năm sao.” Giản Thần chẳng mảy may mềm lòng, lạnh lùng giục tôi tránh đường.
+
+Nỗi tủi thân xen lẫn đau lòng dâng lên cuồn cuộn, tôi cố nén thế nào thì hai mắt vẫn đỏ hoe.
+
+“Giản Thần, tôi đã tìm anh suốt ba năm trời, lẽ nào ngay cả một lời giải thích lý do chia tay từ chính miệng anh, tôi cũng không xứng đáng được nghe sao?” Tôi nghẹn ngào hỏi.
+
+Giản Thần không đáp, chỉ kéo tôi nhét thẳng vào thùng xe hàng rồi phóng về nhà hắn với tốc độ bốn mươi cây số một giờ.
+
+Tôi ngồi co ro trên chiếc ghế nhựa nhỏ bạc màu, trước mặt là đống xoong nồi bát đũa ngổn ngang. Mùi dầu mỡ nồng nặc quyện cùng đủ loại gia vị xộc thẳng vào mũi, khiến đầu óc tôi quay cuồng.
+
+Tôi vốn bị say xe, lúc này cơn buồn nôn cứ cuộn lên tận cổ họng. Hơn nửa tiếng đồng hồ trôi qua mà dài đằng đẵng như cả một thế kỷ.
+
+Xe vừa dừng bánh, tôi bật tung cửa lao ra ngoài, ôm chầm lấy cái cây tội nghiệp bên vệ đường mà nôn thốc nôn tháo.
+
+Giản Thần khóa xe xong, lẳng lặng bước tới đưa cho tôi một chai nước suối mà không nói nửa lời.
+
+Hắn sải bước đi trước, thân hình cao lớn khiến con hẻm nhỏ vốn đã bị các công trình lấn chiếm càng thêm chật chội và ngột ngạt.
+
+Tôi bước theo sau, ngượng ngùng giải thích: “Tôi chỉ thấy hơi mệt trong người thôi, không phải chê xe của anh đâu.”
+
+Giản Thần vẫn giữ nguyên sự im lặng.
+
+Chẳng biết nói thêm gì nữa, tôi đành lặng lẽ lẽo đẽo theo chân hắn vào sâu bên trong.
+
+Hắn đẩy cánh cổng cũ kỹ vốn chỉ có tác dụng làm cảnh, bước lên cầu thang tầng ba dưới ánh đèn cảm ứng chập chờn lúc sáng lúc tối.
+
+Tra chìa vào ổ khóa xoay nhẹ, Giản Thần còn phải dùng cả vai hích mạnh một cái thì cánh cửa phòng mới chịu mở.
+
+Đèn trong phòng vừa bật sáng, cảnh tượng hiện ra trước mắt khiến lồng ngực tôi thắt lại.
+
+Đó chỉ là một căn phòng đơn chật hẹp, vừa bước qua cửa đã thấy một tấm đệm trải thẳng dưới sàn. Bàn ghế lẫn tủ quần áo đều là đồ đi thuê rẻ tiền, gom hết lại chắc cũng chẳng đáng giá năm trăm tệ.
+
+Gian bếp nhỏ xíu bên tay phải chất kín nguyên liệu nấu nướng, chai lọ gia vị cùng đống xoong chảo. Dù nhận ra chủ nhân đã rất cố gắng giữ cho gọn gàng sạch sẽ, căn phòng cũ kỹ lâu năm vẫn thoang thoảng mùi ẩm mốc khó chịu.
+
+Nỗi chua xót dâng ngập trong tim, tôi chỉ muốn lao tới ôm chầm lấy Giản Thần ngay lập tức.
+
+Vừa xoay người lại, thấy hắn cũng vừa bước tới gần, tôi liền giang rộng hai tay ôm chặt lấy hắn.
+
+Hắn không đẩy tôi ra, cũng không từ chối vòng tay này.
+
+Tôi siết chặt tấm lưng rắn rỏi của hắn vào lòng, hệt như cách chúng tôi vẫn thường làm trong những tháng ngày yêu thương năm ấy.
+
+“Ngửi thấy gì không?” Giọng Giản Thần trầm thấp vang lên ngay trên đỉnh đầu tôi.
+
+Tôi ngẩng mặt lên, ngơ ngác: “Mùi gì cơ?”
+
+“Mùi trên người anh.” Hắn đáp.
+
+Tôi vô thức hít sâu một hơi.
+
+Giản Thần đưa tay nắm hai vai tôi, nhẹ nhàng đẩy ra: “Tuất Ý, ngày nào anh cũng tắm rửa, mỗi lần ngâm mình hơn một tiếng đồng hồ. Nhưng em cũng ngửi thấy rồi đấy, trên người anh vẫn ám đặc mùi dầu mỡ.”
+
+Hắn giơ tay chỉ một vòng quanh căn phòng chật hẹp: “Còn cả tất cả những thứ này nữa.”
+
+Khóe môi hắn khẽ nhếch lên thành một nụ cười, nhưng sâu trong đáy mắt chỉ toàn nỗi buồn khó tả: “Lý do chia tay này của anh, đã đủ sức thuyết phục chưa?”
+
+“Anh nghĩ tôi sẽ chê anh nghèo à?” Tôi chau mày hỏi ngược lại.
+
+“Đương nhiên là em không chê, vì bản thân em vốn chẳng thiếu tiền. Nhưng Tuất Ý à, một thằng như anh đây, căn bản không xứng với em.” Hắn nói.
+
+Tôi không nói thêm lời nào, lao tới hôn chặt lấy môi Giản Thần, chỉ muốn dùng cách này chặn đứng mọi suy nghĩ hỗn độn trong đầu hắn.
+
+Thế nhưng sức tôi vốn chẳng phải đối thủ của hắn, Giản Thần chỉ cần vài động tác dứt khoát đã gỡ tôi ra rồi đẩy mạnh một cái.
+
+Không kịp giữ thăng bằng, cả tấm lưng tôi đập thẳng vào bức tường phía sau.
+
+“Khụ khụ!” Lớp vữa trần nhà bong ra rơi lả tả, bụi bặm xộc vào mũi khiến tôi ho sặc sụa.
+
+“Sao nào? Lặn lội cả quãng đường xa xôi tới đây chỉ để tìm người làm tình thôi à? Anh giỏi đến mức khiến em suốt ba năm trời vẫn không thể quên được sao?” Chút mềm lòng vừa nhen nhóm trong mắt Giản Thần đã bị nụ hôn của tôi dập tắt, giờ ánh nhìn hắn dành cho tôi chỉ còn lại sự châm biếm lạnh lẽo.
+
+Đúng là đồ khốn kiếp, chuyên nhắm thẳng vào tim gan người ta mà đâm, nhát nào nhát nấy đều trúng chỗ hiểm.
+
+“Phải, tôi đúng là đến tìm người làm tình, cũng đúng là không thể quên được anh đấy.” Tôi lắc đầu phủi sạch lớp bụi vữa trên vai áo, bày ra bộ dạng bất cần, chẳng sợ trời chẳng sợ đất.
+
+Giản Thần nghiến chặt răng hàm, trừng mắt nhìn tôi mà không thốt nên lời.
+
+“Giản Thần, đồ khốn nạn, anh tưởng mình là ai chứ? Anh muốn chia tay là chia tay, phủi mông bỏ đi không một lời giải thích, bỏ mặc tôi suốt ba năm trời đến hồn vía cũng chưa hoàn lại được.” Tôi gắt lên.
+
+“Vì không có tiền.” Hắn cứng nhắc đáp.
+
+Trong khoảnh khắc, tôi chợt hiểu ra ẩn ý đằng sau câu nói ấy, bao nhiêu lời chửi rủa đang chực trào nơi cổ họng bỗng nghẹn ứ lại.
+
+Đồ khốn này, chẳng lẽ nếu có tiền thì hắn định đi phẫu thuật thẩm mỹ thật sao?
+
+Nghĩ tới đó, tôi tức đến mức chỉ muốn bật khóc. Tôi đưa hai tay che mặt, tựa lưng vào tường rồi từ từ trượt xuống, ngồi xổm dưới chân tường mà khóc nức nở.
+
+Tôi cứ thế tuôn nước mắt ròng ròng, tiếng nấc bật ra nghẹn ngào thảm thiết.
+
+“Tuất Ý, em...” Giọng Giản Thần cuối cùng cũng rối loạn.
+
+Trong lòng thầm đắc ý, tôi căn chỉnh góc mặt đẹp nhất, ngẩng khuôn mặt đẫm lệ lên, chớp đôi mắt ướt nhòe nhìn thẳng vào hắn.
+
+Tôi thấy rõ lớp băng lạnh lẽo trong đáy mắt Giản Thần đang vỡ vụn từng mảnh, để lộ sự hoảng loạn cùng nỗi xót xa không sao giấu nổi.
+
+Nước mắt ơi, hãy cứ tuôn trào thật nhiều đi nào.
+
+Hắn bước vội tới, cúi người kéo tôi đứng dậy: “Đệt, em đừng có khóc nữa, trông còn ra thể thống gì không.”
+
+Nghe vậy, tôi càng sụt sùi nức nở hơn.
+
+Màn kịch này tôi đã đứng trước gương tập ít nhất cả chục lần, từ cách khóc sao cho trông đáng thương nhất, đẹp mắt nhất đều được tính toán chuẩn xác đến từng milimet.
+
+Hôm nay nếu Giản Thần không chịu ôm tôi vào lòng dỗ dành, tôi thề sẽ đổi sang mang họ của hắn.
+
+Quả nhiên, Giản Thần căn bản không nỡ nhìn tôi rơi nước mắt.
+
+Nhớ hồi chuẩn bị cho đêm hội chào tân sinh viên năm ấy, vì bận chạy đôn chạy đáo lo việc mà tôi vô tình bị trẹo chân. Giản Thần liền gạt phăng đám đông đang vây quanh lo lắng sang một bên, cúi người cõng thốc tôi lên lưng.
+
+Hai bàn tay hắn giữ chặt đùi tôi, đôi chân dài như được lắp thêm động cơ, sải bước chạy thẳng một mạch tới phòng y tế của trường.
+
+Nằm trên tấm lưng rộng lớn của hắn, cơ thể tôi nhẹ bẫng như chiếc lông hồng. Trái tim như rơi vào một đống bông mềm, chỉ thấy ấm áp và dễ chịu vô cùng.
+
+Những giọt mồ hôi đọng trên tóc mai hắn lấp lánh dưới ánh đèn. Tôi như bị ma xui quỷ khiến, vứt sạch cả liêm sỉ, thè lưỡi liếm nhẹ mấy giọt mồ hôi ấy.
+
+Người đang chạy suýt nữa thì vấp ngã chổng vó, hai vành tai đỏ bừng, nhưng vẫn cố chạy tới phòng y tế rồi đặt phịch tôi xuống giường cấp cứu.
+
+Giản Thần chống tay thở hổn hển, trừng mắt nhìn tôi.
+
+Thấy vậy, tôi liền ra tay trước, ôm mặt bật khóc nức nở.
+
+“Ơ? Đàn anh... Em đã đánh anh đâu, anh đừng khóc nữa mà.” Hắn luống cuống lên tiếng.
+
+Tôi khóc chẳng qua là vì sợ bị ăn đòn, dù sao tôi cũng vốn là một tên lưu manh chính hiệu. Nhưng qua câu nói luống cuống của hắn, tôi đã chắc chắn một điều: cậu em khóa dưới này hoàn toàn có cửa trở thành bạn trai mình.
+
+Sau này khi chính thức yêu nhau, hắn đè tôi xuống giường trong căn nhà thuê gần trường, vụng về mà cuống quýt giải tỏa cơn khát khao tuổi trẻ.
+
+Thằng nhóc đang độ sung sức, chẳng biết tiết chế là gì, thành ra làm tôi bị rách đến chảy máu.
+
+Giản Thần sợ hãi đến mức hơn một tháng trời không dám động vào người tôi, ngày nào cũng cung phụng tôi hệt như phật sống.
+
+Tôi than bài tập nhiều, hắn liền thức trắng đêm làm hộ. Tôi bảo muốn xin nghỉ học sang Paris chơi, hắn lập tức đặt vé máy bay. Đến khi tôi buột miệng nói muốn đi ngắm chim cánh cụt, hắn cũng bắt tay ngay vào lên kế hoạch tới Nam Cực.
+
+Sợ hắn làm thật, tôi đành phải chủ động lôi hắn chui vào chăn.
+
+“Không được đâu, anh không muốn em phải chịu khổ nữa. Hay là...” Hắn xoay lưng lại, gương mặt lộ rõ vẻ quyết tâm hy sinh cao cả, định bụng sẽ nằm dưới vì tình yêu.
+
+Tôi chẳng nói chẳng rằng, lập tức bật khóc.
+
+“Giản Thần, tôi khỏi hẳn rồi, anh cứ nhẹ nhàng một chút là được, tôi không sao đâu.” Tôi sụt sùi nói.
+
+Hắn đưa hai tay bịt chặt tai, cần cổ đỏ ửng vì xúc động, vẫn cố gồng mình chịu đựng, không thèm quay lại nhìn tôi.
+
+Tôi vòng tay ôm ngang eo hắn, rồi từ từ lần xuống phía bụng dưới.
+
+“Giản Thần, tôi nhớ anh.” Vừa thì thầm, tôi vừa áp khuôn mặt đẫm nước mắt sát vào mặt hắn.
+
+Ánh mắt kiên định của hắn chưa đầy ba giây đã hoàn toàn sụp đổ. Hóa ra nước mắt của tôi chính là chiếc vòng cổ hữu hiệu nhất để thuần phục con sói non này.
+
+Trở lại thực tại, Giản Thần sau một hồi đấu tranh tâm lý dữ dội cũng chịu bước tới, cánh tay giơ lên rồi lại ngập ngừng hạ xuống.
+
+Tôi biết ngay mà, phán đoán của mình chưa bao giờ sai.
+
+Tại sao năm đó Giản Thần lại bỏ đi không một lời từ biệt? Bởi hắn hiểu quá rõ, chỉ cần tôi rơi nước mắt trước mặt, hắn sẽ vĩnh viễn không đủ nhẫn tâm để nói lời chia tay.
+
+Hắn chỉ còn cách vội vã trốn chạy khỏi thế giới của tôi, tự nhốt mình vào một góc khuất, mắt không thấy thì lòng mới cứng rắn được.
+
+Tiếc thay, hắn đã đánh giá quá thấp sự kiên nhẫn của tôi. Suốt ba năm qua, tôi lần theo từng dấu vết nhỏ nhặt nhất năm xưa, thề rằng bằng mọi giá phải bắt bằng được thằng nhóc này về nhà ngủ cùng ba ngày ba đêm cho bõ tức.
+
+Cảm ơn mạng xã hội, cũng cảm ơn hội chị em mê trai đẹp đã vô tình quay lại đoạn video ấy, giúp giấc mơ của tôi tiến gần thêm một bước tới hiện thực.
+
+“Tuất Ý, đừng khóc nữa.” Giản Thần cuối cùng cũng đưa tay kéo tôi dậy, ôm chặt tôi vào lòng: “Anh xin lỗi.”
+
+Sau đó, Giản Thần đưa tôi tới khách sạn năm sao.
+
+Hắn chỉ đứng ở ngưỡng cửa chứ không bước vào, ánh mắt dừng lại trên chiếc vali còn chưa mở, khóe môi nhếch lên cười khẩy: “Hóa ra là đã đặt phòng sẵn từ trước rồi, anh còn đang thắc mắc sao em tay không bắt giặc mà cũng dám tìm tới tận đây.”
+
+“Tôi đã chuẩn bị sẵn tinh thần đánh một trận trường kỳ rồi.” Tôi đáp.
+
+Dù da mặt có dày đến mấy, lúc này tôi cũng buộc phải mở lời níu kéo.
+
+Giản Thần im lặng, chỉ cúi đầu liếc màn hình điện thoại: “Gần ba giờ sáng rồi, cậu đi tắm rồi ngủ sớm đi.”
+
+Dứt lời, hắn xoay người định rời đi.
+
+Tôi vội đưa tay nắm cổ tay hắn, lực đạo vừa đủ để truyền đi sự lưu luyến mà không hề mang tính ép buộc, giọng hạ xuống mềm mỏng pha chút nũng nịu: “Giản Thần... anh đừng đi có được không?”
+
+Giản Thần khẽ thở dài một tiếng.
+
+Biết ngay là có cửa mà!
+
+“Giản Thần, anh cũng biết tôi vốn khó ngủ rồi đấy. Hôm nay vừa bước xuống máy bay là tôi bắt tàu cao tốc tới đây ngay, nhận phòng xong còn chưa kịp nghỉ ngơi đã chạy thẳng ra chợ đêm tìm anh. Bây giờ tôi mệt rã rời rồi, chỉ muốn ngủ một giấc thật ngon thôi.” Tôi kể lể.
+
+Thực chất, suốt ba năm xa cách vừa qua, tôi chưa từng có lấy một đêm ngon giấc đúng nghĩa. Tôi nhớ vòng tay ấm áp của người đàn ông này đến phát điên.
+
+Đến nỗi ngay khi cậu bạn đại học vừa gửi đoạn video quay Giản Thần trên mạng, tôi lập tức bỏ ngang cuộc họp hội đồng quản trị, nhét vội vài bộ đồ vào vali rồi đặt vé bay tới đây ngay trong ngày.
+
+“Giản Thần...” Giọng tôi nghèn nghẹn, đong đầy vẻ tủi thân.
+
+*****
+
+Người đàn ông vừa bị nước mắt của tôi làm cho mềm lòng khẽ chửi thề một tiếng, xoay người đẩy thẳng tôi vào phòng.
+
+Có lẽ ban đầu Giản Thần chỉ đơn thuần muốn đẩy tôi vào phòng cho đi ngủ sớm. Thế nhưng ngay khi tôi quấn chặt lấy vai hắn như một con rắn nhỏ rồi ngẩng đầu hôn lên môi hắn, ý định ấy lập tức biến chất thành ngọn lửa dục vọng cuồng nhiệt.
+
+Lớp vỏ cứng rắn bên ngoài của hắn vỡ tan tành, khao khát bị kìm nén bấy lâu trào ra cuồn cuộn, dữ dội như muốn nuốt chửng lấy tôi.
+
+Dẫu vậy, Giản Thần vẫn gắng gượng kìm chế, nghiêng mặt sang một bên thở dốc: “Trên người anh toàn mồ hôi, để anh đi tắm qua một chút đã.”
+
+Sợ rằng chỉ cần buông ra là hắn sẽ lấy lại sự tỉnh táo, tôi ôm ghì lấy cổ hắn nhất quyết không buông: “Chúng ta cùng tắm.”
+
+Đôi mắt Giản Thần lập tức bùng lên ngọn lửa hừng hực.
+
+Sau khi tắm rửa qua loa cho cả hai thơm tho sạch sẽ, chúng tôi quấn lấy nhau ngã nhào xuống chiếc giường lớn.
+
+Giản Thần vươn tay định mở ngăn kéo tủ đầu giường để lấy bao cao su.
+
+“Trong vali của tôi có sẵn rồi.” Tôi vội lên tiếng ngăn lại: “Là loại trước đây anh vẫn hay mua tích trữ, vẫn còn hạn sử dụng đấy.”
+
+Giản Thần liếc tôi bằng ánh mắt đầy ẩn ý, rồi bước xuống giường lục tìm trong vali.
+
+Cơn bão ái tình nhanh chóng ập tới. Ước nguyện ấp ủ suốt ba năm cuối cùng cũng thành hiện thực, tôi xúc động đến mức không kìm được, hai vành mắt lại đỏ hoe.
+
+Giản Thần vừa trèo lên giường được nửa người, thấy vậy liền biến sắc: “Anh còn chưa làm gì mà em đã khóc rồi à? Thôi dẹp đi, không làm nữa.”
+
+“Anh dám!” Tôi bật dậy ghì chặt vai hắn đè ngược xuống nệm, lật ngược thế cờ: “Bố đây khóc là vì quá vui sướng đấy!”
+
+Giản Thần bật cười thành tiếng, nụ cười cưng chiều đặc biệt vốn chỉ dành riêng cho tôi ngày trước. Hắn đưa tay bóp nhẹ vòng eo tôi: “Được rồi, vậy tối nay bảo bối tự mình xử lý đi.”
+
+Sáng hôm sau khi tỉnh giấc, tôi thấy khoảng trống bên cạnh đã lạnh ngắt tự bao giờ.
+
+Tim tôi thót lại một nhịp, vội ôm vùng eo đau nhức nhảy phắt xuống giường, giọng lạc đi vì hoảng hốt: “Giản Thần!”
+
+Không có tiếng hồi đáp.
+
+Tôi chộp lấy chiếc điện thoại trên bàn đầu giường, lúc này mới sực nhớ ra mình hoàn toàn không có phương thức liên lạc nào của hắn. Chỉ cần hắn cố tình trốn tránh, tôi sẽ chẳng tài nào lần ra tung tích được nữa.
+
+Ý nghĩ lại phải vật lộn trong nỗi trống trải vô định để nhặt nhạnh từng chút tin tức về hắn khiến cảm giác bất lực hóa thành cơn phẫn nộ, tôi vung tay ném thẳng chiếc điện thoại về phía cửa phòng.
+
+“Đệch!” Một tiếng chửi thề đầy kinh hãi vang lên ngay ngoài cánh cửa.
+
+Tôi trần như nhộng lao tới giật tung cửa, bắt gặp Giản Thần đang đứng sừng sững ngoài hành lang, hai tay xách hai túi đồ ăn lớn.
+
+Ánh mắt hắn lướt dọc một lượt khắp cơ thể trần trụi của tôi, yết hầu khẽ chuyển động, sau đó mới cúi xuống nhìn chiếc điện thoại nằm lăn lóc dưới sàn: “Không định dùng cái này nữa à?”
+
+Lần này tôi thực sự muốn bật khóc nức nở, nhưng vẫn cố kìm lại. Chiếc vòng cổ dù có êm ái đến đâu, đeo quá lâu cũng sẽ biến thành gông cùm khiến người ta chỉ muốn vùng vẫy thoát thân.
+
+“Tôi cứ tưởng anh mặc quần xong rồi lại cao chạy xa bay như hồi ba năm trước.” Tôi lầm bầm.
+
+Giản Thần khẽ đá nhẹ vào bắp chân tôi: “Mau vào mặc quần áo đi.”
+
+Nói đoạn, hắn mới giải thích thêm: “Anh chỉ tranh thủ chạy ra ngoài mua đồ ăn sáng cho em thôi.”
+
+Đặt hai túi đồ ăn xuống bàn, hắn đưa tay xoa nhẹ đỉnh đầu tôi: “Đói bụng rồi đúng không? Mau đi vệ sinh cá nhân rồi ra ăn chút gì đi.”
+
+Khi tinh thần vừa được thả lỏng, tôi mới cảm nhận rõ toàn thân đang ê ẩm rã rời, nhất là phía sau, mỗi lần cử động lại đau rát khó chịu. Đêm qua vì quá kích động nên đúng là tự chuốc khổ vào thân.
+
+Nhìn dáng đi khập khiễng khó nhọc của tôi, Giản Thần bật cười trêu chọc, tiện tay vỗ nhẹ hai cái lên mông tôi: “Sức thì yếu mà còn thích ham hố, mang theo cả đống bao cao su cứ tưởng bản thân chịu đựng giỏi lắm, đồ háo sắc.”
+
+Trêu xong, hắn vẫn tự tay chăm sóc tôi chu đáo, bày biện bàn ăn sáng tươm tất.
+
+Tôi liếc hắn với vẻ mặt đầy tủi thân: “Giản Thần, lần sau nhất định phải để tôi làm người chủ động đấy nhé.”
+
+Giản Thần không đáp. Nhìn ánh mắt trầm mặc của hắn, tôi biết ngay tên khốn này lại đang tự dằn vặt bản thân để tìm cách đẩy tôi ra xa rồi.
+
+“Nhìn xem, mấy món này có hợp khẩu vị của em không?” Giản Thần lên tiếng.
+
+Nhìn bàn ăn bày toàn món Nhật đắt tiền, lồng ngực tôi bỗng đắng nghét. Tôi không rõ doanh thu bán hàng cả đêm ở chợ của hắn có đủ để chi cho một bữa sáng xa xỉ thế này hay không.
+
+“Không thích ăn à?” Thấy tôi ngẩn người, Giản Thần nhìn chằm chằm vào mặt tôi dò hỏi.
+
+Tôi gượng cười lắc đầu: “Không phải đâu, chỉ là tôi chưa thấy đói lắm thôi.”
+
+Vừa nói, tôi vừa gắp một miếng sashimi đưa tới bên miệng hắn.
+
+Giản Thần lắc đầu, nhẹ nhàng đẩy tay tôi ra: “Anh mua sẵn cơm nắm rồi. Mấy món đồ sống này lâu lắm anh không đụng tới, giờ ăn cũng không quen bụng nữa.”
+
+Nghe câu ấy, lòng tôi còn đau nhói hơn cả vùng thắt lưng đang ê ẩm.
+
+Ngày trước, chỉ một đôi tất Giản Thần mua tặng tôi cũng có giá vài trăm tệ. Để chuẩn bị quà sinh nhật cho tôi, hắn từng nói dối là về quê thăm nhà, nhưng thực chất lại bay thẳng sang Ý để đặt may riêng hai bộ đồ thể thao. Ngày nào hắn cũng lái siêu xe chở tôi dạo quanh khắp khu đại học.
+
+Cả hai đứa chúng tôi đều từng tiêu tiền như nước, chưa bao giờ phải nếm mùi thiếu thốn cực khổ.
+
+Vậy mà giờ đây, hắn phải chui rúc trong một căn phòng trọ tồi tàn, ngày ngày vùi mình giữa làn khói bếp nồng nặc. Số phận tàn nhẫn đã giáng một cú trời giáng, đẩy cuộc đời vốn sang chảnh của hắn rơi thẳng xuống đáy bùn.
+
+Tôi không dám tưởng tượng suốt ba năm qua hắn đã phải trải qua những gì để mài mòn sạch khí chất công tử bột ngày nào, biến mình thành một cái cây đầy gai góc nhưng kiên cường gồng mình chống chọi với cuộc sống.
+
+“Giản Thần, làm ơn đi, anh quay về bên tôi có được không?” Tôi khẩn khoản.
+
+“Em định bao nuôi anh à?” Hắn hỏi lại.
+
+Tôi thực sự muốn thế lắm chứ! Nhưng tôi hiểu rõ lòng tự trọng của Giản Thần sẽ không bao giờ cho phép điều đó, bằng không năm xưa hắn đã chẳng chọn cách dứt áo ra đi.
+
+“Tôi không hề có ý đó. Anh cứ theo tôi về thành phố J, tìm tạm một công việc gì cũng được, đủ sức tự nuôi sống bản thân là tốt rồi. Chỉ cần hai đứa mình được ở bên nhau thôi.” Tôi giải thích.
+
+Giản Thần chậm rãi nhai miếng cơm nắm, đáy mắt tối sầm lại: “Tuất Ý, anh còn chưa kịp tốt nghiệp đại học, trong tay không có lấy một tấm bằng cấp. Anh đã từng cố gắng thử rồi, nhưng căn bản không thể tìm được công việc nào tử tế cả.”
+
+Biến cố năm xưa của gia đình Giản Thần, tôi cũng chỉ âm thầm dò hỏi được sau khi hắn đã biến mất không dấu vết.
+
+Cha của Giản Thần vốn đi lên từ hai bàn tay trắng, dùng đủ mọi thủ đoạn phi pháp để tích lũy vốn liếng ban đầu, phải mất bao nhiêu năm trời mới tẩy trắng được công ty. Thế nhưng khi đứng trên đỉnh cao quyền lực rồi lại sinh lòng kiêu ngạo, tự biến mình thành kẻ đứng mũi chịu sào làm bình phong cho những thế lực khác.
+
+Đến khi chiếc ô che chắn phía trên sụp đổ, cha hắn cùng giám đốc tài chính tập đoàn, kẻ đã câu kết với ông từ lâu, liền âm thầm tẩu tán toàn bộ tài sản ra nước ngoài. Họ bỏ lại một mớ hỗn độn ngập ngụa trong nợ nần cùng đám chủ nợ mắt đỏ ngầu chực chờ nuốt sống hai mẹ con Giản Thần.
+
+Sự việc vỡ lở, cha hắn bị bắn chết ngay tại khu vực biên giới. Mẹ của Giản Thần vốn đã rơi vào bước đường cùng, ngày ngày đầu tắt mặt tối lo toan, vừa nghe hung tin liền lên cơn đau tim đột ngột rồi không qua khỏi.
+
+Ở tuổi hai mươi mốt, Giản Thần bỗng chốc trở thành một đứa trẻ mồ côi không nơi nương tựa. Hắn tận mắt chứng kiến cha chết thảm giữa vòng vây của sự phản bội, mẹ ôm mối hận mà lìa đời, còn toàn bộ tài sản từng thuộc về mình đều bị niêm phong sạch sẽ.
+
+Người đời vẫn nói giàu sang thì ở tận nơi xa xôi cũng có họ hàng tìm tới, nghèo hèn thì đứng giữa phố lớn cũng chẳng ai thèm hỏi han. Huống chi gia cảnh nhà họ Giản lại dính dáng tới rắc rối phức tạp, họ hàng lẫn bạn bè cũ đều tránh hắn như tránh tà, khiến Giản Thần chẳng còn lấy một bóng người để bấu víu.
+
+“Lúc đó trong tay anh chỉ còn sót lại duy nhất một con heo đất từ hồi còn nhỏ. Ngày bé thỉnh thoảng anh hay nhét linh tinh mấy đồng tiền lẻ vào đó, sau lớn lên chán nên vứt lăn lóc trong xó tủ, đập vỡ ra gom góp lại cũng được gần một nghìn tệ.” Giản Thần kể lại.
+
+Ôm số tiền ít ỏi ấy, Giản Thần một mình bắt xe tới Lâm Thị. Hắn thuê một căn hầm ẩm thấp để ở, mua mì gói loại đóng túi rẻ tiền nhất về ăn qua ngày, rồi lăn lộn đủ mọi nghề, từ phát tờ rơi, mặc đồ thú nhồi bông đứng vẫy khách, giao hàng nhanh, làm bảo vệ, trông quán net cho tới đi hát thuê ở quán bar.
+
+Cậu ấm ngậm thìa vàng lớn lên ngày nào lúc này mới thấm thía rằng việc kiếm ra đồng tiền chân chính gian nan như đường lên trời.
+
+“Anh cũng từng thử xin làm tiếp viên nam ở hộp đêm để kiếm tiền cho nhanh, ai ngờ ngay ngày đầu đi làm đã tận mắt chứng kiến người ta bị bỏ thuốc. Sợ quá nên anh bỏ chạy thục mạng, ngay cả tiền lương cũng chẳng dám quay lại lấy.” Giản Thần kể về quãng đời chật vật của mình bằng giọng bình thản không chút gợn sóng, ngỡ như đang thuật lại chuyện của một người xa lạ, nhưng từng chữ hắn thốt ra lại khiến tim tôi quặn thắt.
+
+“Mãi tới hai tháng trước, anh mới chắt bóp dành dụm đủ tiền để thuê căn hộ một phòng này cùng một sạp nhỏ ở chợ đêm, sắm thêm được chiếc xe đẩy bán đồ ăn.” Ăn xong phần cơm nắm, Giản Thần gói giấy bọc cẩn thận rồi bỏ vào thùng rác.
+
+“Tuất Ý à, chỉ để không phải xếp hàng tranh giành nhà vệ sinh chung với người khác, không phải ngày ngày nhìn sắc mặt thiên hạ để kiếm từng đồng bạc lẻ, anh đã phải dốc cạn toàn bộ sức lực rồi. Một kẻ trắng tay như anh, lấy tư cách gì để yêu em đây?” Hắn cay đắng hỏi.
+
+Tôi vội nắm chặt bàn tay thô ráp của hắn: “Giản Thần, lẽ nào lòng tự trọng của anh còn quan trọng hơn cả việc hai đứa mình được ở bên nhau sao?”
+
+Đây là lần đầu tiên kể từ khi gặp lại, Giản Thần để lộ vẻ giằng xé nội tâm rõ rệt đến thế trước mặt tôi.
+
+“Nếu anh chỉ muốn ở bên em một thời gian ngắn ngủi, anh hoàn toàn có thể vứt bỏ hết lòng tự trọng, chỉ cần bám víu lấy em là mọi khó khăn hiện tại đều được giải quyết êm đẹp. Nhưng Tuất Ý, anh thực sự yêu em, muốn đi cùng em hết cả cuộc đời này, cùng nhau hẹn ước không bao giờ rời xa. Em thử nghĩ xem, với gia thế hiển hách của nhà em, liệu bố mẹ em có thể chấp nhận để con trai độc nhất của mình công khai yêu một kẻ tay trắng như anh không?” Hắn nghẹn giọng nói.
+
+“Bản thân anh có thể đánh đổi lòng tự trọng, có bị người đời mắng chửi là thằng ăn bám hay kẻ bán thân cũng chẳng sao hết. Nhưng anh tuyệt đối không muốn nhìn thấy em phải rơi vào cảnh bị thiên hạ chỉ trích, nghi ngờ.” Giản Thần rụt tay lại, đứng dậy đi vòng qua chiếc bàn ăn rồi quỳ một gối xuống ngay trước mặt tôi, nhẹ nhàng nắm lấy đôi bàn tay đang run rẩy của tôi.
+
+“Tuất Ý, ngoan ngoãn nghe lời anh, quay về nhà đi em.” Hắn khẩn khoản.
+
+Hóa ra, tất cả những gì diễn ra từ đêm qua tới giờ chỉ là một lời từ biệt để đặt dấu chấm hết cho đoạn tình cảm này.
+
+Tôi gật đầu đồng ý.
+
+Ngày hôm sau, Giản Thần bắt taxi đưa tôi ra tận nhà ga.
+
+“Dù sao cũng từng là bạn trai cũ của nhau, kết bạn WeChat một chút chắc cũng không có gì quá đáng đâu nhỉ? Đâu đến mức phải sống chết không nhìn mặt nhau như thế. Tôi thấy mấy đoạn video anh bán hàng ở chợ đêm dạo này đang nổi đình nổi đám trên mạng lắm, biết đâu sau này anh lại thành người nổi tiếng, lúc đó tôi còn được thơm lây nữa chứ.” Tôi cố tỏ ra thoải mái gợi chuyện.
+
+Mọi chuyện đã nói rõ ràng rành mạch, chẳng còn lý do gì để vòng vo thêm nữa. Giản Thần không hề do dự mà mở mã QR cho tôi quét kết bạn.
+
+Tôi mở trang cá nhân của hắn ra lướt xem. Cứ cách khoảng một hai tháng hắn lại đăng một tấm ảnh phong cảnh chụp vội, ngoài ra cuộc sống riêng tư gần như được giấu kín hoàn toàn.
+
+Kéo màn hình xuống sâu hơn, tôi chợt khựng lại. Đúng vào ngày sinh nhật của tôi, hắn có đăng một dòng trạng thái ngắn ngủi vỏn vẹn bốn chữ: Chúc mừng sinh nhật.
+
+Suốt ba năm chúng tôi xa cách, trên trang cá nhân của hắn có đúng ba dòng trạng thái y hệt như vậy.
+
+Tôi vội khóa màn hình vì không nỡ nhìn thêm nữa, khẽ bật cười gượng gạo: “Sau này thỉnh thoảng cách mười ngày nửa tháng tôi lại bay qua đây một chuyến, hẹn gặp anh ăn bữa cơm được chứ?”
+
+“Cút đi.” Giản Thần gắt gọn.
+
+Chà, nghe giọng điệu này, chẳng lẽ trong lòng hắn cũng đang tức anh ách sao?
+
+Bước vào khu vực sảnh chờ của nhà ga, tôi cứ đi được ba bước lại ngoái đầu nhìn một lần khi tiến về phía cửa soát vé.
+
+Dòng nước mắt tôi cố kìm nén từ bữa cơm sáng hôm qua cuối cùng cũng tới lúc được lộ diện. Nước mắt nhất định phải đọng lại ngay khóe mi, chực chờ rơi xuống mà chưa vội rơi, phải làm sao cho đuôi mắt ửng đỏ để hắn nhìn thấy mà sinh lòng xót xa, rồi mới vỡ òa thành chuỗi khi khoảng cách giữa hai đứa ngày một xa dần, đâm thẳng vào trái tim hắn.
+
+“Giản Thần, tôi về đây.” Tôi khẽ gọi.
+
+Tôi hòa mình vào dòng người tấp nập, đưa mắt nhìn qua lớp rào chắn, thấy Giản Thần ở phía bên ngoài vẫn sải bước song song theo đúng nhịp chân của tôi. Xương quai hàm hắn căng cứng, đôi môi mỏng mím chặt, như thể chỉ cần nới lỏng một chút là vạn lời lưu luyến sẽ lập tức tuôn trào.
+
+Bước qua cửa soát vé, tôi quay lại vẫy tay chào hắn rồi cố tình bày ra bộ dạng bất cần đời, xoay lưng sải bước thật dứt khoát.
+
+Tôi thầm đếm nhẩm trong lòng: Một, hai, ba, bốn, năm...
+
+“Tuất Ý!” Giản Thần cuối cùng cũng không kìm được, đứng trước cổng ga hét lớn gọi tên tôi.
+
+Tôi cố tình bước chậm lại nhưng vẫn kiên quyết không ngoái đầu.
+
+“Tuất Ý! Đợi anh thêm ba năm nữa nhé!” Giản Thần gào lên đến khản đặc cả giọng.
+
+Lúc này tôi mới xoay người nhìn lại phía hắn, hai hàng nước mắt nóng hổi đã lăn dài trên má tự bao giờ.
+
+“Đợi anh thêm ba năm nữa, nếu khi ấy anh vẫn chưa đủ sức để đường hoàng đến bên em, em hãy tìm một người khác tốt hơn, được không?” Hắn hét vọng theo.
+
+Xem kìa, đúng là thằng nhóc được tôi chiều đến hư rồi, hết ba năm trước lại thêm ba năm sau, định kéo lê tuổi xuân của tôi tới tận ngưỡng cửa ba mươi luôn hay sao. Đúng là đồ khốn nạn mà.
+
+Thế nhưng ít ra, mấy giọt nước mắt quý giá của tôi cũng không hề uổng phí.
+
+Bước lên khoang tàu, sau khi sắp xếp hành lý gọn gàng xong xuôi, tôi liền rút điện thoại nhắn tin cho hắn: “Bắt tôi chờ thêm cũng được thôi, nhưng tôi có một điều kiện.”
+
+Giản Thần nhắn lại ngay lập tức: “Em cứ nói đi.”
+
+“Thỉnh thoảng cách mười ngày nửa tháng tôi lại bay qua đây thăm anh một chuyến, anh không phản đối chứ?” Tôi gõ phím.
+
+Lần này dòng chữ đối phương đang nhập tin nhắn hiện lên hồi lâu mà mãi vẫn chẳng thấy hồi âm.
+
+Chẳng lẽ chỉ làm bạn giường đơn thuần mà cũng khó khăn đến thế sao, trong khi hai đứa hiểu rõ tính nết của nhau, lại vốn có sẵn nền tảng tình cảm sâu đậm? Tôi thèm khát hắn đến chết đi được, biết phải làm sao bây giờ?
+
+Đang sốt ruột đến mức gãi đầu gãi tai, chiếc điện thoại trong tay tôi bỗng rung lên báo có tin nhắn mới: “Không phản đối, nhưng lần sau em không cần phải mang theo mấy thứ đồ bảo hộ đó nữa đâu, thứ ấy anh tự mua nổi.”
+
+Một kẻ đói khát tình yêu như tôi làm sao kiên nhẫn chờ đợi tới tận mười ngày nửa tháng được. Chỉ đúng một tuần sau, tôi lại xách vali bay thẳng tới Lâm Thị.
+
+Tôi tới vừa đúng lúc Giản Thần đang dọn dẹp căn phòng trọ nhỏ của mình. Hắn đã tự tay quét lại toàn bộ tường bằng lớp sơn trắng muốt tinh tươm, treo thêm bộ rèm cửa màu nâu cà phê ấm áp, thậm chí còn sắm hẳn một chiếc giường đôi mới toanh rộng rãi và chắc chắn.
+
+“Anh không ngờ em lại tới nhanh đến thế, anh còn chưa kịp đi mua chăn đệm mới nữa, lát nữa hai đứa mình cùng đi chọn nhé, em thích loại nào thì lấy loại đó.” Giản Thần nói.
+
+Thế nhưng tôi chẳng hề sốt ruột chuyện chăn đệm, đưa ngón tay chọt nhẹ lên vòm ngực săn chắc của hắn: “Tôi muốn đi tắm trước cơ.”
+
+Giản Thần miết nhẹ ngón tay lên cánh môi tôi, giọng khàn đặc: “Tắm xong là em khỏi xuống giường luôn đấy.”
+
+Đúng là đồ láo xược! Tôi không tin hắn dám làm thật nên chủ động rướn người hôn thẳng lên môi hắn.
+
+“Tuất Ý, đừng nghịch nữa. Mua xong chăn đệm anh còn phải về chuẩn bị nguyên liệu cho buổi bán hàng tối nay.” Giản Thần dây dưa trêu đùa với tôi một lát rồi mới cố kìm nén, ấn nhẹ đầu tôi tựa vào vai hắn.
+
+Quả nhiên, đứng trước áp lực cơm áo gạo tiền, làm gì có chỗ cho những chuyện phong hoa tuyết nguyệt lãng mạn. Tôi hơi hụt hẫng, nhưng vẫn ngoan ngoãn đi theo Giản Thần ra phố.
+
+Vì thương chiếc ví vốn chẳng dư dả gì của hắn, tôi chỉ chọn mua một chiếc chăn bông gòn bình dân.
+
+“Để em phải chịu thiệt thòi rồi.” Giản Thần khẽ xoa nhẹ lên cánh tay tôi, giọng đầy áy náy: “Làn da công tử bột như em liệu có chê chất vải này thô ráp không?”
+
+“Không hề đâu, thô ráp một chút lại càng thấy kích thích.” Tôi cố tình dùng đầu ngón tay cù nhẹ vào lòng bàn tay hắn.
+
+Ánh mắt Giản Thần chợt tối sầm, bàn tay đang đặt trên cánh tay tôi vô thức siết chặt hơn.
+
+Tôi khẽ vung tay thoát ra, xoay người sải bước đi đầy vui vẻ. Cảm giác trêu chọc dụ dỗ một con sói non thế này quả thực thú vị vô cùng.
+
+Ngay giây tiếp theo, một cánh tay rắn chắc đã vòng qua ôm gọn bờ vai tôi.
+
+Hơi thở nóng rực của Giản Thần phả thẳng vào vành tai khiến tôi run nhẹ: “Hay là về nhà trải nghiệm thử chiếc chăn mới luôn nhé, tiểu yêu tinh?”
+
+“Không phải anh còn phải về chuẩn bị nguyên liệu bán hàng sao?” Tôi nhếch môi cười khẩy trêu lại.
+
+Giản Thần nghiến chặt quai hàm: “Nhanh một chút thì vẫn kịp giờ.”
+
+Dứt lời, hắn kéo tuột tôi hối hả lao ra đường, chẳng buồn đặt xe qua ứng dụng mà đứng hẳn ra lòng đường vẫy vội một chiếc taxi phóng thẳng về nhà.
+
+Thấy sự lợi hại của tôi chưa nào!
+
+Bước xuống xe taxi, Giản Thần một tay xách túi chăn bông lớn. Tôi nhân cơ hội nhảy phốc lên lưng hắn: “Tôi phải giữ sức cho lát nữa.”
+
+Hắn không nói gì, chỉ vững vàng xốc tôi lên cõng chắc trên lưng rồi sải bước thật gấp gáp.
+
+Tôi thích thú huýt sáo, ngó nghiêng ngắm cảnh vật xung quanh. Chợt tôi khựng lại khi thấy ngay đầu con hẻm nhỏ có một chiếc xe Alphard sang trọng đang đỗ chắn gần kín lối đi, mà dãy biển số kia trông quen mắt đến lạ thường.
+
+“Chết tiệt!” Tôi thốt lên.
+
+Tôi vội đập mạnh vào vai Giản Thần rồi tuột xuống khỏi lưng hắn, hai đầu gối mềm nhũn suýt khuỵu thẳng xuống mặt đường.
+
+“Sao thế em?” Giản Thần ngơ ngác quay lại hỏi.
+
+Ngay lúc đó, cửa chiếc xe Alphard bật mở, một người đàn ông trung niên mặc bộ đồ thể thao bước xuống với khí chất lạnh lùng uy nghiêm, ánh mắt sắc bén như dao quét thẳng qua người tôi và Giản Thần.
+
+“Bố?” Tôi lắp bắp gọi.
+
+Căn phòng trọ của Giản Thần chật chội đến mức chẳng có chỗ xoay xở, chúng tôi đành mời ông vào một quán cà phê nhỏ ven đường để nói chuyện.
+
+Giản Thần ngồi thẳng lưng căng như dây đàn, sẵn sàng ứng phó với mọi tình huống có thể xảy ra bất cứ lúc nào. Ngược lại, ông già nhà tôi lại thong thả tựa lưng ra ghế, thong dong lấy từ túi áo ra hai quả óc chó rồi lăn qua lăn lại trong lòng bàn tay.
+
+“Bố, sao bố lại tới tận đây thế ạ?” Tôi hớt hải nở nụ cười lấy lòng hệt như một chú chó xù đang vẫy đuôi. Chắc chắn trong công ty có kẻ nào đó đã lén mách lẻo hành tung của tôi rồi.
+
+Bố liếc xéo tôi một cái: “Bố phải tận mắt tới đây xem thử vì lý do gì mà Tiểu Tuất tổng dạo này lại đột nhiên sinh lòng hứng thú với cái thành phố Lâm Thị nhỏ bé này.”
+
+Mồ hôi lạnh túa ra ướt đẫm sống lưng, tôi liếc nhanh sang Giản Thần rồi cố giữ vẻ mặt bình tĩnh: “Bố à, đây là đàn em khóa dưới hồi đại học của con, tên là Giản Thần.”
+
+Ánh mắt bố dừng lại trên người Giản Thần, khóe miệng ông khẽ trễ xuống: “Bố còn tưởng con sẽ giới thiệu cậu ta là bạn trai của con chứ.”
+
+Đứng trước con cáo già tinh ranh này, tôi đành ngậm ngùi chịu thua.
+
+“Cháu chào chú, thực ra mọi chuyện không phải như chú nghĩ đâu...” Giản Thần vội lên tiếng định giải thích.
+
+Tôi đặt tay lên đùi hắn vỗ nhẹ trấn an, rồi ngẩng đầu thẳng thắn thú nhận: “Vâng, Giản Thần chính là bạn trai của con.”
+
+Bắp chân Giản Thần dưới bàn tay tôi khẽ run lên một nhịp, hắn quay sang nhìn tôi bằng ánh mắt vừa kinh ngạc vừa ngập tràn biết ơn.
+
+“Hai đứa con quen nhau từ hồi còn học đại học, con thực lòng yêu cậu ấy, cả đời này con sẽ không tìm thêm bất kỳ ai khác nữa, lại càng không thể nào cưới vợ sinh con. Tình hình cụ thể là như vậy đấy ạ, bố muốn đánh mắng hay đuổi cổ con ra khỏi nhà thì con cũng xin cam chịu hết.” Tôi nói liền một hơi không nghỉ, liều mạng nhìn thẳng vào mắt bố.
+
+Gương mặt bố lạnh tanh như tiền, ông chỉ im lặng nhìn chằm chằm vào tôi, hai quả óc chó trong tay xoay tròn vun vút.
+
+Giản Thần hít một hơi thật sâu, định mở miệng nói đỡ cho tôi.
+
+“Bị người ta hắt hủi suốt ba năm trời mà vẫn mặt dày lẽo đẽo đuổi theo, đúng là đồ vô tích sự.” Bố buông lời chê bai đầy khinh khỉnh.
+
+Nghe câu đó, đầu óc tôi bỗng trống rỗng. Ông đang mỉa mai tôi đấy à? Hóa ra bố tôi đã biết rõ chuyện Giản Thần chia tay tôi suốt ba năm qua rồi sao?
+
+“Bố, rốt cuộc mọi chuyện là thế nào ạ?” Tôi ngơ ngác hỏi.
+
+Bố xua tay ngắt lời: “Con đi ra ngoài trước đi, lên xe ngồi đợi tạm, bố muốn nói chuyện riêng với bạn trai của con một lát.”
+
+“Bố đừng làm khó cậu ấy nhé.” Tôi lo lắng dặn dò.
+
+“Ra ngoài ngay!” Bố trừng mắt quát lớn.
+
+Dưới gầm bàn, Giản Thần khẽ bóp nhẹ tay tôi ra hiệu rằng mọi chuyện đều ổn. Tôi đành miễn cưỡng đứng dậy bước ra khỏi quán cà phê.
+
+Ngồi yên trên xe thế quái nào được! Tôi cứ đi đi lại lại sốt ruột ngay ngoài lớp cửa kính của quán dưới cái nắng chang chang gay gắt, trong lòng nóng như lửa đốt. Con sói nhỏ tôi phải vất vả lắm mới câu được về, nhỡ đâu bị bố dọa cho sợ mà chạy mất lần nữa thì coi như công cốc. Nghĩ tới đó, lòng tôi đau như cắt.
+
+Mãi cho tới khi mồ hôi vã ra như tắm, hai chân đứng lâu đến mức cảm giác như sắp teo lại mất hai phân, tôi mới thấy Giản Thần đứng dậy cúi đầu chào bố một cách lễ phép.
+
+Bố thong thả đứng lên, khẽ gật đầu đáp lễ rồi sải bước đi ra ngoài.
+
+Tôi vội chạy tới đón ông, vừa chạm phải khuôn mặt lạnh tanh nghiêm nghị kia thì tim lại đập thình thịch liên hồi.
+
+“Bố ơi, Giản Thần cũng được lắm đúng không bố?” Tôi cười hớn hở, cố che giấu nỗi hoảng hốt trong lòng.
+
+Bố chỉ khẽ hừ một tiếng rồi sải bước lên xe.
+
+“Bố định đi đâu thế ạ? Không tiện đường đưa bọn con về luôn sao?” Tôi hỏi với theo.
+
+“Bố còn phải đi họp, không có thời gian rảnh rỗi. Tao mà không cày cuốc ngày đêm thì lấy tiền đâu ra để nuôi mày đi yêu đương hả?” Ông đáp vọng ra.
+
+“Ở Lâm Thị này làm gì có chi nhánh hay nghiệp vụ nào của công ty mình đâu, bố họp với ai cơ chứ?” Tôi thắc mắc.
+
+“Rồi sắp có thôi.” Ông buông một câu đầy ẩn ý.
+
+Bao nhiêu suy nghĩ lãng mạn ban đầu của tôi đã bị sự xuất hiện bất ngờ của bố dập tắt sạch, trở về nhà chỉ còn lại công việc lao động chân tay.
+
+Tôi và Giản Thần ngồi đối diện nhau trên hai chiếc ghế nhựa thấp, hắn cặm cụi sơ chế nguyên liệu còn tôi ngồi bên cạnh phụ phân loại rau củ. Đầu óc tôi vẫn còn ngổn ngang quá nhiều thông tin chưa kịp tiêu hóa nên động tác có phần chậm chạp.
+
+Giản Thần kể lại cho tôi nghe rằng bố tôi vốn đã nắm rõ chuyện tình cảm của hai đứa từ tận hồi còn học đại học.
+
+“Ngay cả biến cố gia đình anh và quãng thời gian ba năm anh lăn lộn ở Lâm Thị, bố tôi cũng biết hết sao?” Tôi kinh ngạc há hốc mồm.
+
+Giản Thần gật đầu xác nhận: “Bố em còn bảo, ông không ngờ rằng một người như Giản Minh lại có thể nuôi dạy ra được một đứa con trai như anh.”
+
+Hóa ra bố tôi thậm chí còn quen biết cả bố của Giản Thần? Xem ra bấy lâu nay tôi đã đánh giá quá thấp năng lực của ông già nhà mình rồi.
+
+“Biết rõ mồn một mọi chuyện như thế mà ông nỡ lòng nào để tôi chạy đôn chạy đáo như con ruồi không đầu suốt ba năm trời à?” Tôi tức tối vỗ đùi đen đét.
+
+Giản Thần bật cười thành tiếng: “Em cũng phải biết điều một chút đi, ông ấy không đánh gãy chân em đã là bậc phụ huynh khai minh lắm rồi đấy.”
+
+Nghĩ đi nghĩ lại cũng thấy có lý. Tôi vừa đột ngột lại vừa suôn sẻ công khai xu hướng tính dục của mình trước mặt gia đình, trót lọt đến không ngờ.
+
+Trong lòng vẫn còn đôi chút bồn chồn không yên, tôi dè dặt hỏi: “Vậy là bố tôi đã chấp nhận anh rồi hả? Từ giờ trở đi anh có thể đường đường chính chính ở bên cạnh tôi rồi đúng không?”
+
+Gia đình tôi xưa nay chỉ khó nhất là cửa ải của bố, còn mẹ tôi quanh năm suốt tháng chỉ mải mê bay nhảy du lịch khắp nơi, chẳng mấy khi bận tâm quản thúc tôi. Chuyện công khai với bà chắc cũng chẳng có gì đáng phải lo ngại.
+
+“Cũng chưa hẳn là đã chấp nhận hoàn toàn đâu.” Giản Thần thở dài, thành thật đáp.
+
+“Để tôi gọi điện hỏi thẳng ông già xem thái độ ông thế nào.” Tôi vội lau khô tay định với lấy chiếc điện thoại trên bàn.
+
+Giản Thần lập tức ôm chặt lấy đùi tôi, áp mặt vào nhẹ nhàng cọ cọ làm nũng: “Đừng gọi làm phiền ông ấy, cục cưng, giờ này bố em đang bận họp rồi.”
+
+“Sao anh biết ông ấy đang đi họp? Mà bố tôi họp với ai thế?” Tôi ngạc nhiên hỏi.
+
+“Ông ấy không nói rõ cho anh biết.” Hắn lắc đầu.
+
+Đúng là thần bí quá mức rồi đấy.
+
+Tôi cúi nhìn đỉnh đầu đen nhánh của Giản Thần, lòng bồi hồi xúc động, liền đưa tay kéo hắn đứng dậy ôm chầm vào lòng: “Hôm nay anh nghỉ bán hàng một buổi nhé? Tim tôi hôm nay cứ nhảy vọt như đi tàu lượn siêu tốc cả ngày rồi, cần được anh vỗ về an ủi một chút.”
+
+Giản Thần giơ hai tay đầu hàng, bật cười cốc nhẹ lên trán tôi: “Lúc em đi tàu lượn siêu tốc có bao giờ thấy sợ đâu mà giờ lại bày đặt giả bộ yếu đuối thế hả.”
+
+“Chỉ cần nghỉ bán một ngày là coi như mất trắng một ngày không có đồng nào chảy vào túi đấy, ngoan ngoãn nghe lời anh đi nào.” Hắn dỗ dành.
+
+“Vậy thì tối nay để tôi đi theo phụ bán hàng cùng anh nhé.” Tôi nghiêm túc đề nghị.
+
+Giản Thần đã chủ động nỗ lực bước tới gần tôi hơn, vậy thì tôi cũng không thể cứ đứng yên một chỗ mà chờ đợi sự hy sinh từ phía hắn mãi được. Tôi muốn tự mình hòa nhập vào cuộc sống hiện tại của hắn, muốn ôm trọn hơi ấm đời thường bình dị tỏa ra từ con người hắn.
+
+Giản Thần nhìn tôi với vẻ mặt đầy hoài nghi, không tin nổi: “Thôi xin em đấy, cái môi trường xô bồ ở chợ đêm, công tử như em không chịu nổi nhiệt đâu.”
+
+“Anh coi thường ai đấy hả? Đều là đàn ông đích thực cả, anh làm được thì cớ gì tôi lại không làm được? Tối nay tôi nhất định phải đi theo!” Tôi kiên quyết khẳng định.
+
+Nói thì mạnh miệng thế thôi, chứ thực tế khi ra tới chợ đêm tôi chỉ toàn gây thêm rắc rối, mỗi lần định giơ tay phụ giúp là y như rằng lại làm xáo trộn nhịp độ làm việc vốn vô cùng điêu luyện của Giản Thần.
+
+Chẳng còn cách nào khác, tôi buộc phải tìm một hướng đi mới để chứng minh giá trị của bản thân.
+
+Thế là ngay phía trước xe bánh xào bình dân mang tên Giản Đơn ở khu chợ đêm, bỗng xuất hiện thêm một linh vật chiêu tài vô cùng đặc biệt.
+
+Tôi đội lên đầu chiếc bờm tai mèo vừa mua ở sạp phụ kiện gần đó, bật nhạc to hết cỡ từ loa ngoài điện thoại, rồi bắt đầu uốn éo nhảy nhót theo giai điệu bài hát Chúng ta cùng học tiếng mèo kêu.
+
+Một đám các cô gái trẻ vây quanh thi nhau giơ điện thoại chĩa thẳng về phía tôi chụp ảnh tách tách liên hồi, vừa chụp vừa cười nghiêng ngả.
+
+Tôi cố tình liếc trộm sang phía Giản Thần, bắt gặp gương mặt hắn đang đen sầm lại như đít nồi cháy.
+
+Thật buồn cười, đáng lẽ tiết mục đặc sắc này tôi chuẩn bị dành riêng cho một mình hắn thưởng thức, giờ thì hay rồi, biến thành màn biểu diễn miễn phí cho cả thiên hạ cùng xem luôn.
+
+Dẫu vậy, Giản Thần cũng buộc phải thừa nhận rằng tối nay sạp hàng của hắn đắt khách vượt trội. Mới hơn mười một giờ đêm, hơn hai trăm phần nguyên liệu chuẩn bị sẵn đã bán sạch sành sanh không còn một mẩu.
+
+Giản Thần vừa lúi húi thu dọn đồ đạc vừa liên tục lườm tôi bằng ánh mắt sắc lẹm như dao.
+
+Tôi chẳng hề sợ hãi, còn cố tình lắc lư đôi tai mèo trên đầu về phía hắn, cất giọng meo meo đầy tinh nghịch trêu ngươi.
+
+Đến lúc nhét được tôi vào thùng xe chở hàng, Giản Thần cúi sát bên tai tôi gằn giọng đe dọa: “Về tới nhà rồi để anh kiểm tra kỹ xem em còn có thể bốc lửa tới mức độ nào nữa.”
+
+Suốt dọc quãng đường về, chiếc xe chở theo hai trái tim đang đập thình thịch phóng như bay xuyên qua những con phố đêm đang chìm dần vào giấc ngủ, hướng thẳng về tổ ấm ngọt ngào của riêng hai đứa.
+
+Trong căn phòng tắm chật hẹp, Giản Thần hóa thân thành một con mãnh thú vừa bị chọc giận, toàn bộ tình cảm dồn nén bấy lâu bỗng bùng phát thành sự cuồng nhiệt dữ dội, như muốn xé nát cả cơ thể tôi.
+
+Giữa làn hơi nước nóng hổi bốc lên nghi ngút, tôi biến thành một con cá nhỏ đang vùng vẫy vượt sóng, trong lòng vừa căng thẳng lại vừa ngập tràn cảm giác thỏa mãn tột độ.
+
+“Tuất Ý, sau này em còn dám kêu meo meo trêu anh nữa không hả?” Hắn khàn giọng gầm gừ bên tai tôi.
+
+Nằm ngay phía sau khu chợ đêm sầm uất của Lâm Thị vốn là một trung tâm thương mại cũ kỹ hoạt động vô cùng èo uột. Lượng khách ghé thăm nơi này thưa thớt đến đáng thương, quanh năm chỉ trông chờ vào chút sức hút lan tỏa từ khu chợ đêm bên cạnh.
+
+Thế nhưng một năm về trước, tòa trung tâm thương mại ấy đã được một nhà đầu tư tới từ thành phố J đứng ra mua lại, tiến hành cải tạo toàn diện với tham vọng biến nơi đây thành khu phức hợp thương mại trọng điểm bậc nhất của toàn Lâm Thị.
+
+Và vị đại gia bí ẩn tới từ thành phố J đó không ai khác chính là bố đẻ của tôi.
+
+Đúng là tình thương của người làm cha, ông căn bản không nỡ trơ mắt nhìn đứa con trai độc nhất của mình phải chịu cảnh yêu đương khổ sở vất vả. Ông âm thầm mua lại cả tòa trung tâm thương mại này, ban đầu định bụng sẽ giao thẳng cho Giản Thần như một bài kiểm tra năng lực, đồng thời tạo cho hắn một nguồn vốn vững chắc để lập nghiệp, giao toàn quyền quy hoạch và vận hành dự án.
+
+Ấy vậy mà Giản Thần lại thẳng thừng từ chối món quà lớn ấy. Hóa ra buổi chiều hôm đó trong quán cà phê ven đường, hai người đàn ông ấy đã thì thầm bàn bạc với nhau chính là chuyện này.
+
+“Cậu nhóc đó chỉ chọn duy nhất mặt bằng nhà hàng nằm ở vị trí chính giữa tầng năm, bảo rằng đó mới là không gian kinh doanh mà cậu ta hằng mơ ước bấy lâu. Cậu ta chủ động đề nghị bố đầu tư vốn ban đầu, lợi nhuận thu về sẽ chia theo tỷ lệ bảy ba trong vòng sáu năm, sau năm năm tích lũy đủ vốn sẽ tự đứng ra mua lại để làm chủ hoàn toàn.” Bố kể lại cho tôi nghe.
+
+Nhắc tới chuyện này, bố không giấu nổi vẻ cảm thán khen ngợi: “Thằng bé này bản tính không hề tham lam, biết rõ giới hạn năng lực của bản thân ở đâu, hoàn toàn khác xa với thằng cha vô trách nhiệm của nó. Bị đẩy rơi xuống vực sâu suốt ba năm trời mà vẫn giữ mình không lạc lối, từ trong cốt cách toát ra sự kiên cường đáng nể. Con trai à, mắt nhìn người của con lần này không tồi chút nào đâu.”
+
+Nghe những lời khen ấy từ bố, tôi cảm thấy tự hào vô cùng!
+
+Để chuẩn bị tốt nhất cho việc vận hành nhà hàng trong tương lai, Giản Thần chủ động rút ngắn thời gian bán hàng ngoài chợ đêm, tranh thủ ban ngày đi học thêm các khóa quản lý nhà hàng chuyên nghiệp và nghiên cứu sâu về các trường phái ẩm thực.
+
+Lần gần nhất bay tới thăm, nhìn thấy Giản Thần gầy rộc đi trông thấy vì lao lực, lòng tôi đau xót đến mức không sao chịu nổi.
+
+Suy đi tính lại suốt mấy đêm liền, cuối cùng tôi cũng dè dặt bấm máy gọi điện bàn bạc với hắn: “Giản Thần này, hay là tôi mua một căn hộ chung cư ngay gần khu trung tâm thương mại đó nhé? Làm vậy thì anh ra chợ đêm cũng gần, đi học cũng tiện, sau này tới nhà hàng làm việc lại càng đỡ vất vả, mà điều kiện sinh hoạt của anh cũng được cải thiện tốt hơn nữa.”
+
+Nói xong câu đó, tim tôi đập thình thịch như trống trận, chỉ sợ cậu nhóc có lòng tự trọng cao ngất trời này lại một lần nữa thẳng thừng cự tuyệt lòng tốt của mình.
+
+Ôi trời, đường đường là một vị thiếu gia quyền quý mà chỉ muốn đối xử tốt với người yêu thôi cũng phải nơm nớp lo sợ như đi trên băng mỏng thế này đây.
+
+Nào ngờ, đầu dây bên kia bỗng vang lên tiếng hôn chụt thật kêu qua loa điện thoại, theo sau là giọng nói trầm ấm dịu dàng của hắn: “Cảm ơn em rất nhiều, Tuất Ý.”
+
+Tim tôi thắt lại một nhịp, như vừa được những đầu ngón tay thô ráp chai sần vì gió sương của Giản Thần khẽ chạm vào: “Tôi còn tưởng anh sẽ giận dỗi trách móc tôi cơ đấy.”
+
+“Anh không thể vì năng lực của bản thân hiện tại chưa đủ mạnh mà ích kỷ tước đoạt đi quyền được tận hưởng cuộc sống tốt đẹp hơn của em được.” Giản Thần ôn tồn giải thích.
+
+“Mỗi một lần em bay tới đây thăm anh, nhìn thấy em phải chịu khổ trong căn phòng trọ chật chội ẩm thấp ấy, trong lòng anh đều đau xót vô cùng. Nhưng em hãy tin anh, nhất định anh sẽ nỗ lực hết mình để tự tay mua cho hai đứa mình một căn nhà thật rộng rãi, hãy đợi anh thêm một năm nữa thôi, anh tuyệt đối sẽ không để tiểu thiếu gia của anh phải chịu thiệt thòi mãi đâu.” Hắn hứa hẹn.
+
+Mẹ kiếp, cái tên cún con này tự dưng lại tuôn ra toàn những lời đường mật thế này, làm sao tôi chịu đựng nổi cơ chứ.
+
+Chẳng thèm nghĩ ngợi thêm giây phút nào, tôi lập tức gọi điện sai trợ lý đặt ngay tấm vé máy bay sớm nhất. Tối nay bằng mọi giá tôi cũng phải bay tới gặp Giản Thần, đè thẳng hắn ra giường mà hôn cho chí tử mới hả dạ.
+    
+</div>
+</div>
+
+
+
+</div>
+
+
+<!-- ==================================================
+     JAVASCRIPT TRUYỆN
+================================================== -->
+
+<script src="../codetruyen/script.js"></script>
+<script src="../codetruyen/audio.js"></script>
+
+
+<!-- ==================================================
+     POPUP XÔI THỊT
+================================================== -->
+
+<div id="xoiThitPopup" class="xoi-thit-overlay" style="display:none;">
+
+<div class="xoi-thit-box">
+
+<!-- ICON WEB CŨ -->
+
+<img src="../codetruyen/icon.jpg" alt="Truyện Mới Miu Miu" class="xoi-thit-icon">
+
+
+<!-- MŨI TÊN -->
+
+<span class="xoi-thit-arrow">→</span>
+
+
+<!-- ICON XÔI THỊT -->
+
+<img src="../codetruyen/iconxoi.jpg" alt="Xôi Thịt Nhà Mui Miu" class="xoi-thit-icon">
+
+
+<!-- NỘI DUNG -->
+
+<div class="xoi-thit-text">
+Bạn đang chuyển qua web
+<strong>Xôi Thịt Nhà Mui Miu</strong>
+</div>
+
+<div class="xoi-thit-question">
+Bạn có muốn tiếp tục không?
+</div>
+
+
+<!-- BUTTONS -->
+
+<div class="xoi-thit-buttons">
+
+<button id="xoiThitYes" class="xoi-thit-yes" type="button">Có</button>
+
+<button id="xoiThitNo" class="xoi-thit-no" type="button">Không</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ==================================================
+     POPUP SCRIPT
+================================================== -->
+
+<script>
+
+const xoiThitLink = document.getElementById("xoiThitLink");
+const xoiThitPopup = document.getElementById("xoiThitPopup");
+const xoiThitYes = document.getElementById("xoiThitYes");
+const xoiThitNo = document.getElementById("xoiThitNo");
+
+
+/* ==================================================
+   KIỂM TRA PHẦN TỬ
+================================================== */
+
+if (
+  xoiThitLink &&
+  xoiThitPopup &&
+  xoiThitYes &&
+  xoiThitNo
+) {
+
+
+  /* ==================================================
+     ẤN XÔI THỊT
+  ================================================== */
+
+  xoiThitLink.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    xoiThitPopup.style.display = "flex";
+
+  });
+
+
+  /* ==================================================
+     CÓ → CHUYỂN WEB
+  ================================================== */
+
+  xoiThitYes.addEventListener("click", function() {
+
+    window.location.href = "https://tiemnhamiumiu.neocities.org/";
+
+  });
+
+
+  /* ==================================================
+     KHÔNG → ĐÓNG BẢNG
+  ================================================== */
+
+  xoiThitNo.addEventListener("click", function() {
+
+    xoiThitPopup.style.display = "none";
+
+  });
+
+
+  /* ==================================================
+     ẤN RA NGOÀI BẢNG → ĐÓNG
+  ================================================== */
+
+  xoiThitPopup.addEventListener("click", function(event) {
+
+    if (
+      event.target ===
+      xoiThitPopup
+    ) {
+
+      xoiThitPopup.style.display = "none";
+
+    }
+
+  });
+
+}
+
+</script>
+
+
+</body>
+</html>
