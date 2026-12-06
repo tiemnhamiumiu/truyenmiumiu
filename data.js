@@ -26911,7 +26911,7 @@ Ngoảnh đầu lại, người ấy đang nhìn ta mà cười rạng rỡ.
   },{
     id: 1310,
     title: "Cô Gái Nhà Quê Đỗ Thủ Khoa Toàn Tỉnh",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e000ede3891dc6fc56e4348ba4658a64.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939674060_122313199040022180_6896904786835984495_n.jpg",
     link: "ngontinh/co-gai-nha-que-do-thu-khoa-toan-tinh.html",
     type: "ngontinh",
     desc: `Để trả thù cô em gái cùng cha khác mẹ, tôi chủ động tiếp cận Trang Dục, chàng trai mà cô ta đã thầm thương trộm nhớ suốt bao năm.
@@ -26933,7 +26933,7 @@ Vẻ điềm tĩnh thường ngày của anh biến mất hoàn toàn, anh gằn
   },{
     id: 1311,
     title: "Bị Hủy Hôn Tôi Trở Thành Kim Chủ Của Thượng Tá",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/71c5f5f7ba61dfcf47cda0ebcddb4554.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939604740_122145898131481302_5488517903483487246_n.jpg",
     link: "dammy/bi-huy-hon-toi-tro-thanh-kim-chu-cua-thuong-ta.html",
     type: "dammy",
     desc: `Mẹ nhắn tin báo tôi bị hủy hôn, lý do là tôi chỉ là một Beta.
@@ -26958,7 +26958,7 @@ Túi đào trên tay rơi bộp xuống đất, những quả đào lăn lóc kh
   },{
     id: 1312,
     title: "Đặt Trước Phò Mã Từ Năm Bốn Tuổi",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/148b813de2a2bb9b81f749d2295063c0.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/6d4a62034c58f3b9e702c260af9ea94c.jpg",
     link: "cotrang/dat-truoc-pho-ma-tu-nam-bon-tuoi.html",
     type: "cotrang",
     desc: `Ngày ca ca của ta lên ngôi hoàng đế, trong triều không ai là không bất an.
@@ -26975,7 +26975,7 @@ Cho nên, ta đành phải dùng chút thủ đoạn.`
   },{
     id: 1313,
     title: "Thiên Kim Thật Không Làm Kẻ Thế Thân",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/a886aab7f803deb859a7992c159f68ac.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939720840_122313223496022180_7589302405904630926_n.jpg",
     link: "ngontinh/thien-kim-that-khong-lam-ke-the-than.html",
     type: "ngontinh",
     desc: `Tôi chính là thiên kim thật của gia tộc này.
@@ -27001,7 +27001,7 @@ Kiếp này, tôi mỉm cười thật ngọt: “Dì ơi, anh ấy đang ở đ
   },{
     id: 1314,
     title: "Thiếu Gia Bệnh Kiều Là Của Riêng Tôi",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/5034bdef3d1f57a51dbf544bbf634740.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939739295_122145812031481302_8329261988327220722_n.jpg",
     link: "dammy/thieu-gia-benh-kieu-la-cua-rieng-toi.html",
     type: "dammy",
     desc: `Tôi lớn lên bên cạnh cậu chủ từ thuở nhỏ, chẳng khác gì thanh mai trúc mã.
@@ -27017,7 +27017,7 @@ Cậu ấy đưa ngón tay khẽ lau đi giọt nước mắt nơi đuôi mắt 
   },{
     id: 1315,
     title: "Ba Ngàn Lượng Bạc",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/67574ea3cec564764df67ff998bb5c3b.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939720269_122146034265477783_489602331948870960_n.jpg",
     link: "cotrang/ba-ngan-luong-bac.html",
     type: "cotrang",
     desc: `Thế tử gia Yến Nghiễn có hai chuyện trong quá khứ chẳng lấy gì làm vẻ vang.
@@ -27037,7 +27037,7 @@ Rốt cuộc, ba ngàn lượng bạc ấy, ta mang đi chuộc một nam nhân 
   },{
     id: 1316,
     title: "Anh Em Kết Nghĩa Của Bố",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/6636a16748e69e3f8db1c7e817cdd705.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939739796_122313283694022180_5968321514023205788_n.jpg",
     link: "ngontinh/anh-em-ket-nghia-cua-bo.html",
     type: "ngontinh",
     desc: `Tôi đang tranh thủ cày game trong nhà vệ sinh thì sếp nhắn tin, bảo tôi chạy đi mua gấp cho anh ấy một chiếc áo thun.
@@ -27051,9 +27051,9 @@ Anh sếp ngơ ngác nhìn tôi, vẻ mặt đầy dấu chấm hỏi, rồi g�
 Tôi đành ngượng ngùng nhận lỗi: “Xin lỗi anh, tại đầu óc em đen tối quá, nhìn cái gì cũng thấy ra màu đen.”
 `
   },{
-    id: 1316,
+    id: 1317,
     title: "Vợ Chồng Gương Vỡ Lại Lành Nhờ Vụ Tai Nạn",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/60d5044bab82fde28b43179e3e9531d1.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939768676_122145719541481302_8766222363388210746_n.jpg",
     link: "dammy/vo-chong-guong-vo-lai-lanh-nho-vu-tai-nan.html",
     type: "dammy",
     desc: `Đúng vào ngày đầu tiên của thời gian chờ ly hôn, Alpha nhà tôi vừa bước chân ra khỏi nhà đã bị xe tông đến mất trí nhớ.
@@ -27068,9 +27068,9 @@ Chử Nam Đình chăm chú nhìn màn hình, rồi chỉ vào kẻ đang bị t
 
 Tôi cạn lời đáp: “Bạch nguyệt quang của anh đấy.”`
   },{
-    id: 1317,
+    id: 1318,
     title: "Đôi Mắt Thấu Vận Mệnh",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/e09cf37d13c9bda76250c6da202b7a0e.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/939605404_122146122489477783_8858067461859658725_n.jpg",
     link: "cotrang/doi-mat-thau-van-menh.html",
     type: "cotrang",
     desc: `Từ khi chào đời, ta đã mang một đôi mắt khác người, có thể nhìn thấu cả quá khứ lẫn tương lai của người đối diện.
