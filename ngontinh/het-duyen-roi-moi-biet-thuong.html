@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hết Duyên Rồi Mới Biết Thương</title>
+
+  <link rel="stylesheet" href="../codetruyen/style.css">
+<link rel="icon" type="image/png" href="../codetruyen/icon.jpg">
+</head>
+
+<body>
+<header class="menu">
+  <a href="../index.html">Trang chủ</a>
+  <a href="../ngontinh.html">Ngôn tình</a>
+  <a href="../dammy.html">Đam mỹ</a>
+    <a href="../cotrang.html">Cổ trang</a>
+  <a href="https://tiemnhamiumiu.neocities.org/" id="xoiThitLink">Xôi Thịt</a>
+</header>
+
+<div class="topbar">
+  Hết Duyên Rồi Mới Biết Thương
+</div>
+<div class="container">
+<div id="lockedContent">
+
+<div class="audio-card" id="audioCard" data-audio="https://ia601909.us.archive.org/17/items/tiemnhamiumiu_ngontinh/het-duyen-roi-moi-biet-thuong.mp3" data-marker="15:44" data-marker-label="15:44">
+<div class="audio-header">
+  <div class="audio-icon">🎧</div>
+<div class="audio-title">
+<div class="audio-name">Hết Duyên Rồi Mới Biết Thương</div>
+<div class="audio-subtitle">Nghe truyện bằng audio</div>
+</div>
+</div>
+
+<div id="storyAudio" aria-hidden="true">
+<div id="youtubePlayer"></div>
+</div>
+
+<div class="audio-progress-wrap">
+<div id="audioTimeBubble" class="audio-time-bubble">15:44</div>
+<input id="audioProgress" class="audio-progress" type="range" min="0" max="1" value="0" step="0.1">
+</div>
+
+<div class="audio-time">
+<span id="currentTime">00:00</span>
+<span id="duration">00:00</span>
+</div>
+
+<div class="audio-main-controls">
+<button id="back10Btn" class="audio-control-btn" type="button">↶ <span>10s</span></button>
+<button id="playPauseBtn" class="audio-play" type="button">▶</button>
+<button id="forward10Btn" class="audio-control-btn" type="button"><span>10s</span> ↷</button>
+</div>
+
+<div class="audio-speed">
+<span class="speed-title">Tốc độ</span>
+<button class="speed-btn active" data-speed="1" type="button">1x</button>
+<button class="speed-btn" data-speed="1.25" type="button">1.25x</button>
+<button class="speed-btn" data-speed="1.5" type="button">1.5x</button>
+<button class="speed-btn" data-speed="2" type="button">2x</button>
+</div>
+
+
+<!-- =========================
+     THẺ NHẠC NỀN
+========================= -->
+
+<div class="background-music">
+
+<button id="musicToggleBtn" class="music-toggle-btn" type="button">
+<span class="music-toggle-left">🎵 <span>Chọn Nhạc nền</span></span>
+
+<span id="musicArrow" class="music-arrow">▼</span>
+</button>
+
+<div id="musicPanel" class="music-panel" style="display:none;">
+
+<div class="music-panel-title">🎶 Chọn nhạc nền</div>
+
+<div id="musicList" class="music-list"></div>
+
+<div id="selectedMusic" class="selected-music">
+Chưa chọn nhạc nền
+</div>
+
+<div class="music-volume-row">
+<span class="music-volume-icon">🔊</span>
+
+<input id="musicVolume" class="music-volume" type="range" min="0" max="1" step="0.01" value="0.35">
+
+<span id="musicVolumeValue" class="music-volume-value">35%</span>
+</div>
+
+<div class="music-controls">
+<button id="musicPlayPauseBtn" class="music-control-btn" type="button" disabled>▶ Phát nhạc</button>
+
+<button id="musicUseBtn" class="music-control-btn music-use-btn" type="button" disabled>☑ Dùng nhạc nền</button>
+</div>
+
+</div>
+</div>
+
+<div class="audio-marker">
+<div class="marker-info">
+<div class="marker-icon">📍</div>
+<div>
+<div class="marker-title">Mốc nghe</div>
+<div class="marker-description">Nhấn để nghe từ đoạn được chia sẻ từ TikTok/Facebook</div>
+</div>
+</div>
+
+<button id="markerBtn" class="marker-btn" type="button">
+▶ <span id="markerTime">15:44</span>
+</button>
+</div>
+
+</div>
+
+<div id="facebook-read" class="facebook-read">
+<a href="#facebook-point" class="fb-btn">👉 Nhấn vào đây để đọc truyện tiếp nếu bạn từ Facebook sang</a>
+</div>
+<div id="story">Ba năm sau ngày ly hôn, Lý Thì Ngạn dẫn con trai tìm đến tôi. Sự nôn nóng hiện rõ trên mặt hắn khi cất lời: “Con trai chỉ lỡ miệng nói thích dì Nam Nam hơn thôi, có gì to tát đâu? Em định giận dỗi đến bao giờ nữa? Chuyện cũ bỏ qua đi, chúng ta tái hôn.”
+
+Lời đề nghị ấy khiến tôi ngẩn ra một lúc.
+
+Đến khi hoàn hồn, tôi bế cô con gái đang dụi mắt từ phòng ngủ bước ra, bình thản đối diện ánh mắt kinh ngạc của hắn: “Không! Tôi đã kết hôn và có con rồi.”
+
+-----
+
+Vừa dỗ con gái ngủ say, tôi định quay ra xem nốt bộ phim đang xem dở thì chuông cửa bất ngờ reo lên. Bước lại gần nhìn thử, tôi còn ngỡ mình nhìn nhầm. Người đứng ngoài cửa chính là Lý Thì Ngạn, người chồng cũ mà suốt ba năm qua tôi chưa một lần gặp lại.
+
+Những ngón tay thon dài của hắn gõ nhẹ lên cánh cửa: “Trình Lâm, mở cửa.”
+
+Tôi kéo cửa ra, nhìn hắn đầy khó hiểu: “Anh đến đây làm gì?”
+
+Ba năm trôi qua, thời gian chẳng để lại dấu vết gì trên diện mạo của Lý Thì Ngạn. Hắn vẫn điển trai y như trong ký ức của tôi.
+
+Vừa thấy tôi, hắn thoáng sững người. Nhưng chỉ chốc lát sau, nét sốt ruột quen thuộc đã hiện lên trên trán hắn: “Sao em ra mở cửa chậm thế?”
+
+Không đợi tôi mời, hắn tự ý dắt Lý Niệm Nam vào nhà, đảo mắt nhìn quanh căn hộ bằng ánh mắt coi thường: “Trình Lâm, ly hôn với anh xong, em phải chuyển vào một căn nhà như thế này sao? Căn biệt thự anh chia cho em lúc ly hôn đâu, sao không dọn đến đó mà ở?”
+
+Thật ra căn hộ này có giá trị không nhỏ, hơn hai mươi triệu. Tôi chọn nơi này chủ yếu vì nó nằm sát công ty tôi, đi bộ chỉ mất hai phút. Hơn nữa, đây còn là món quà chồng tôi đã tốn bao tâm sức để mua tặng.
+
+Nhưng tôi còn chưa kịp giải thích thì Lý Thì Ngạn đã thản nhiên ngồi xuống ghế sô pha, đưa tay về phía tôi ra lệnh: “Lại đây.”
+
+Hắn thừa hưởng trọn vẹn nét lai từ bà nội người Nga, lông mày sắc, hốc mắt sâu, ai bị hắn nhìn cũng thấy e dè trước khí thế ấy. May mà cặp kính gọng vàng trên sống mũi phần nào làm dịu đi vẻ sắc bén nơi đáy mắt. Năm xưa, chính gương mặt này đã khiến tôi mê muội đến mức sống chết không màng.
+
+Tôi nhíu mày chất vấn: “Lúc trước đã giao kèo, ly hôn rồi thì đôi bên không còn dính dáng gì đến nhau. Giờ anh dắt con trai đến đây là có ý gì?”
+
+Lý Thì Ngạn bật cười chế nhạo: “Thôi đi, anh biết thừa suốt ba năm qua em vẫn mong tái hôn với anh, chỉ là ngại không dám mở lời trước. Anh nhận là hồi đó anh với Nam Du có hơi thân thiết quá mức, con trai cũng lỡ nói vài câu làm em phật ý. Nhưng tính em cũng nóng quá, hở ra là đòi ly hôn bằng được.”
+
+Hắn đẩy nhẹ Lý Niệm Nam sang bên cạnh rồi nói tiếp: “Mấy năm nay Niệm Niệm cũng nhớ em lắm. Thằng bé biết lỗi rồi, cứ nằng nặc đòi đi tìm mẹ.”
+
+Tôi nhìn sang Lý Niệm Nam, trong lòng rối bời.
+
+Lúc chúng tôi chia tay, thằng bé mới tròn ba tuổi. Mấy năm không gặp, nó đã lớn vống lên nhiều, chẳng còn giống đứa trẻ nhỏ xíu trong trí nhớ của tôi. Hôm nay, vẻ chán ghét và cáu kỉnh nó từng dành cho tôi đã biến mất hẳn khỏi gương mặt ấy.
+
+Nó rụt rè ngước lên, giọng nhỏ nhẹ: “Mẹ... Con sai rồi. Con không nên nói muốn mẹ chết, cũng không nên đòi dì Nam Nam làm mẹ của con.”
+
+Nói xong, thằng bé nắm lấy tay tôi, làm nũng: “Mẹ về với con đi, Niệm Niệm nhớ mẹ lắm.”
+
+Tôi cúi nhìn nó, theo phản xạ lùi lại một bước để tránh bàn tay đang níu lấy mình. Lý Niệm Nam ngẩng đầu lên, mặt đầy hụt hẫng; có lẽ nó không hiểu vì sao tôi không dang tay ôm nó như ngày trước.
+
+Chỉ mình tôi hiểu rằng tôi không còn khả năng yêu thương đứa trẻ này nữa. Suốt ba năm ròng, tôi chưa một lần đến thăm nó, bởi hễ gặp mặt thằng bé là những ngày cuối cùng trước khi ly hôn lại ùa về rõ mồn một.
+
+Tôi vẫn nhớ như in buổi tối định mệnh ấy. Mười một giờ đêm, thằng bé vẫn nằng nặc đòi chơi iPad, miệng líu lo kể lần trước dì Nam Nam cho nó chơi trò chém hoa quả vui lắm.
+
+Cả ngày xoay quanh việc chăm nó khiến tôi mệt rã rời, chỉ biết nhẹ giọng dỗ dành: “Niệm Niệm ngoan, giờ muộn rồi, con đi ngủ đi, mai chơi tiếp nhé?”
+
+Nó đặt iPad xuống, bĩu môi. Tôi nằm xuống cạnh con, cơn buồn ngủ ập đến nặng trĩu, mí mắt díp lại không sao mở nổi.
+
+Đúng lúc tôi sắp thiếp đi, bên tai chợt vang lên tiếng thằng bé lẩm bẩm: “Giá như mẹ chết đi thì tốt biết mấy.”
+
+Tôi giật mình mở choàng mắt, tưởng mình nghe nhầm nên vội hỏi lại: “Niệm Niệm, con vừa nói gì cơ?”
+
+Lần đầu tiên trong đời, giọng nói non nớt trong trẻo của con trai lại khiến tôi hoang mang đến tột độ. Nỗi sợ hãi và cả sự ghê tởm trào lên, làm tôi toát mồ hôi lạnh. Dưới ánh trăng hắt qua cửa sổ, gương mặt thơ ngây của Lý Niệm Nam hiện ra rõ nét.
+
+Nó mở to đôi mắt đen láy, nhắc lại từng chữ một cách rành rọt: “Con nói, giá như mẹ chết đi thì tốt rồi. Như vậy cha mới cưới được dì Nam Nam, và dì ấy sẽ làm mẹ của con.”
+
+Tuổi còn quá nhỏ để hiểu hết sức nặng trong lời mình nói, nên vừa dứt câu nó đã nhắm mắt, nhanh chóng ngủ say. Còn tôi, những lời ấy đã quét sạch cơn buồn ngủ.
+
+Tôi nằm nhìn trân trân lên trần nhà, để mặc nước mắt không sao kìm nổi cứ lăn dài nơi khóe mắt. Mãi đến khi trời hửng sáng, Lý Thì Ngạn mới về. Hắn bảo mình bận tăng ca, nhưng trên người lại vương mùi nước hoa thoang thoảng, đúng thứ hương Nam Du vẫn dùng.
+
+Mọi khi, tôi hẳn đã làm ầm lên, cãi nhau với hắn một trận ra trò. Nhưng lần này, tôi không còn muốn tranh cãi hay gào thét nữa, chỉ bình thản nói: “Lý Thì Ngạn, chúng ta ly hôn đi.”
+
+Tôi đặt trước mặt hắn bản thỏa thuận ly hôn đã soạn sẵn từ trước. Thứ duy nhất tôi đòi hỏi là một nửa tài sản chung, còn quyền nuôi Lý Niệm Nam thì tôi quyết định từ bỏ.
+
+Thấy tôi tránh mặt Lý Niệm Nam, Lý Thì Ngạn không giấu nổi vẻ khó chịu, nhíu mày nói: “Hồi đó thằng bé mới lên ba, nó biết gì đâu. Toàn là lời trẻ con nói bừa, chẳng suy nghĩ gì cả.”
+
+Tôi vẫn điềm tĩnh đáp: “Lý Thì Ngạn, anh đưa nó về đi. Tôi đã tái hôn và có con khác rồi.”
+
+Hắn thoáng sững người, rồi chân mày càng nhíu chặt, nụ cười cợt mỉa mai hiện rõ trên mặt: “Trình Lâm, em bịa chuyện ngày càng tùy tiện rồi đấy. Dù em hết tình cảm với anh thì cũng phải nghĩ cho con trai chúng ta chứ. Niệm Niệm là đứa trẻ em mang nặng đẻ đau mười tháng mới sinh ra, ngày xưa nó chỉ ho một tiếng thôi là em đã lo đứng ngồi không yên cả buổi, giờ sao em nỡ để nó thành đứa trẻ không có mẹ?”
+
+Đúng lúc ấy, Trình Nhi ôm chú thỏ bông màu hồng phấn, vừa dụi mắt vừa từ phòng ngủ đi ra. Thấy người lạ trong phòng khách, con bé thoáng ngẩn ra, rồi theo bản năng chạy đến níu chặt tay tôi, hỏi nhỏ xíu: “Mẹ ơi, hai người này là ai thế ạ?”
+
+Phòng khách bỗng im bặt. Lý Thì Ngạn cứng đờ người, nhưng hắn chưa kịp mở miệng thì Lý Niệm Nam đã hằm hằm bước đến trước mặt Trình Nhi, quát lên: “Bà ấy là mẹ tao, mày là đứa nào?”
+
+Trình Nhi một tay ôm khư khư tai chú thỏ hồng, tay kia nắm chặt tay tôi không buông, lớn tiếng cãi lại: “Đây là mẹ của em, anh không được gọi bà ấy là mẹ! Mẹ bảo mẹ chỉ có một mình em là bảo bối thôi!”
+
+Nghe vậy, Lý Niệm Nam đưa tay đẩy mạnh Trình Nhi ra.
+
+Con bé cũng chẳng vừa, lập tức vung chú thỏ bông đánh trả. Tôi đành bước tới tách hai đứa ra. Bị ngăn lại, Lý Niệm Nam tủi thân vô cùng, hai vành mắt đỏ hoe, nghẹn ngào gọi tôi: “Mẹ...”
+
+Thấy anh trai rơi nước mắt, Trình Nhi cũng khóc òa theo, nước mắt lã chã tuôn rơi. Con bé giơ đôi tay nhỏ xíu về phía tôi, mếu máo: “Mẹ ơi, bế con!”
+
+Tôi khựng lại một nhịp, rồi cúi xuống bế bổng con bé lên lòng.
+
+Lý Niệm Nam trân trối nhìn tôi, vẻ mặt không sao tin nổi. Nước mắt thằng bé ướt đẫm cả khuôn mặt, thân hình nhỏ bé run lên bần bật.
+
+Tôi vừa vỗ lưng dỗ Trình Nhi, vừa nhìn thẳng Lý Thì Ngạn, nói rành rọt: “Những gì tôi vừa nói là sự thật. Sau khi ly hôn với anh, tôi đã đi bước nữa và sinh thêm con. Con bé năm nay cũng ba tuổi rồi. Anh bỏ ý định tái hôn đi, cứ cưới Nam Du rồi hai người sống vui vẻ với nhau là được.”
+
+Lý Thì Ngạn bất ngờ đứng bật dậy, sải bước tới nắm chặt cổ tay tôi, vẻ mặt đầy hoang mang. Gương mặt hắn lúc này trông thật nực cười và ngớ ngẩn. Hắn lẩm bẩm “Không thể nào”, chẳng rõ là đang chất vấn tôi hay đang tự thuyết phục chính mình.
+
+“Trình Lâm, chẳng phải em yêu anh sâu đậm, thương con chúng ta đến thế sao? Làm sao em có thể lấy người đàn ông khác? Hồi anh nhắc chuyện sinh đứa thứ hai, chẳng phải em từ chối vì sợ Niệm Niệm không còn là con một sẽ bị thiệt thòi sao? Giờ em lấy tư cách gì mà đi sinh con với kẻ khác?”
+
+Hắn lấy lại bình tĩnh khá nhanh. Ánh mắt lướt qua người Trình Nhi vài lượt, hắn quay sang gặng hỏi tôi: “Đứa bé này là giọt máu của tôi đúng không? Có phải lúc chúng ta ly hôn em đã mang thai nó rồi không?”
+
+Tôi chưa kịp phủ nhận thì Trình Nhi đã nhanh nhảu lên tiếng trước: “Chú không phải ba cháu, ba cháu đẹp trai hơn chú nhiều!”
+
+Sắc mặt Lý Thì Ngạn lập tức biến đổi, bàn tay siết cổ tay tôi càng thêm mạnh bạo, đau đến mức tôi phải lùi ra sau: “Lý Thì Ngạn, buông tay ra ngay, anh làm tôi đau đấy!”
+
+Đúng lúc đôi bên đang giằng co căng thẳng, tiếng chuông xác nhận mật khẩu bỗng vang lên từ phía cửa ra vào.
+
+Cánh cửa mở tung với một tiếng “cạch”. Mạnh Sầm An sải bước vào nhà, ánh mắt lướt qua tôi và Lý Thì Ngạn một lượt, rồi anh tiến thẳng tới, dứt khoát gỡ bàn tay đang ghì lấy tôi của hắn ra.
+
+Sau đó, anh đón Trình Nhi từ tay tôi, bế gọn lên. Giữa những ngày cuối tháng Mười Hai giá rét, chiếc áo khoác len của anh vẫn còn vương hơi lạnh bên ngoài, nhưng lòng bàn tay anh lại ấm vô cùng.
+
+Anh dịu dàng xoa nhẹ cổ tay tôi, chỗ vừa bị Lý Thì Ngạn bóp đến đỏ ửng. Thấy cảnh đó, sắc mặt Lý Thì Ngạn tối sầm như tro tàn.
+
+Mạnh Sầm An khẽ nhướng mày nhìn kẻ đang bừng bừng lửa giận kia, môi nở nụ cười nhạt, rồi quay sang hỏi tôi: “Nhà mình có khách tới chơi, sao em không nhắn báo trước cho anh?”
+
+Tôi hạ giọng đáp khẽ: “Hắn tự ý dẫn con trai đến đây. Em cũng không rõ hắn tìm đến có mục đích gì.”
+
+Lòng thấy phiền muộn, tôi nói tiếp: “Lẽ ra Trình Nhi đã ngủ say rồi, nhưng nghe tiếng ồn ngoài này nên con tỉnh giấc. Sáng mai con còn phải đi nhà trẻ.”
+
+“Vậy mai xin cho con nghỉ một hôm đi. Ngày mai anh cũng thu xếp nghỉ làm, đưa hai mẹ con em đi chơi.”
+
+Nghe lời hứa của anh, con bé reo lên phấn khích: “Ba là tuyệt vời nhất!”
+
+Lý Thì Ngạn phóng ánh nhìn lạnh lẽo qua cả gia đình ba người chúng tôi. Chẳng cần ai giải thích, những đường nét giống nhau như đúc giữa Mạnh Sầm An và Trình Nhi cũng đã nói lên tất cả.
+
+Bàn tay buông thõng bên hông hắn bất giác siết chặt thành nắm đấm, giọng nói bỗng sắc lạnh: “Trình Lâm, em thực sự đã kết hôn với người đàn ông này sao?”
+
+“Hoàn toàn chính xác.” Mạnh Sầm An trả lời thay tôi: “Đám cưới được tổ chức ba năm trước, ngay tại vùng Tuscany của nước Ý.”
+
+Anh khẽ nhếch môi, trên gương mặt điển trai thoáng hiện nụ cười thương hại dành cho Lý Thì Ngạn: “Ban đầu tôi cũng định gửi thiệp mời anh đến chung vui, dù sao anh cũng từng là chồng cũ của Lâm Lâm, hai người cũng có một quãng thời gian gắn bó. Tiếc là Lâm Lâm bảo cô ấy không muốn thấy mặt anh trong ngày trọng đại của đời mình.”
+
+Sắc mặt Lý Thì Ngạn khó coi đến cực điểm.
+
+Tôi liếc nhìn gương mặt còn đẫm nước mắt của Lý Niệm Nam, khẽ thở dài: “Lý Thì Ngạn, hôm ra tòa chúng ta đã thỏa thuận rạch ròi mọi chuyện, giờ giữa hai ta không còn ai nợ ai nữa.”
+
+“Không ai nợ ai?” Lý Thì Ngạn bật ra một tràng cười quái gở: “Trình Lâm, năm xưa người nói yêu anh là em, người quỳ rạp dưới đất như con chó để van xin anh đừng rời bỏ cũng là em. Vậy mà giờ em dám đứng trước mặt anh tuyên bố hai ta không nợ nần gì nhau sao?”
+
+Hắn lại định chộp lấy cổ tay tôi, nhưng Mạnh Sầm An đã kịp chặn lại, siết chặt cổ tay hắn. Tôi nhận ra anh đang gắng kiềm chế cơn thịnh nộ vì có Trình Nhi ở đây, nhưng mu bàn tay anh vẫn hằn lên từng đường gân xanh.
+
+Anh lên tiếng: “Đề nghị anh giữ thái độ tôn trọng với vợ tôi.”
+
+Bầu không khí căng thẳng làm Trình Nhi hoảng sợ bật khóc. Tôi vội bước đến đứng sát bên Mạnh Sầm An, dịu dàng xoa đầu dỗ con bé: “Không sao đâu bảo bối, có ba mẹ ở đây rồi, con đừng sợ.”
+
+Gia đình ba người chúng tôi đứng kề vai nhau, đối diện hai cha con Lý Thì Ngạn và Lý Niệm Nam. Khoảng cách giữa đôi bên thật ra chẳng xa, nhưng cứ như có một bức tường vô hình khổng lồ chắn ngang ở giữa.
+
+Tôi trầm giọng nói: “Lý Thì Ngạn, quả thực trước kia tôi từng yêu anh rất nhiều, cũng từng dành trọn tình thương cho Lý Niệm Nam. Ngay cả khi tên của thằng bé là do một người phụ nữ khác đặt, tôi vẫn yêu nó vô điều kiện, bởi nó là giọt máu tôi dứt ruột đẻ ra. Nhưng đến giờ phút này, tôi đã hết yêu anh, và tình cảm dành cho Lý Niệm Nam cũng không còn nữa.”
+
+Thằng bé định bước lại gần nhưng e dè không dám, chỉ biết đứng chôn chân tại chỗ, nức nở gọi: “Mẹ ơi, mẹ đừng bỏ rơi con mà.”
+
+Lý Thì Ngạn chẳng buồn bận tâm tới tiếng khóc của con trai. Hắn chỉ lặng lẽ nhìn chằm chằm vào tôi hồi lâu, rồi khóe môi nhếch lên thành một nụ cười, nhưng đáy mắt lại lạnh lẽo chẳng chút ý cười: “Trình Lâm, em đúng là nhẫn tâm thật đấy.”
+
+Sau khi cha con Lý Thì Ngạn rời đi, Mạnh Sầm An vẫn đưa Trình Nhi về phòng ngủ như mọi ngày, kiên nhẫn kể chuyện cổ tích dỗ con rồi đặt một nụ hôn lên trán con bé trước khi ra ngoài. Vẻ điềm nhiên, bình thản đến lạ của anh lại càng khiến tôi bất an.
+
+Mạnh Sầm An vốn là người như vậy. Hồi mới quen, tôi vẫn lầm tưởng anh là mẫu đàn ông trưởng thành, lịch thiệp, lòng dạ khoan dung độ lượng. Mãi đến khi thật sự yêu nhau, tôi mới biết người đàn ông này thực chất cực kỳ hẹp hòi, hễ thấy tôi trò chuyện với bất kỳ người khác giới nào bên ngoài là anh lại nổi cơn ghen.
+
+Tắm xong, anh khoác chiếc áo choàng tắm màu xám bước ra khỏi phòng tắm. Sợi dây lưng thắt hờ ngang eo, cổ áo trễ sâu để lộ khuôn ngực săn chắc đầy nam tính. Những giọt nước chưa lau khô trên mái tóc đen nhánh khẽ nhỏ xuống, rồi nhanh chóng mất hút nơi vòm ngực vạm vỡ.
+
+Tôi đưa tay kéo lỏng nút thắt dây áo choàng của anh, ghé sát tai thì thầm: “Ông xã, tối nay có nộp thuế lương thực định kỳ không anh?”
+
+Anh từ chối ngay, vẻ mặt nghiêm túc và chính trực: “Khuya rồi, sáng mai anh còn phải dậy sớm đi làm.”
+
+Tôi thầm trợn mắt. Ăn mặc phong phanh thế này chẳng phải cố tình quyến rũ tôi thì là gì?
+
+Ngày thường, hễ nhắc đến chuyện ân ái là anh còn hăng hơn cả tôi. Tuần nào cũng có một hai hôm anh hành tôi mệt lử đến mức không xuống nổi giường, rồi chính anh lại tự ý nghỉ làm, nằm lì ôm tôi cả ngày. Vậy mà hôm nay lại bày đặt viện cớ phải đi làm.
+
+Đường đường là Tổng giám đốc đứng đầu cả một tập đoàn, lẽ nào còn có cấp trên nào giám sát giờ giấc của anh? Người đàn ông này chắc chắn đang làm bộ làm tịch.
+
+Biết tỏng anh lại đang lên cơn ghen, tôi bật cười hì hì, vòng tay ôm chặt cổ anh làm nũng: “Nhưng em đang muốn lắm rồi.”
+
+Mạnh Sầm An liếc tôi một cái, giọng điệu hơi quái gở: “Hồi trước ở bên chồng cũ, em cũng hay ôm ấp làm nũng với hắn thế này à?”
+
+Tôi lắc đầu phủ nhận ngay: “Làm gì có, chưa từng bao giờ luôn. Anh đừng nhắc đến người đó nữa.”
+
+Anh đẩy tôi ngã xuống chiếc giường êm, ánh mắt từ trên cao nhìn xuống đầy áp đảo, tay còn lại thành thục tháo tung dây lưng áo choàng: “Hắn mạnh hơn hay anh mạnh hơn?”
+
+Tôi không nhìn rõ nét mặt anh lúc ấy, chỉ cảm nhận được từng chuyển động của anh càng lúc càng mãnh liệt. Suốt đêm đó, mọi chuyện trên giường cứ quẩn quanh bóng dáng người chồng cũ của tôi. Cứ như cái tên Lý Thì Ngạn đã vô tình thành chất xúc tác trong trò chơi tình ái của hai vợ chồng.
+
+Đến phút cuối, Mạnh Sầm An ghì chặt tôi vào lòng, hơi thở nóng rực phả bên tai, giọng khàn đặc: “Giờ ai mới là người đàn ông của em? Em khao khát ai?”
+
+Tôi kiệt sức gục đầu lên vai anh, thều thào đáp: “Em muốn Mạnh Sầm An!”
+
+Anh bật cười trầm thấp, vuốt nhẹ mái tóc ướt đẫm mồ hôi của tôi, khen: “Ngoan lắm.”
+
+Đêm ấy là lần đầu tiên tôi mơ thấy Lý Thì Ngạn sau một quãng thời gian dài đằng đẵng. Thuở mới ly hôn, gần như đêm nào tôi cũng gặp ác mộng về hắn, rồi choàng tỉnh giữa đêm với hai hàng nước mắt. Nhưng từ ngày gặp và nên duyên với Mạnh Sầm An, những ký ức cũ kỹ ấy hiếm khi còn len vào giấc ngủ của tôi.
+
+Trong cơn mê man, tôi mơ hồ biết mình đang lạc vào một giấc chiêm bao. Nhưng lý trí hoàn toàn bất lực, tôi chẳng thể kiểm soát bản thân hay cố tỉnh dậy, chỉ đành đứng nhìn chính mình trải qua những mảnh ký ức đau lòng ấy thêm một lần nữa.
+
+Tôi đã ôm mối tình đơn phương với Lý Thì Ngạn từ hồi còn học trung học cơ sở. Chỉ vì khao khát thi đỗ vào cùng trường cấp ba với hắn, ngày nào tôi cũng vùi đầu vào sách vở, rồi xuất sắc lọt vào top ba học sinh đứng đầu lớp. Cuối cùng, ước nguyện học chung trường với hắn cũng thành hiện thực.
+
+Hôm tựu trường đi báo danh, tôi lấy hết can đảm đi tìm hắn để thổ lộ, nào ngờ lại bắt gặp cảnh hắn đang tỏ tình với Nam Du. Trong mắt mọi người, họ vốn là một đôi thanh mai trúc mã trời sinh, cả hai đều nổi bật giữa đám đông đến mức chỉ cần liếc qua là nhận ra ngay.
+
+Đến tôi cũng không thể phủ nhận hai người họ thật sự rất xứng đôi.
+
+*****
+
+Suốt ba năm trung học, hai người họ quấn quýt bên nhau không rời nửa bước. Có điều, cả hai đều mang cái tôi quá cao nên những trận cãi vã là chuyện khó tránh.
+
+Lý Thì Ngạn từ nhỏ đã kiêu ngạo, chưa từng biết cúi đầu nhượng bộ ai, nên những cuộc chiến tranh lạnh giữa họ cứ kéo dài triền miên, đến mức Nam Du cũng dần cạn sức chịu đựng. Những ngày cận kề lễ tốt nghiệp, hai người lại nổ ra một trận tranh cãi kịch liệt nữa.
+
+Cô ta đưa cho Lý Thì Ngạn xem giấy báo trúng tuyển của Đại học Cambridge, đôi mắt đỏ hoe nhìn hắn: “Lý Thì Ngạn, chỉ cần anh mở lời giữ em lại, em sẽ lập tức từ bỏ chuyến đi này.”
+
+Khi ấy, Lý Thì Ngạn còn trẻ, bồng bột và ngông cuồng, chỉ thản nhiên đáp: “Vậy thì tốt quá, chúc mừng em. Em cứ việc đi đi.”
+
+Hai người cứ thế đường ai nấy đi, không một lời níu kéo. Nhưng sau khi Nam Du rời khỏi đất nước, Lý Thì Ngạn mới bắt đầu thấm nỗi khó chịu trong lòng. Hắn lao vào rượu chè, cặp kè hết cô gái này đến cô gái khác, thậm chí còn tham gia cả những cuộc đua xe liều lĩnh.
+
+Chính trong giai đoạn sa sút ấy của hắn, tôi mới có cơ hội tiến lại gần hơn.
+
+Tôi không còn nhớ nổi mình đã bao lần vất vả dìu hắn say mèm như chết ra khỏi quán bar, rồi chật vật đưa hắn về tận nhà. Đêm nào tôi cũng tự tay nấu canh giải rượu cho hắn uống, sáng sớm lại lọ mọ dậy nấu cháo nóng chăm hắn. Bạn bè xung quanh mỉa mai gọi tôi là kẻ lụy tình hạ mình, nhưng tôi vô cùng chán ghét cách gọi đó.
+
+Tôi luôn tâm niệm rằng mình thật lòng thích hắn. Mà đã yêu một người, muốn dành cho người ấy những điều tốt đẹp nhất thì có gì sai?
+
+Những ngày đầu, Lý Thì Ngạn ghét sự xuất hiện phiền phức của tôi, thẳng thừng đuổi tôi cút đi và bảo đừng làm mấy chuyện thừa thãi vô ích. Nhưng dần dà, hắn cũng quen với việc lúc nào cũng có tôi túc trực bên cạnh, rồi ngầm chấp nhận sự tồn tại của tôi trong cuộc sống của hắn.
+
+Thậm chí có lần, sau khi uống quá chén, hắn níu chặt lấy tay tôi, lần đầu tiên chủ động giữ tôi ở lại. Hơi thở nóng hổi nồng nặc mùi rượu phả sát bên tai, bàn tay hắn bắt đầu lần khắp người tôi, trong khi môi vẫn mấp máy gọi tên một người con gái khác.
+
+Tôi lập tức nắm chặt cổ tay hắn, nhắc rõ ràng: “Lý Thì Ngạn, em là Trình Lâm, không phải Nam Du.”
+
+Hắn khẽ bật cười trầm thấp, cúi xuống ngậm lấy vành tai tôi, thì thầm: “Anh biết chứ.”
+
+Toàn thân tôi run lên, bàn tay đang gồng lên phòng bị cũng buông lỏng lúc nào không hay.
+
+Đêm ấy là lần đầu tiên của tôi, nhưng Lý Thì Ngạn không có chút dịu dàng nào, hành xử vô cùng thô bạo. Trải nghiệm đau đớn đó để lại trong tôi nỗi ám ảnh tâm lý nặng nề về chuyện chăn gối, khiến tôi từng lầm tưởng chuyện thân mật nam nữ vốn dĩ phải đau đớn đến vậy. Dẫu thế, lòng tôi vẫn ngập tràn hạnh phúc.
+
+Tôi tự huyễn hoặc mình rằng phải chăng sự chân thành của tôi cuối cùng cũng khiến Lý Thì Ngạn rung động. Phải chăng trong tim hắn cũng đã có chút tình cảm dành cho tôi?
+
+Quả nhiên, sáng sớm hôm sau, sau khi lặng lẽ nhìn vết máu đỏ trên ga giường hồi lâu, hắn lên tiếng đề nghị: “Trình Lâm, chúng ta chính thức ở bên nhau đi.”
+
+Mọi chuyện diễn ra chóng vánh như thế đấy, không hoa tươi rực rỡ, không lời tỏ tình ngọt ngào, càng chẳng có chút lãng mạn nào. Sau một buổi sáng hỗn loạn, tôi chính thức trở thành bạn gái của hắn.
+
+Chỉ một tháng sau, thấy kỳ kinh nguyệt mãi không đến, tôi mua que thử thai về kiểm tra, rồi bàng hoàng phát hiện mình đã mang bầu. Nghe tin ấy, gương mặt Lý Thì Ngạn không hề lộ chút vui sướng nào.
+
+Sau một hồi im lặng, hắn điềm tĩnh quyết định: “Nếu đã vậy thì chúng ta tổ chức đám cưới đi.”
+
+Niềm vui vỡ òa khiến tôi mừng như mở cờ trong bụng, hạnh phúc đến choáng váng. Suốt quãng thời gian mang thai nặng nhọc, tôi vẫn tất bật tự tay lên kế hoạch trang trí cho hôn lễ trong mơ của mình. Tôi ngây thơ tin rằng cuối cùng mình cũng chạm tới bến bờ hạnh phúc.
+
+Mãi về sau, tôi mới đau đớn biết được sự thật. Đúng ngày Lý Thì Ngạn mượn rượu giải sầu rồi xảy ra chuyện với tôi, Nam Du vừa đăng lên WeChat cá nhân tấm ảnh chụp chung tình tứ với bạn trai mới.
+
+Hóa ra hắn chỉ vì muốn trút cơn giận dỗi Nam Du nên mới nhắm mắt cưới tôi làm vợ.
+
+Cuộc cãi vã đầu tiên giữa tôi và Lý Thì Ngạn nổ ra vào ngày hắn quyết định đặt tên con trai là Lý Niệm Nam. Lúc vượt cạn sinh thằng bé, tôi gặp biến chứng băng huyết vô cùng nguy hiểm. Vừa tỉnh lại sau ca cấp cứu thập tử nhất sinh, nghe cái tên hắn chọn cho con, tôi suýt ngất lịm lần nữa.
+
+Tôi chín tháng mười ngày mang nặng đẻ đau, suýt mất mạng mới sinh được thằng bé, vậy mà hắn nhẫn tâm lấy tên một người phụ nữ khác đặt cho con ruột của tôi.
+
+Cơ thể sau sinh suy kiệt đến mức tôi không nhấc nổi chân xuống giường, chỉ biết nằm đó vừa rơi nước mắt vừa tranh cãi kịch liệt với hắn. Đáp lại nỗi đau của tôi, Lý Thì Ngạn chỉ lạnh lùng bỏ lại một câu: “Em tự suy diễn quá nhiều rồi.”
+
+Cái tên ấy cắm sâu vào đáy tim tôi như một chiếc gai nhọn, tuy không khiến máu chảy đầm đìa nhưng quanh năm suốt tháng cứ âm ỉ nhức nhối.
+
+Dẫu vậy, tôi vẫn chọn nhẫn nhịn cho qua, vì tôi quá yêu hắn và cũng hết mực thương con. Hơn nữa, Nam Du dù sao cũng chỉ là chuyện của quá khứ; tôi luôn tự nhủ chỉ cần ba người chúng tôi sống hòa thuận thì sớm muộn gì hắn cũng quên được bóng hình cô ta.
+
+Quả thực, từ khi lên chức cha, Lý Thì Ngạn có vẻ đã dần thu tâm dưỡng tính. Chiều nào tan làm, hắn cũng không tụ tập chơi bời bên ngoài nữa mà tranh thủ về nhà sớm quây quần bên mẹ con tôi, mỉm cười dịu dàng ngắm tôi bế ẵm con nhỏ.
+
+Có hôm hắn còn càu nhàu chuyện Lý Niệm Nam hay quấy khóc ban đêm làm tôi mất ngủ đến thâm quầng mắt. Những lúc ấy, hắn ân cần bảo tôi cứ yên tâm ngủ tiếp, rồi tự mình dậy dỗ thằng bé.
+
+Giữa đêm khuya thanh vắng, hắn còn tựa đầu lên ngực tôi, khẽ cười hỏi nhỏ: “Chỗ này của em có bị căng tức không, có cần anh giúp một tay không?”
+
+Những đêm ân ái mặn nồng ấy đẹp như một giấc chiêm bao. Tôi ngây dại đắm chìm trong thứ mật ngọt tẩm độc dược đó, mù quáng tin rằng cuối cùng trái tim hắn cũng thuộc về mình.
+
+Cho đến một ngày, việc làm ăn của cha Nam Du thua lỗ nặng, gia tộc họ Nam tuyên bố phá sản. Nam Du lập tức thu xếp hành lý về nước.
+
+Đến tận hôm nay, tôi vẫn không muốn gợi lại quãng thời gian đen tối đầy ám ảnh ấy.
+
+Việc đầu tiên Nam Du làm khi vừa đặt chân về nước là hẹn riêng Lý Thì Ngạn đi ăn tối. Cô ta thanh minh rằng người bạn trai ngoại quốc kia chỉ là một màn kịch. Năm xưa, vì giận thái độ lạnh nhạt của Lý Thì Ngạn nên cô ta mới bồng bột nhận lời yêu anh chàng đó, và đến giờ đang vô cùng hối hận.
+
+Từ sau buổi gặp ấy, giờ về nhà của Lý Thì Ngạn ngày một muộn. Thậm chí nhiều đêm hắn chẳng thèm về lấy một lần.
+
+Giấc mộng gia đình êm ấm của tôi bị cô ta phá nát dễ như trở bàn tay. Nhưng vì tương lai của con trai, tôi vẫn cắn răng chịu đựng tất cả.
+
+Lý Niệm Nam lớn lên từng ngày. Thằng bé đã bập bẹ gọi mẹ, và nhất định không chịu nhắm mắt nếu thiếu hơi ấm dỗ dành của tôi. Mỗi lần thấy bóng tôi, nó lại lạch bạch chạy tới như một chú vịt con, cất giọng non nớt ngọt ngào: “Mẹ ơi, chờ con với!”
+
+Thằng bé là con tôi, là khúc ruột tôi mang nặng đẻ đau sinh ra, tôi thật sự không đành lòng để con lớn lên trong cảnh thiếu vắng tình thương của cha. Vì thế, hết đêm này qua đêm khác, tôi nuốt nước mắt vào trong, nhắm mắt làm ngơ trước mối quan hệ mập mờ giữa Lý Thì Ngạn và Nam Du. Tiếc là hai kẻ ấy chẳng hề biết điểm dừng.
+
+Khi Lý Niệm Nam cứng cáp hơn một chút, Lý Thì Ngạn thậm chí còn công khai dẫn thằng bé đi gặp Nam Du. Tôi chỉ biết chuyện khi thấy nó ôm một đống đồ chơi mới tinh về nhà, gương mặt rạng rỡ khoe với tôi: “Dì Nam tốt với con lắm, lần sau con lại muốn đi chơi với dì ấy nữa!”
+
+Lý Thì Ngạn đứng cạnh, buông một câu hờ hững: “Chiều nay anh tình cờ gặp Nam Du. Cô ấy bảo đây là lần đầu gặp Niệm Nam nên tiện tay mua cho thằng bé ít đồ chơi làm quà.”
+
+Tối muộn hôm ấy, lúc hắn lại gần đòi thân mật, tôi bỗng ngửi thấy mùi nước hoa Penhaligon's còn vương trên quần áo hắn. Cơn buồn nôn ập tới, tôi đẩy mạnh hắn ra rồi lao vào nhà vệ sinh, nôn thốc nôn tháo.
+
+Lý Thì Ngạn đứng tựa cửa phía sau, lạnh lùng chất vấn: “Trình Lâm, em đang tỏ ra ghê tởm anh đấy à?”
+
+Tôi phải bám chặt thành bồn cầu hồi lâu mới gượng đứng dậy được. Ngước lên, tôi bắt gặp gương mặt trắng bệch không còn giọt máu của chính mình phản chiếu trong gương.
+
+Đêm đó tôi ôm gối ra ngủ ngoài phòng khách. Và từ sau biến cố ấy, tôi chính thức ngủ riêng phòng với Lý Thì Ngạn.
+
+Tôi kiên quyết cấm hắn đưa Lý Niệm Nam đi gặp Nam Du nữa. Nhưng Nam Du lại hết lần này đến lần khác thúc giục Lý Thì Ngạn dẫn thằng bé tới chơi với cô ta.
+
+Cũng vì chuyện này mà lần đầu tiên trong đời, tôi mất hết lý trí, làm ầm lên chẳng giữ nổi chút thể diện nào. Tôi điên cuồng đập vỡ hết đồ đạc trong nhà, gào thét cãi vã với hắn một trận kinh thiên động địa.
+
+Lý Niệm Nam đứng nép một bên, hoảng sợ đến khóc nấc từng hồi, miệng gào: “Con không cần mẹ nữa, con chỉ muốn dì Nam Nam thôi, huhu cha ơi mau dẫn con đi tìm dì Nam Nam đi!”
+
+Tôi muốn rèn cho Lý Niệm Nam những thói quen sinh hoạt lành mạnh từ tấm bé, nên luôn nghiêm khắc hạn chế đồ ngọt và quà vặt, cũng không chiều mua đồ chơi vô tội vạ. Mỗi ngày tôi kiên nhẫn dạy con học chữ, và vì lo mắt thằng bé bị cận sớm nên kiểm soát chặt thời gian con xem tivi và dùng iPad.
+
+Ngược lại, Nam Du lúc nào cũng chiều theo ý nó, dẫn đi chơi khắp nơi, mặc sức cho ăn đồ vặt, nuông chiều mọi yêu sách vô lý. Một đứa trẻ chưa hiểu chuyện như nó dần quyến luyến và phụ thuộc vào cô ta.
+
+Thằng bé bắt đầu chống đối sự dạy dỗ của tôi, ngày nào cũng ngóng được đi gặp Nam Du. Đau đớn hơn, tôi còn vô tình nghe nó lén thủ thỉ với Lý Thì Ngạn: “Cha ơi, con không thích mẹ chút nào, cha cho mẹ đi khỏi nhà mình để dì Nam Nam về làm mẹ con được không?”
+
+Suốt đêm đó tôi không sang ngủ cùng Lý Niệm Nam nữa, chỉ nhốt mình trong phòng, khóc cạn nước mắt đến tận sáng. Tôi hoàn toàn bế tắc, không hiểu sao cuộc đời mình lại trượt dài đến nông nỗi này.
+
+Người đàn ông tôi hết lòng yêu thương và đứa con tôi đánh đổi cả mạng sống để sinh ra, rốt cuộc lại chẳng hề do dự vứt bỏ tôi để chọn một người đàn bà khác.
+
+Cho đến lúc tận tai nghe Lý Niệm Nam nói ra lời nguyền rủa, mong tôi chết đi để Nam Du đường hoàng làm mẹ nó, trái tim tôi đã hoàn toàn nguội lạnh. Tôi từng nghĩ mình sẽ đau khổ vật vã lắm. Nhưng kỳ lạ thay, thứ duy nhất xâm chiếm tôi lúc ấy chỉ là nỗi mệt mỏi rã rời.
+
+Sức lực trong người như bị rút cạn, đến mí mắt cũng nặng trĩu, không sao gượng mở nổi.
+
+Ngẫm lại cả chặng đường đã qua, hóa ra từ đầu đến cuối chỉ có mình tôi cố chấp cưỡng cầu những thứ vốn chẳng thuộc về mình. Đến giây phút này, tôi thật sự kiệt sức rồi. Tôi chợt tỉnh ngộ: đã không thể níu giữ thì chi bằng buông tay, để mọi thứ trôi đi.
+
+Tôi đặt lá đơn ly hôn đã ký sẵn trước mặt Lý Thì Ngạn. Khi ấy, hắn vẫn đinh ninh tôi sẽ sống chết tranh giành quyền nuôi con với hắn. Nhưng tôi chỉ bình thản buông một câu: “Cả anh lẫn thằng bé, tôi đều không cần nữa.”
+
+Mạnh Sầm An có sở thích đặc biệt với các buổi đấu giá nghệ thuật và trang sức. Bình thường tôi chẳng mấy mặn mà với kiểu sự kiện này, nhưng hôm nay tình cờ lướt qua cuốn danh mục vật phẩm, ánh mắt tôi bị níu lại bởi một chiếc nhẫn kim cương hồng tuyệt đẹp, và trong lòng chợt muốn sở hữu nó.
+
+Mạnh Sầm An vốn rất chiều tôi, thích tặng quà cho tôi, nhất là trang sức đắt tiền. Được anh cưng chiều lâu ngày, tôi cũng dần quen với việc yêu thích những món đồ xa xỉ lộng lẫy như thế.
+
+Thấy mắt tôi cứ dừng mãi trên trang giấy, anh khẽ hỏi: “Em ưng chiếc nhẫn này à?”
+
+Tôi gật đầu, quay sang làm nũng: “Ông xã mua tặng em chiếc này được không?”
+
+Hồi sống với Lý Thì Ngạn, phần lớn thời gian đều là tôi tất bật chăm lo cho hắn, chưa một lần dám mở miệng làm nũng. Có lẽ sâu trong tiềm thức, tôi luôn mặc định quyền nhõng nhẽo là đặc quyền chỉ dành cho những người thật sự được yêu thương.
+
+Vậy mà suốt ba năm làm vợ Mạnh Sầm An, tôi ngày càng thích làm nũng, đôi khi còn được chiều đến sinh hư, chẳng chút kiêng dè. Anh bật cười dịu dàng, đáp ngay: “Được chứ.”
+
+Giá khởi điểm của chiếc nhẫn được công bố là mười hai triệu. Lập tức, nhiều người trong khán phòng giơ bảng trả giá: “Mười ba triệu.” “Mười bốn triệu.” “Mười lăm triệu.” “Mười tám triệu.”
+
+Mạnh Sầm An điềm tĩnh giơ bảng: “Hai mươi triệu.”
+
+Anh vừa dứt lời, từ hàng ghế bên cạnh vang lên một giọng nữ quen tai đến lạ: “Hai mươi mốt triệu.”
+
+Tôi theo phản xạ nghiêng người nhìn sang, và bắt gặp Nam Du đang nép sát vai Lý Thì Ngạn, nhếch môi cười khiêu khích với tôi.
+
+Sau ba năm, nhan sắc cô ta có phần mặn mà hơn xưa, da trắng mịn căng bóng, vóc dáng vẫn cân đối quyến rũ.
+
+Sắc mặt Mạnh Sầm An vẫn bình thản, không gợn sóng, anh tiếp tục giơ bảng nâng giá. Nam Du mân mê lọn tóc xoăn, ngước mắt cười tủm tỉm, nũng nịu với Lý Thì Ngạn: “Thì Ngạn, em cũng mê chiếc nhẫn này lắm, anh mua tặng em đi được không?”
+
+Lý Thì Ngạn liếc về phía tôi một cái lạnh lùng rồi nhanh chóng quay mặt đi. Hắn tiếp tục giơ bảng, chớp mắt đã đẩy giá lên hai mươi ba triệu.
+
+Hai người đàn ông cứ thế lao vào cuộc rượt đuổi giá không khoan nhượng. Chiếc nhẫn kim cương hồng ấy lẽ ra định giá tối đa chỉ khoảng ba mươi triệu, vậy mà qua màn tranh giành của họ đã vọt lên hơn năm mươi triệu, khiến người điều hành phiên đấu giá cười tươi đến mức gần như cứng đờ.
+
+Tôi vội giữ chặt cánh tay Mạnh Sầm An để ngăn anh giơ bảng tiếp, nào ngờ anh lại định dùng bàn tay kia nâng bảng lên. Tôi đành cắn răng gượng cười khuyên: “Ông xã à, em hết thích chiếc nhẫn đó rồi, hay là anh chuyển thẳng năm mươi triệu này vào tài khoản cho em tiêu còn hơn.”
+
+Anh quay sang nhìn tôi, đôi mày khẽ cau lại đầy hiếu thắng: “Anh không muốn thua hắn.”
+
+“Nhưng em thấy xót tiền lắm!” Tôi bắt đầu sốt ruột ra mặt: “Tiền của anh cũng là tiền của em, em xót lắm rồi. Anh mà còn giơ bảng thêm lần nữa thì tối nay ra phòng khách mà ngủ!”
+
+Nghe lời đe dọa ấy, Mạnh Sầm An đành miễn cưỡng hạ tấm bảng xuống.
+
+Bên kia, Nam Du nở nụ cười đắc thắng, mãn nguyện.
+
+Món trang sức yêu thích đã thuộc về người khác, buổi đấu giá cũng nhạt nhẽo hẳn đi, nên tôi dứt khoát kéo Mạnh Sầm An đứng dậy ra về trước. Nhưng vừa tới khu vực cửa ra vào, chúng tôi lại chạm mặt Lý Thì Ngạn đang đứng phì phèo điếu thuốc.
+
+Hắn nhìn thẳng Mạnh Sầm An, giễu cợt: “Cứ ngỡ Tổng giám đốc Mạnh hào phóng cỡ nào, hóa ra độ chịu chi cũng chẳng bằng tôi.”
+
+Tôi khoác chặt tay Mạnh Sầm An, lạnh nhạt đáp: “Chính tôi là người ngăn anh ấy đấu giá tiếp đấy. Năm mươi triệu đó là mồ hôi công sức của gia đình tôi, việc gì tôi phải bỏ ra để chạy theo sở thích bốc đồng nhất thời của anh?”
+
+Mạnh Sầm An cũng bật cười, mắt híp lại phụ họa: “Bà xã tôi vốn cần kiệm, biết vun vén gia đình. Cô ấy thương tôi vất vả kiếm tiền nên mới xót của như vậy.”
+
+Nụ cười trên môi Lý Thì Ngạn vụt tắt, sắc mặt tối sầm. Mặc kệ Nam Du đang đứng ngay bên cạnh, hắn quay sang gặng hỏi tôi: “Em thực sự thích chiếc nhẫn đó sao?”
+
+Bộ dạng hắn lúc này hệt như kẻ có vấn đề về đầu óc. Tôi thật không hiểu năm xưa mình đã mù quáng ở điểm nào mà lại si mê một người như hắn.
+
+Chẳng buồn phí lời với hắn nữa, tôi kéo tay Mạnh Sầm An xoay người đi thẳng.
+
+Đúng ngày sinh nhật của Lý Niệm Nam, Lý Thì Ngạn bất ngờ gọi điện cho tôi. Đây là lần đầu tiên hắn nói chuyện với tôi bằng giọng chân thành, thậm chí còn mang chút van nài: “Hôm nay thằng bé tròn sáu tuổi rồi. Mấy hôm nay nó nhắc em suốt, đêm nào nằm ngủ cũng khóc thầm. Anh biết giờ em đã có tổ ấm mới, nhưng dù sao Niệm Nam cũng là giọt máu ruột thịt của em. Em có thể... dành chút thời gian đến thăm con một lát được không?”
+
+Tình thương tôi dành cho Lý Niệm Nam tuy đã cạn từ lâu, nhưng suy cho cùng thằng bé vẫn là đứa con tôi dứt ruột sinh ra. Giữa hai mẹ con vẫn còn vương chút tình máu mủ không sao chối bỏ.
+
+Ba năm không sống bên con, tôi hoàn toàn mù tịt về sở thích hiện giờ của thằng bé. Đi ngang trung tâm thương mại, tôi ghé vào, tiện tay chọn mua một bộ đồ chơi xếp hình Lego làm quà.
+
+Khoảnh khắc bước qua cánh cửa căn biệt thự mình từng sống bao năm, lòng tôi không khỏi bàng hoàng. Dấu vết sinh hoạt của tôi năm xưa vẫn chưa bị xóa đi, từ chiếc gối tựa trên ghế sô pha do chính tay tôi chọn đến tấm thảm trải sàn tôi mua trước ngày rời đi.
+
+Trên bàn ăn, món ngon đã bày sẵn. Lý Thì Ngạn và Lý Niệm Nam đứng ngay cửa niềm nở đón tôi, dựng nên một khung cảnh ấm cúng như thể tôi chưa từng rời bỏ cuộc sống gia đình hạnh phúc mà mình từng hằng ao ước.
+
+Lý Thì Ngạn khẽ cong khóe mắt, mỉm cười: “Cuối cùng em cũng đến rồi.”
+
+Lý Niệm Nam mừng rỡ ra mặt, định lao tới ôm chầm lấy tôi nhưng bỗng khựng lại giữa chừng, rụt rè nói: “Mẹ ơi, con nhớ mẹ nhiều lắm.”
+
+Tôi đưa hộp quà cho nó, bình thản nói: “Chúc mừng sinh nhật con.”
+
+Thằng bé hớn hở nhận lấy, reo lên vui sướng: “Là bộ xe thể thao Lego này, con thích món này lắm!”
+
+Nhưng tôi không sao nở nổi một nụ cười đáp lại. Tôi chợt nhớ những năm thằng bé còn nhỏ, mỗi dịp sinh nhật con, tôi đều tỉ mỉ trang trí khắp nhà, từ bóng bay đến những món quà tâm huyết.
+
+Vậy mà khi ấy nó chỉ bĩu môi thờ ơ, gạt phăng món quà của tôi sang một bên rồi quay sang hỏi Lý Thì Ngạn: “Cha ơi, quà của dì Nam Nam mua tặng con đâu rồi?”
+
+Thằng bé thậm chí chẳng buồn bóc hộp quà của tôi, cứ để nó lăn lóc trong góc phòng, phủ đầy bụi. Thế mà hôm nay, chỉ một món đồ tôi tiện tay mua vội ngoài đường lại khiến nó trân trọng và vui mừng đến vậy.
+
+Vào bàn ăn, tôi thấy hương vị các món hôm nay có phần là lạ, nhất là đĩa thịt bò xào vừa dai vừa cứng.
+
+Tôi khẽ nhíu mày hỏi: “Hôm nay là dì giúp việc nấu à?”
+
+Lý Thì Ngạn nhấp một ngụm rượu vang, trầm giọng đáp: “Là tự tay anh nấu đấy.”
+
+Câu trả lời của hắn khiến tôi sững sờ. Suốt bao năm làm vợ chồng, tôi chưa từng thấy hắn bước vào bếp lấy một lần. Ngay cả những lúc tôi ốm liệt giường, đúng dịp bác giúp việc xin nghỉ về quê, hắn cũng chẳng buồn nấu cho tôi nổi một bát cháo trắng.
+
+Tôi khẽ nhếch môi, tự giễu. Quả nhiên yêu hay không yêu, thể hiện ra rõ ràng đến thế. Từ khi về chung nhà với Nam Du, đến việc bếp núc hắn cũng chịu khó học để tự tay vào bếp.
+
+Thấy sắc mặt tôi đột ngột trầm xuống, Lý Thì Ngạn lúng túng, không hiểu mình vừa làm phật ý tôi ở điểm nào nên đành im lặng. Hắn vội gắp thức ăn đặt vào bát tôi, giọng dè dặt: “Món sườn cừu nướng này không bị cháy khét, độ nóng cũng vừa vặn, em ăn thử một miếng xem sao.”
+
+Tôi cúi nhìn miếng sườn cừu trong bát, điềm tĩnh nhắc: “Lý Thì Ngạn, tôi bị dị ứng thịt cừu.”
+
+Đôi đũa trong tay hắn khựng lại giữa không trung. Hắn ngượng ngùng rụt tay về, giọng lí nhí: “... Anh xin lỗi.”
+
+Thấy không khí gượng gạo, Lý Niệm Nam vội gắp một miếng cá đặt vào bát cho tôi: “Mẹ ăn thịt cá đi mẹ.”
+
+Tôi khựng lại giây lát rồi cũng gắp miếng cá lên ăn. Thấy vậy, Lý Niệm Nam nở nụ cười tươi rói.
+
+Im lặng một lúc, Lý Thì Ngạn bất ngờ ngẩng lên nhìn tôi, giọng khô khốc: “Trình Lâm, thật lòng anh xin lỗi em.”
+
+Tôi nhìn hắn đầy nghi hoặc: “Anh nói gì cơ?”
+
+“Anh nhận ra mình từng là một người chồng quá tồi tệ. Suốt thời gian chung sống, mọi việc lớn nhỏ chăm lo cho anh và Niệm Nam đều do một tay em gánh vác. Anh cứ thản nhiên hưởng sự chu đáo của em mà chẳng mảy may nghĩ ngợi. Em nắm rõ từng sở thích nhỏ nhặt của anh, nhớ vanh vách món khoái khẩu của cả anh lẫn Niệm Niệm. Vậy mà... ngần ấy năm làm chồng em, đến chuyện em dị ứng với thịt cừu anh cũng không hề hay biết.”
+
+Lồng ngực tôi dâng lên một nỗi chua xót mơ hồ. Tôi biết rõ mình đã hoàn toàn buông bỏ được Lý Thì Ngạn, chỉ là những ấm ức và vết thương chôn giấu bấy lâu bất ngờ bị khơi lại, khiến tâm trạng tôi nặng nề, không thoải mái.
+
+“Chuyện qua rồi thì thôi.” Tôi cúi đầu tránh ánh mắt tha thiết của hắn: “Mọi thứ đều đã thành dĩ vãng. Tôi nói vậy không có nghĩa là tha thứ cho anh, chỉ là bây giờ tôi không còn bận tâm đến những chuyện đó nữa.”
+
+Ăn xong, Lý Thì Ngạn mang chiếc bánh kem sinh nhật đặt lên bàn, cẩn thận cắm nến. Lý Niệm Nam nhắm nghiền mắt, chắp đôi bàn tay nhỏ trước ngực bắt đầu cầu nguyện. Đợi thằng bé thổi tắt nến, Lý Thì Ngạn thuận miệng hỏi: “Con ước điều gì mà nhắm mắt lâu thế?”
+
+Lý Niệm Nam mím chặt môi dưới, giọng đầy hy vọng: “Con chỉ ước cha mẹ làm hòa với nhau, để mẹ lại về sống chung một nhà với con.”
+
+Bàn tay tôi đang đặt trên bàn khựng lại. Lý Thì Ngạn cũng lặng đi, không thốt nên lời, khiến không khí bỗng ngượng ngập.
+
+Lý Niệm Nam ngước đôi mắt tròn xoe nhìn tôi chờ đợi. Tôi đưa tay xoa nhẹ đầu thằng bé, dịu giọng bảo: “Con đổi sang điều ước khác thực tế hơn đi.”
+
+Nụ cười rạng rỡ trên mặt thằng bé vụt tắt. Nó luống cuống níu chặt vạt áo tôi, tủi thân bật khóc nức nở: “Mẹ ơi...”
+
+Đúng lúc ấy, Lý Thì Ngạn bỗng đứng bật dậy, sang tủ bên cạnh lấy ra một chiếc hộp nhung sang trọng, đưa tới trước mặt tôi: “Hôm đi đấu giá thấy em có vẻ rất thích chiếc nhẫn này... Bao năm qua anh đã bỏ lỡ biết bao dịp sinh nhật của em, coi như món quà nhỏ này là lời bù đắp muộn màng của anh.”
+
+Chiếc nhẫn kim cương hồng nằm yên trên lớp nhung lót màu xanh lam sẫm, từng đường cắt gọt tinh xảo tỏa ánh rực rỡ sang trọng. Tôi mở to mắt ngạc nhiên: “... Chiếc nhẫn này chẳng phải anh đấu giá để tặng Nam Du sao?”
+
+Lý Thì Ngạn mím chặt môi, đáp kiên quyết: “Anh cố tình mua để tặng em.”
+
+Hắn chưa kịp nói hết câu thì cánh cửa chính biệt thự đã bị đẩy tung thô bạo. Nam Du đứng sừng sững ở ngưỡng cửa, gương mặt lạnh tanh không chút cảm xúc. Ánh mắt cô ta lướt qua chiếc hộp nhung trong tay tôi, rồi bật ra một tiếng cười khẩy mỉa mai: “Chẳng trách sau buổi đấu giá hôm đó tôi đợi mãi không thấy chiếc nhẫn này đâu, hóa ra ngay từ đầu anh đâu định mua cho tôi.”
+
+Lý Thì Ngạn lập tức lộ vẻ khó chịu. Nam Du chầm chậm bước về phía tôi trên đôi giày cao gót, ánh mắt lạnh như băng, đầy giễu cợt: “Trình Lâm, tôi cứ ngỡ cô có lòng tự trọng và chí khí lắm cơ. Bao nhiêu năm rồi mà cô vẫn giữ cái bản tính hèn hạ bám víu như thế sao?”
+
+Tôi bật cười thành tiếng, lạnh lùng đáp: “Cô lấy tư cách gì đứng đây giáo huấn tôi? Tư cách của một kẻ thứ ba trơ trẽn xen ngang hạnh phúc gia đình người khác à?”
+
+Nam Du hất mặt ngạo mạn: “Trong tình yêu, kẻ nào không được yêu mới chính là kẻ thứ ba.”
+
+Tôi nhướng mày, châm chọc: “Nếu hai người yêu nhau thắm thiết đến vậy, sao từ lúc tôi và Lý Thì Ngạn ly hôn tới giờ đã tròn ba năm mà hai người vẫn chưa tổ chức đám cưới?”
+
+Tôi khẽ lắc chiếc nhẫn kim cương hồng trên tay, ánh mắt xoáy thẳng vào cô ta: “Hay chính cô cũng không muốn cưới?”
+
+Sắc mặt Nam Du biến đổi. Cô ta vừa mở miệng định phản bác thì Lý Thì Ngạn đã cau mày cắt ngang, bực bội: “Chẳng phải tôi đã cảnh cáo cô đừng bén mảng tới đây nữa sao? Tôi cũng đổi mật khẩu cửa chính rồi, sao cô vẫn mò vào được tận đây?”
+
+Gương mặt Nam Du càng méo mó khó coi: “Anh đuổi tôi đi, không cho tôi tới đây chỉ vì muốn nối lại tình xưa với cô ta sao? Lý Thì Ngạn, anh đừng quên anh đã ly hôn rồi! Anh không nhớ những lời anh từng thề thốt với tôi à? Chính miệng anh nói anh chấp nhận ở bên cô ta chỉ vì giận chuyện tôi có bạn trai mới, anh chỉ mượn cô ta để trả thù tôi. Anh còn khẳng định anh chẳng có chút tình cảm nào với cô ta, anh hối hận vì năm xưa đã vội vàng kết hôn. Anh...”
+
+“Câm miệng ngay!” Lý Thì Ngạn gầm lên ngắt lời.
+
+Nam Du trân trối nhìn hắn, không thể tin nổi, nhưng nhanh chóng lấy lại vẻ bình tĩnh. Cô ta vội ngồi xổm xuống ôm chầm Lý Niệm Nam, cố nặn ra một nụ cười gượng gạo: “Chúc mừng sinh nhật Niệm Niệm nhé. Dì Nam Du có chuẩn bị quà sinh nhật cho con đây, con có muốn mở ra xem ngay không?”
+
+Trên gương mặt nhỏ của Lý Niệm Nam không có lấy một tia vui mừng. Thằng bé lùi lại một bước, dứt khoát vùng khỏi vòng tay cô ta: “... Không cần đâu, mẹ cháu mua quà tặng cháu rồi.”
+
+“Thế cuối tuần này con có muốn đi công viên giải trí chơi không? Giống như dì đã hứa trước đó, dì Nam Nam sẽ đưa con chơi thỏa thích mọi trò, chịu không nào?”
+
+Lý Niệm Nam chạy thẳng tới nép sát bên tôi, nắm chặt tay tôi rồi hét lớn: “Cháu không đi! Cháu chỉ muốn mẹ cháu đưa đi thôi! Dì mau cút đi, cháu không muốn ở gần dì chút nào!”
+
+Nam Du nghiến răng ken két, trừng mắt nhìn tôi đầy căm hận: “Trình Lâm, cô... chắc chắn là cô đã xúi giục, nói xấu tôi trước mặt thằng bé đúng không?”
+
+Không kìm nổi cơn thịnh nộ, cô ta lao tới, vung tay định tát vào mặt tôi. Nhưng tôi đã nhanh tay tóm gọn cổ tay cô ta, giữ chặt, đồng thời vung bàn tay còn lại tát thẳng một cái trời giáng vào má cô ta.
+
+Nam Du hét lên thất thanh, vội ôm bên má sưng đỏ, mở trừng mắt nhìn tôi, ngập tràn oán hận. Tôi lạnh lùng nhìn thẳng vào mắt cô ta, cảnh cáo: “Cái tát này là để dạy cô bài học về sự vô liêm sỉ và tội phá hoại gia đình người khác. Tôi từng học võ Muay Thái chuyên nghiệp đấy. Nếu cô còn dám động tay động chân với tôi nữa, tôi tuyệt đối không nương tay đâu.”
+
+Nam Du siết chặt hai bàn tay thành nắm đấm, bộ móng tay dài nhọn cắm sâu vào lòng bàn tay đến rỉ máu, nhưng cô ta không dám nhúc nhích thêm bước nào, chỉ ấm ức gọi: “... Anh Thì Ngạn.”
+
+Vẻ mặt cô ta lập tức chuyển sang yếu đuối, run rẩy đáng thương, hòng tìm sự bênh vực. Nhưng Lý Thì Ngạn chỉ nhún vai, thản nhiên: “Những lời cô ấy vừa nói hoàn toàn đúng sự thật. Cô ấy tập Muay Thái từ hồi cấp ba rồi. Nếu cô ấy thật sự muốn ra tay đánh cô, ngay cả tôi cũng không ngăn nổi đâu.”
+
+Hai vành mắt Nam Du đỏ hoe, ầng ậc nước. Chần chừ một lát, cô ta đành xách túi lên, lủi thủi rời khỏi biệt thự trong bộ dạng chật vật.
+
+Sau khi bữa tiệc tàn, Lý Niệm Nam buồn ngủ đến mức hai mí mắt díu lại không mở nổi, vậy mà bàn tay nhỏ vẫn nắm chặt vạt áo tôi không buông, say sưa ngủ thiếp đi ngay bên cạnh.
+
+Tôi cúi nhìn đường nét nghiêng nghiêng trên gương mặt thằng bé, lòng chợt bâng khuâng nhớ quãng thời gian nó còn bé xíu, luôn quấn quýt ỷ lại vào hơi ấm của tôi. Nhưng càng lớn, tính cách lẫn diện mạo của nó càng giống hệt cha. Có lẽ số phận đã định duyên mẹ con giữa tôi và thằng bé quá mỏng manh.
+
+Tôi nhẹ nhàng gỡ từng ngón tay con khỏi vạt áo, khẽ nói: “Mẹ phải về nhà rồi. Em Trình Nhi vẫn đang đợi mẹ ở nhà.”
+
+Đôi mắt đen láy của Lý Niệm Nam dần phủ một lớp sương mờ, nhưng thằng bé vẫn cố kìm nén, chỉ khẽ hỏi: “Mẹ ơi, sau này thỉnh thoảng mẹ có ghé thăm con nữa không?”
+
+Tôi suy nghĩ giây lát rồi đáp lấp lửng: “Còn tùy xem sau này mẹ có thu xếp được thời gian hay không đã.”
+
+Thằng bé ngoan ngoãn gật đầu, ánh mắt bất lực dõi theo bóng Lý Thì Ngạn đang tiễn tôi ra tận cổng.
+
+Đêm đó về đến nhà, lần đầu tiên tôi chủ động gọi cho một người bạn thân để dò hỏi mối quan hệ hiện giờ giữa Lý Thì Ngạn và Nam Du. Trước đây, tôi vẫn đinh ninh hắn sẽ rước Nam Du về dinh ngay khi thủ tục ly hôn xong. Nào ngờ ba năm trôi qua, giữa hai người họ lại có vẻ nảy sinh nhiều mâu thuẫn căng thẳng.
+
+Đầu dây bên kia, cô bạn tôi thở dài ngao ngán: “Ai mà biết nội tình bên trong chứ. Hồi đó hắn công khai cặp kè ngoại tình với Nam Du, đám bạn mình ai cũng tưởng hai người họ yêu nhau sống chết bất chấp. Nghe đâu Nam Du năm lần bảy lượt bóng gió chuyện cưới xin, nhưng Lý Thì Ngạn cứ lần lữa không chịu gật đầu, chẳng biết trong đầu hắn toan tính gì nữa. Nhìn tình hình này, mình đoán họ cũng sắp đường ai nấy đi tới nơi rồi.”
+
+“Hồi xưa Nam Du cố tình lấy lòng Lý Niệm Nam cốt cũng chỉ để ép cậu sớm ký đơn ly hôn. Ai ngờ cậu vừa dứt áo ra đi, cô ta liền đòi sinh con chung với Lý Thì Ngạn để củng cố địa vị. Nhưng hắn kiên quyết phản đối, hai người họ cãi nhau nảy lửa không biết bao nhiêu lần vì chuyện con cái.”
+
+“Mấy hôm trước tụ tập, chính miệng Lý Thì Ngạn còn tâm sự với bọn mình rằng hắn hối hận đứt ruột vì năm xưa đã ly hôn với cậu. Mình còn nhớ có lần chỉ vì Lý Niệm Nam buột miệng nhắc nhớ mẹ mà Nam Du nổi điên mắng thằng bé một trận tơi bời. Dù sao cậu với hắn cũng ly hôn xong rồi, cô ta đâu còn lý do gì để tiếp tục diễn kịch lấy lòng thằng bé. Đời nào cô ta thật lòng thương đứa con riêng của tình địch cơ chứ.”
+
+“Thằng bé càng lớn càng khôn ngoan hiểu chuyện, lại thêm người xung quanh thỉnh thoảng xì xào bên tai, dần dà nó cũng lờ mờ nhận ra mọi chuyện. Vì vậy nó ngày càng xa lánh và ghét bỏ Nam Du ra mặt.”
+
+Nghe xong đầu đuôi, tôi bật cười chua chát. Thuở trước, khi tôi là kẻ ngoài cuộc duy nhất trong chính gia đình mình, ba người họ đã đồng lòng cô lập và chống đối tôi biết bao. Vậy mà giờ đây, khi tôi đã rút lui hẳn khỏi ván cờ ấy, họ lại quay sang cấu xé nhau.
+
+Dẫu sao, mọi hỉ nộ ái ố của họ giờ chẳng còn mảy may liên quan đến cuộc sống của tôi.
+
+Tôi nhẹ nhàng ôm Trình Nhi đang say giấc vào lòng, ngắm bàn tay nhỏ xíu của con bé vô thức nắm chặt ngón tay mình trong cơn mơ, và trái tim tôi tràn ngập một dòng yêu thương ấm áp. Tên khai sinh đầy đủ của Trình Nhi là Mạnh Mộc Trình. Đứa trẻ như thiên thần này là trái ngọt kết tinh từ tình yêu chân thành giữa tôi và Mạnh Sầm An.
+
+Con bé chắc chắn sẽ không bao giờ nhẫn tâm làm tan nát lòng tôi như cách Lý Niệm Nam đã từng. Tôi luôn thầm biết ơn sự hiện diện của con trên cõi đời này, biết ơn con đã cho tôi cơ hội được yêu thương một sinh linh bằng trọn vẹn trái tim mình.
+
+Vì tôi nhất quyết không nhận chiếc nhẫn kim cương hồng ấy, Lý Thì Ngạn đã tự ý thuê người mang hộp quà giao thẳng đến nhà tôi. Đúng lúc tôi đang lúng túng chưa biết xử lý món đồ này ra sao thì Mạnh Sầm An đi làm về, vô tình bắt gặp. Anh vẫn giữ vẻ mặt điềm tĩnh, hỏi: “Là hắn cố tình gửi tới tặng em à?”
+
+Tôi vội thanh minh: “Lúc ở bên đó em đã từ chối thẳng rồi, nhưng hắn cứ khăng khăng nhét vào tay em. Lát nữa em sẽ gọi người mang trả lại nguyên vẹn cho hắn ngay.”
+
+Mạnh Sầm An sải bước lại gần, cúi nhìn chiếc nhẫn lấp lánh trong hộp rồi bật cười chế nhạo: “Hắn dạo này cũng hào phóng gớm nhỉ, món đồ trị giá hơn năm mươi triệu mà tặng là tặng, không tiếc tay. Giá mà năm xưa hắn biết trân trọng và đối xử tốt với em được một phần như thế, thì làm sao tới lượt anh có cơ hội rước em về nhà, và bé Trình Nhi của chúng ta cũng chẳng có duyên chào đời.”
+
+Chỉ vài ngày sau, một buổi chiều đi làm về, tôi bất ngờ thấy trên bàn phòng khách có sẵn một chiếc hộp nhung nhỏ. Tò mò mở nắp, bên trong hóa ra cũng là một chiếc nhẫn đính kim cương hồng lộng lẫy. Điểm khác duy nhất là viên kim cương lần này trông to và rực rỡ hơn chiếc trước khá nhiều.
+
+Đúng lúc ấy, Mạnh Sầm An từ phòng ngủ bước ra. Anh cầm lấy chiếc nhẫn, chậm rãi lồng vào ngón áp út của tôi: “Anh vừa đặt mua trực tiếp từ Hồng Kông chuyển về, nặng sáu carat, giá mười bốn triệu đô la Mỹ.”
+
+Thấy tôi còn ngẩn người chưa kịp phản ứng, anh hất mặt, bổ sung đầy tự hào: “Lớn hơn hẳn cái của hắn, chiếc hắn tặng em mới có ba carat thôi.”
+
+Tôi không nhịn được bật cười, vừa buồn cười vừa thấy ấm áp. Bản tính hiếu thắng của đàn ông một khi đã trỗi dậy thì thật đáng gờm.
+
+Mạnh Sầm An vòng tay ôm trọn tôi từ phía sau, vùi cằm vào hõm cổ tôi, thì thầm: “Bất cứ thứ gì người đàn ông khác mang đến cho em, anh đều có dư khả năng tặng em thứ tốt hơn gấp bội. Từ nay không được nhớ tới hắn nữa, nghe rõ chưa?”
+
+Tôi xoay người, vòng tay ôm chặt cổ anh, thủ thỉ đầy xúc động: “Em làm gì có tâm trí nào mà nhớ tới hắn, trong đầu em lúc nào cũng chỉ có mình anh thôi!”
+
+Mạnh Sầm An nhướng đôi mày rậm, nắm tay tôi, từ từ dẫn xuống phía dưới cơ thể anh: “Thế em nhớ bộ phận nào nhất trên người ông xã đây?”
+
+Đêm đó, tôi bị anh hành đến mệt lử, không còn chút sức lực. Vậy mà Mạnh Sầm An vẫn lật người tôi lại, lớn giọng cam đoan chắc nịch: “Hiệp cuối cùng này thôi. Ông xã em vừa cất công mua tặng em chiếc nhẫn kim cương em thích, chẳng lẽ em không định thưởng công cho anh chút nào sao?”
+
+Đến khi ánh bình minh ló rạng ngoài cửa sổ, tôi bực bội tháo nhẫn ném thẳng vào người anh, gắt lên: “Anh ôm luôn cái nhẫn của anh mà biến ra chỗ khác cho em ngủ!”
+
+Một ngày cuối tuần, đang dắt Trình Nhi đến công viên giải trí chơi, tôi chẳng ngờ lại tình cờ chạm mặt cha con Lý Thì Ngạn và Lý Niệm Nam ngay giữa lối đi. Nam Du cũng lặng lẽ đứng theo sau hai cha con. Đúng là oan gia ngõ hẹp.
+
+Suốt ba năm trước chẳng gặp nhau lấy một lần, vậy mà gần đây chỉ trong vài ngày ngắn ngủi, chúng tôi liên tục đụng độ hết lần này đến lần khác. Vừa thấy tôi, mắt Lý Niệm Nam sáng rực lên. Thằng bé lắp bắp chạy ùa tới trước mặt tôi, nài nỉ: “Mẹ ơi, hôm nay con đi chơi cùng mẹ được không?”
+
+Tôi cúi nhìn thằng bé, ký ức bỗng quay ngược về quãng thời gian trước ly hôn, khi tôi cũng từng ngỏ ý dẫn nó đến công viên trò chơi. Đáp lại tấm lòng ấy, khi đó nó chỉ khinh khỉnh: “Dì Nam Nam mới dẫn con đi chơi hôm qua rồi, dì ấy bảo tuần sau rảnh lại dẫn con đi tiếp nữa cơ.”
+
+Vậy mà giờ nó lại quay sang cầu xin được đi chơi chung với tôi. Tôi chưa kịp từ chối thì Trình Nhi đã nổi giận, vung đôi bàn tay nhỏ đẩy mạnh Lý Niệm Nam ra xa: “Đây là mẹ của em, em không cho anh đi chơi cùng mẹ đâu! Mẹ ơi, mẹ đừng đồng ý cho anh ấy đi theo mình nhé!”
+
+Tôi đứng giữa, khó xử vô cùng. May sao Lý Thì Ngạn bước tới, kéo giật Lý Niệm Nam lùi lại: “Đừng làm phiền mẹ nữa.”
+
+Bị từ chối phũ phàng, Lý Niệm Nam òa khóc nức nở giữa chốn đông người, đôi mắt đen nhánh tối sầm, nước mắt rơi lã chã xuống nền đất. Thằng bé cố chấp níu chặt vạt áo tôi không buông, rồi không kìm nổi nữa mà gào lên: “Nhưng đây cũng là mẹ của con mà! Con cũng là con ruột của mẹ, tại sao con lại không được đi chơi cùng mẹ chứ?”
+
+Tôi lặng nhìn nó hồi lâu, rồi mới trầm tĩnh giải thích: “Bởi vì tất cả những chuyện này đều do chính con chọn. Ngày trước chính miệng con mong mẹ chết đi, cầu cho dì Nam Nam trở thành mẹ mới của con. Chẳng phải bây giờ mọi thứ đang diễn ra đúng như ý nguyện của con sao?”
+
+Lý Niệm Nam khóc nấc từng hồi đến thở không ra hơi: “Con xin lỗi mẹ, con biết mình sai thật rồi! Mọi người xung quanh đều bảo dì Nam Nam chỉ giả vờ tốt với con thôi, họ nói mẹ kế chẳng bao giờ thật lòng thương con chồng, chỉ có mẹ ruột mới tốt với con nhất. Con biết lỗi rồi mà, mẹ về nhà với con có được không mẹ?”
+
+Lý Niệm Nam gào khóc thảm thiết, thân hình nhỏ bé run rẩy co rúm lại như một chú cún con đáng thương bị chủ vứt bên đường. Vậy mà trong lồng ngực tôi lúc này chẳng gợn lên chút xót xa hay thương cảm nào.
+
+Đôi lúc tôi cũng tự hỏi mình có đang quá nhẫn tâm hay không. Nhưng mỗi khi nhìn bộ dạng này của nó, tôi chỉ thấy thằng bé và cha nó mang chung một bản chất ích kỷ như nhau. Có lẽ tận sâu bên trong, nó cũng chẳng hề hối hận vì những lời cay nghiệt từng làm tôi tổn thương, hệt như Lý Thì Ngạn chưa bao giờ thực sự ăn năn vì cách đối xử tệ bạc hắn từng dành cho tôi.
+
+Thứ duy nhất khiến hai cha con họ tiếc nuối là đánh mất tôi, một kẻ ngốc từng yêu thương và hy sinh vô điều kiện cho họ. Cả hai đều sống theo bản năng, biết tìm đến nơi có lợi và né chỗ bất lợi. Chỉ tiếc là mãi đến khi mất đi rồi họ mới bàng hoàng nhận ra, trên thế gian rộng lớn này chẳng còn ai thứ hai sẵn lòng yêu thương họ bằng cả trái tim như tôi đã từng. Nhưng mọi hối hận giờ đây đều đã quá muộn màng.
+
+Tôi nhẹ nhàng gỡ từng ngón tay nhỏ của thằng bé khỏi áo mình, rồi nói lời răn dạy nó, cũng là lời nhắn thẳng thắn gửi tới Lý Thì Ngạn: “Con phải khắc ghi một đạo lý ở đời: trên thế giới này chẳng ai có nghĩa vụ đứng mãi một chỗ để chờ con quay đầu lại cả.”
+
+Sắc mặt Lý Thì Ngạn tái đi trông thấy. Môi hắn mấp máy định nói gì đó, nhưng cuối cùng nghẹn ứ không thốt nên lời. Từ phía sau, Nam Du vội chạy tới, định nắm tay kéo Lý Niệm Nam đi: “Để dì Nam đi chơi cùng con nhé, hôm nay con muốn chơi trò gì dì cũng chiều con hết...”
+
+“Cháu không cần dì!” Lý Niệm Nam dùng hết sức hất phăng tay cô ta ra, gào đến khản giọng: “Tất cả là tại dì! Nếu không có dì xen vào thì mẹ cháu đâu có bỏ đi! Cháu không đời nào nhận dì làm mẹ đâu, dì là đồ tiểu tam, chính dì đã hại cháu thành đứa trẻ không có mẹ!”
+
+Tiếng gào khóc lớn khiến đám du khách xung quanh kinh ngạc ngoái nhìn. Nhiều người hiếu kỳ dừng bước, chỉ trỏ về phía Nam Du và rì rầm bàn tán không ngớt.
+
+Mặt Nam Du đỏ bừng vì nhục nhã. Cô ta tức giận hất mạnh tay Lý Niệm Nam ra rồi quay gót bỏ đi thẳng.
+
+Tôi cúi xuống bế bổng Trình Nhi lên, mỉm cười dịu dàng: “Mình đi thôi con, hôm nay con muốn chơi trò gì mẹ cũng chơi cùng con cho thật thỏa thích.”
+
+Trình Nhi hớn hở gật đầu lia lịa: “Dạ vâng ạ!”
+
+Trước khi đi, con bé còn không quên ngoái lại làm mặt quỷ trêu Lý Niệm Nam: “Thấy chưa hả, mẹ em không thèm cho anh đi cùng đâu nhé.”
+
+Lý Niệm Nam như bị rút cạn sức lực, khuỵu chân ngồi bệt xuống nền đất, gào khóc nức nở.
+
+Lúc chuẩn bị rời khu vui chơi, trong lòng tôi dấy lên một nỗi bất an mơ hồ. Tôi dặn Mạnh Sầm An trông chừng Trình Nhi cẩn thận rồi một mình đi vào khu nhà vệ sinh công cộng.
+
+Vừa đẩy cửa bước ra, từ phía sau bỗng có kẻ lao tới, giáng mạnh vào gáy tôi một cú đánh! Một chiếc khăn ướt tẩm thứ hóa chất nồng nặc lập tức bịt chặt mũi miệng tôi, và chỉ sau vài giây ngắn ngủi, tôi đã rơi vào mê man bất tỉnh.
+
+Khi lờ mờ tỉnh lại, tôi thấy mình bị giam trong một căn phòng ẩm thấp, bẩn thỉu. Miệng tôi bị nhét chặt một miếng giẻ lau hôi hám, hai tay bị trói quặt ra sau lưng.
+
+Thấy tôi đã mở mắt, một gã đàn ông đầu trọc, da ngăm đen bước tới giật mạnh miếng giẻ khỏi miệng tôi. Gã giơ điện thoại chĩa thẳng vào mặt tôi, báo cáo với người ở đầu dây bên kia: “Thưa ông chủ, con mồi ông dặn bọn tôi đã tóm gọn đưa tới nơi rồi. Lát nữa quay xong đoạn video gửi qua cho ông kiểm tra, ông nhớ chuyển nốt số tiền còn lại cho anh em tôi nhé.”
+
+Đầu óc tôi vẫn còn choáng váng, nhưng cố giữ bình tĩnh dò hỏi: “Các người bắt cóc tôi là để tống tiền Mạnh Sầm An đúng không?”
+
+Một tên đồng bọn khác, dáng người đen gầy nhom như khỉ, cười hì hì tiến sát lại gần: “Cô em hỏi nhiều thế làm gì? Dù sao cô cũng đã đắc tội với nhân vật không nên đụng vào. Có người chịu chi bộn tiền thuê bọn này dạy cho cô một bài học, lại còn cho anh em tôi được dịp vui vẻ với cô. Không ngờ đời lại vớ được mối hời béo bở thế này.”
+
+Ánh mắt dâm tà của gã lướt khắp người tôi một lượt, rồi nhếch mép cười đầy dục vọng: “Hai lần sinh nở rồi mà vóc dáng vẫn nuột nà mơn mởn thế này, tao khoái nhất mấy em gái một con trông mòn con mắt như cô đấy!”
+
+Vừa buông lời trêu ghẹo, bọn chúng vừa vươn những bàn tay thô ráp về phía tôi, hung hãn giằng xé quần áo trên người tôi! Tôi kinh hãi mở to mắt, nhưng tay chân đã bị trói chặt nên hoàn toàn bất lực, không thể vùng vẫy chống cự.
+
+Đúng vào giây phút tôi rơi xuống đáy tuyệt vọng, cánh cửa gỗ mục nát bất ngờ bị một lực cực mạnh đạp tung! Lý Thì Ngạn đứng ngay ngưỡng cửa, hơi thở dốc hồng hộc. Hắn chẳng nói chẳng rằng lao thẳng tới, tung một cú đấm trời giáng vào giữa mặt tên đàn ông gầy như khỉ!
+
+Gã kia ngã nhào xuống sàn, bất tỉnh. Tên đầu trọc đứng cạnh thoáng ngẩn người kinh ngạc, nhưng vừa định thần đã vơ lấy thanh ống sắt dựng sát tường, vung mạnh về phía Lý Thì Ngạn! Lý Thì Ngạn nhanh nhẹn tung một cú đạp thẳng vào bụng, khiến gã lùi lại vài bước rồi ngã vật xuống đất.
+
+Hạ gục xong hai tên bắt cóc, Lý Thì Ngạn vội cúi xuống cởi dây trói cho tôi. Nhưng đúng khoảnh khắc ấy, tôi bàng hoàng thấy phía sau lưng hắn xuất hiện thêm hai tên đồng bọn đang xông vào, tên nào cũng lăm lăm một con dao sắc lẹm!
+
+Lý Thì Ngạn không kịp né, lĩnh trọn một nhát dao chém sâu vào lưng. Hắn khẽ rên một tiếng đau đớn nhưng hoàn toàn phớt lờ vết thương đang rỉ máu, lập tức quay phắt lại, dùng khuỷu tay kẹp chặt cổ một tên rồi quật mạnh xuống sàn, sau đó tung một cước đá văng kẻ còn lại ngã lăn ra đất!
+
+Giải quyết xong đám côn đồ, hắn vội kéo tôi đứng dậy, hô lớn: “Mau chạy khỏi đây thôi!”
+
+Màn đêm bên ngoài đã buông xuống đen kịt, hai chúng tôi cắm đầu chạy thục mạng dọc theo con đường mòn lầy lội. Chẳng rõ đã chạy được bao lâu, sức lực tôi cạn kiệt, không nhấc nổi chân nữa, hai đầu gối mềm nhũn khiến tôi ngã khuỵu xuống đất.
+
+Thở hổn hển một hồi cho lại hơi, tôi mới nhận ra cả hai đã lạc sâu vào một khu rừng cây rậm rạp. Bốn bề lạnh lẽo, tĩnh mịch đến rợn người, vắng lặng đến mức không nghe nổi một tiếng chim kêu.
+
+Đợi nhịp thở dần ổn định, tôi ngước lên hỏi Lý Thì Ngạn: “Tại sao anh lại xuất hiện ở đó?”
+
+“Lúc anh vừa bước ra cổng khu vui chơi thì tình cờ thấy em bị đám người lạ kéo thốc lên xe, nên anh vội lái xe đuổi theo bọn chúng.” Hắn cũng dần điều hòa lại nhịp thở gấp, dè dặt nắm tay tôi trấn an: “Đừng sợ, anh đã gọi báo cảnh sát rồi, họ chắc chắn sẽ sớm lần ra chỗ này thôi.”
+
+Đến lúc ấy, tôi mới ngửi thấy mùi máu tươi tanh nồng thoang thoảng trong không khí, giật mình thốt lên: “... Phải rồi, lúc nãy anh bị bọn chúng chém trúng phải không? Để tôi xem vết thương nào.”
+
+Điện thoại của tôi đã bị bọn bắt cóc cướp mất, còn điện thoại của hắn cũng đánh rơi trong lúc xô xát, nên tôi đành nhờ ánh trăng mờ trên cao để xem vết thương cho hắn. Dưới thứ ánh sáng le lói ấy, tôi thấy rõ một vết chém dài, sâu hoắm vắt ngang lưng hắn, máu vẫn rỉ không ngừng: “Vết thương sâu và nghiêm trọng lắm, phải mau tới bệnh viện cấp cứu ngay. Nhưng giữa rừng rậm thế này, chúng ta biết đi hướng nào bây giờ?”
+
+Tôi đảo mắt nhìn quanh, nhưng trong màn đêm đặc quánh, hoàn toàn không phân biệt nổi phương hướng lối ra.
+
+Hắn đáp: “Cứ ngồi nghỉ lấy sức một lát đã, không sao đâu, máu sẽ sớm cầm lại thôi.”
+
+May thay, lời Lý Thì Ngạn nói quả không sai, một lát sau lượng máu rỉ ra từ vết thương giảm dần. Nhưng vì mất quá nhiều máu nên hai bàn tay hắn lạnh ngắt như băng, giọng cũng ngày một yếu.
+
+Lòng tôi ngổn ngang trăm mối, khẽ hỏi: “... Tại sao anh lại liều mạng đến cứu tôi?”
+
+Rõ ràng giữa tôi và hắn đã ly hôn xong, đôi bên chẳng còn ràng buộc gì, vậy mà hắn lại bất chấp tính mạng lao vào giải cứu tôi.
+
+“Chính anh cũng không biết nữa.” Lý Thì Ngạn như cũng đang mơ hồ, chẳng rõ tâm ý của chính mình.
+
+Tôi không hỏi thêm. Đêm đầu xuân vẫn còn buốt giá thấu xương, lại thêm vết thương nặng trên người hắn, nên để giúp hắn giữ ấm, tôi đành nhích lại tựa sát bên cạnh, cố dùng hơi ấm cơ thể mình sưởi cho hắn.
+
+Mùi hương trầm ấm đặc trưng trên người hắn hòa với mùi máu tanh nồng, lan khắp không gian tĩnh mịch. Lý Thì Ngạn im lặng rất lâu, mãi sau mới cất giọng khàn đặc, trầm thấp: “Anh đã nhiều lần nằm mơ thấy em, trong mơ em cũng tựa sát vào anh dịu dàng thế này. Nhưng hễ ánh bình minh vừa ló rạng, bóng dáng em lại tan biến không dấu vết.”
+
+Nói xong, hắn lại chìm vào lặng im, còn tôi cũng chẳng biết đáp lại thế nào cho phải.
+
+Nhớ lại quá khứ, chúng tôi cũng từng trải qua vô số đêm ân ái mặn nồng bên nhau. Vậy mà dòng đời xô đẩy khiến hai trái tim ngày một xa cách: hắn quay lưng chán ghét tôi, còn tôi ôm mối hận thấu xương với hắn.
+
+Để rồi hôm nay, cả hai ngồi tựa vào nhau giữa rừng sâu, trong lòng chẳng còn chút yêu thương, cũng chẳng giữ lại oán hận năm xưa, chỉ đọng lại nỗi thổn thức khôn nguôi trước sự trớ trêu của số phận.
+
+Lý Thì Ngạn khẽ nắm bàn tay tôi, những ngón tay hắn run lên bần bật: “Trình Lâm, anh thật sự biết mình sai rồi. Em có thể cho anh một cơ hội quay về bên anh được không? Năm xưa anh không nên dây dưa mập mờ với Nam Du, chẳng qua lúc đó anh không cam tâm vì bị cô ta phũ phàng bỏ rơi, không cam lòng nhìn cô ta nhanh chóng tìm được niềm vui mới bên người khác. Điều anh ân hận nhất đời này là đã nhẫn tâm lợi dụng tình yêu chân thành của em làm công cụ để trả thù cô ta. Thực ra trái tim anh đã yêu em từ rất lâu rồi, chỉ là anh quá ngu xuẩn nên không nhận ra. Anh thật sự hối hận lắm rồi...”
+
+Hắn siết chặt tay tôi không buông, rồi một giọt nước nóng hổi bất chợt rơi xuống mu bàn tay tôi: “Món nợ tình cảm này anh nguyện dùng cả quãng đời còn lại để bù đắp cho em. Anh thề sẽ không bao giờ làm em tổn thương thêm một lần nào nữa, em đồng ý với anh được không...”
+
+Lời hắn nói đầy vẻ hạ mình hèn mọn, tấm lưng vốn luôn kiêu hãnh thẳng tắp giờ cũng cúi rạp xuống. Hắn đang thật sự quỳ gối cầu xin tôi tha thứ.
+
+Nhưng tôi chỉ lặng lẽ đưa tay chạm nhẹ vào vết chém sau lưng hắn, bình thản hỏi ngược lại: “Lý Thì Ngạn, anh thử nói xem, sau khi vết thương này lành miệng, chỗ da ở đây có để lại sẹo vĩnh viễn không?”
+
+Hắn như lập tức hiểu ẩn ý sâu xa trong câu hỏi của tôi, tiếng nấc nghẹn ở cổ họng càng rõ hơn.
+
+Tôi điềm tĩnh nói tiếp: “Tôi tin những lời anh vừa nói đều là thật lòng. Chỉ tiếc là ở nơi này...” Tôi đặt tay lên ngực trái: “Vết thương hằn sâu ở đây sẽ không bao giờ xóa nhòa được. Chỉ cần ở bên anh dù một giây một phút, tâm trí tôi lại không ngừng gợi nhắc những nỗi đau trong quá khứ.”
+
+“Lâm Lâm...” Hắn thốt lên đầy đau đớn.
+
+Dù bóng tối bao trùm, tôi vẫn hình dung được vẻ mặt tuyệt vọng của hắn lúc này. Bởi suốt những năm thanh xuân chạy theo sau hắn, chính tôi cũng từng vô số lần mang bộ dạng bi thương y hệt như thế.
+
+Mặc nỗi đau của hắn, tôi vẫn kiên quyết nói nốt lời cuối: “Và điều quan trọng nhất là, giờ tôi không còn yêu anh nữa.”
+
+Ngay khoảnh khắc thốt ra những lời gan ruột ấy, tôi chợt cảm nhận sợi dây xiềng xích vô hình đã trói buộc tâm hồn mình suốt bao năm bỗng đứt phăng, tan biến hoàn toàn. Càng nói, lòng tôi càng nhẹ nhõm, và đến câu cuối cùng, tôi thực sự thấy thanh thản hơn bao giờ hết.
+
+Tôi ngước nhìn thẳng vào hắn, dứt khoát khép lại mọi chuyện: “Tôi đã tìm thấy tình yêu đích thực của đời mình. Anh ấy yêu thương tôi hết mực, và tôi cũng dành trọn trái tim cho anh ấy. Vì vậy, Lý Thì Ngạn à, anh hãy buông tay để quá khứ ngủ yên đi.”
+
+Vết thương sau lưng Lý Thì Ngạn nhờ được cấp cứu kịp thời nên không còn đáng ngại. Nhưng khuôn mặt điển trai của hắn lại phải hứng một trận đòn bầm dập từ Mạnh Sầm An.
+
+Khi bầu trời phía đông bắt đầu hửng sáng, lực lượng cảnh sát cùng Mạnh Sầm An, dáng vẻ mệt mỏi phờ phạc, cuối cùng cũng lần ra dấu vết và tìm thấy hai chúng tôi. Vừa thấy Lý Thì Ngạn, Mạnh Sầm An đã lao tới giáng thẳng một cú đấm vào mặt hắn, gương mặt lạnh lẽo như sương giá, rít qua kẽ răng từng chữ: “Đám côn đồ bắt cóc đó là do tình nhân của anh thuê đấy! Người đàn bà độc ác ấy sai bọn chúng quay video làm nhục Lâm Lâm, ả tính toán rằng một khi anh thấy những hình ảnh đó thì sẽ chán ghét mà quên sạch cô ấy. Nếu anh bất tài không quản nổi người phụ nữ của mình, vậy thì để tôi thay anh dạy dỗ cô ta...”
+
+Theo lời khai của bọn bắt cóc, kế hoạch ban đầu của Nam Du là sau khi quay xong đoạn video đồi bại, sẽ sai người đem vứt tôi ở một nơi hẻo lánh. Còn đám côn đồ sẽ cầm tiền cao chạy xa bay, để không ai lần ra dấu vết mà truy cứu tới cô ta.
+
+Nhưng vừa hay tin âm mưu bại lộ, Nam Du lập tức hoảng loạn, nhận ra tai họa sắp giáng xuống nên vội thu dọn hành lý bỏ trốn ngay trong đêm. Nào ngờ trên đường tháo chạy, chính cô ta lại rơi vào tay một đường dây buôn người, bị bán tới một nơi xa xôi không rõ tung tích, từ đó bặt vô âm tín, không ai còn nghe được tin tức gì về cô ta nữa.
+
+Dẫu vậy, chẳng cần vắt óc cũng đủ hình dung kết cục bi thảm mà một người phụ nữ bị bắt cóc bán đi phải gánh chịu. E rằng suốt phần đời còn lại, cô ta sẽ phải sống chui lủi trong bóng tối, không lối thoát, cho tới lúc nhắm mắt xuôi tay.
+
+Tôi từng tò mò gặng hỏi Mạnh Sầm An xem rốt cuộc ai là kẻ giật dây vụ của Nam Du. Anh chỉ thản nhiên bày ra vẻ mặt vô tội: “Mọi việc anh làm đều đường đường chính chính, anh vốn là công dân gương mẫu, luôn tuân thủ pháp luật và sống có trách nhiệm, sao em lại nỡ nghi ngờ anh như thế? Chắc chắn là Lý Thì Ngạn ra tay giải quyết hậu họa rồi. Anh đã cảnh báo em từ lâu, tên đó chẳng phải hạng tử tế gì đâu.”
+
+Lần khác, tôi hỏi thử Lý Thì Ngạn, hắn lại bật cười khẩy, đầy mỉa mai: “Anh còn chưa kịp ra tay trừng trị thì cô ta đã bị người ta bắt trói mang đi mất dạng rồi. Em thật sự ngây thơ tin rằng người chồng mẫu mực của em là kẻ hiền lành lương thiện sao?”
+
+Rốt cuộc, tôi vẫn không xác minh được ai mới là chủ mưu thực sự đứng sau kết cục của Nam Du, nên đành tặc lưỡi gạt thắc mắc này sang một bên.
+
+Một buổi tối nọ, Mạnh Sầm An bất ngờ đề xuất đưa cả nhà ra nước ngoài sống một thời gian: “Công việc kinh doanh của tập đoàn sắp bước vào giai đoạn mở rộng quy mô, anh dự định mở thêm vài chi nhánh mới ở Pháp. Vừa khéo, chẳng phải em vẫn luôn ao ước được tận mắt ngắm những cánh đồng hoa oải hương tím ngát sao? Lần này ba người chúng ta cùng sang đó một chuyến nhé.”
+
+Tôi nhìn sâu vào mắt anh, khẽ hỏi: “Anh quyết định như vậy có phải vì chuyện rắc rối vừa rồi không?”
+
+“Coi như vậy đi.” Anh điềm tĩnh thừa nhận: “Chính em cũng thấy dạo gần đây người chồng cũ của em cứ liên tục tìm cách dây dưa bám lấy em quá mức rồi còn gì. Nhân cơ hội này đổi môi trường sống, để tâm trạng em được thư thái hơn, chẳng phải rất tốt sao?”
+
+Lời Mạnh Sầm An hoàn toàn có lý, đổi sang một vùng đất mới cũng là mở ra một tâm thế mới tươi sáng hơn. Mảnh đất này đã lưu giữ quá nhiều ký ức vui buồn lẫn lộn của tôi, và cũng đã đến lúc tôi nên khép lại quá khứ để vững bước hướng về phía trước.
+
+Ngày ra sân bay sang Pháp, giữa dòng người tấp nập, tôi thoáng thấy bóng dáng quen thuộc của cha con Lý Thì Ngạn và Lý Niệm Nam đang đứng lặng lẽ ở một góc xa.
+
+À phải rồi, từ sau biến cố ấy, thằng bé đã không còn mang tên Lý Niệm Nam nữa. Lý Thì Ngạn đã tự tay làm thủ tục đổi cho con trai một cái tên hoàn toàn mới: Lý Hành Vân.
+
+Nhưng chỉ một giây sau, khi tôi định thần nhìn kỹ lại, hai bóng hình một lớn một nhỏ ấy đã biến mất giữa đám đông.
+
+“Mẹ ơi!” Trình Nhi vui vẻ kéo nhẹ tay tôi, giọng rộn ràng phấn khích: “Mình mau lên máy bay thôi mẹ!”
+
+Tôi mỉm cười gật đầu, thu ánh mắt đang hướng về phía xa. Đúng như lời tôi từng nói, những chuyện đã qua cứ để nó trôi đi thật nhẹ nhàng.
+
+Ngay trước giờ máy bay cất cánh, điện thoại tôi nhận được một tin nhắn từ số máy quen thuộc: [Nếu sau này anh ta đối xử không tốt với em thì hãy quay trở về đây. Em từng bảo trên đời này không ai có nghĩa vụ phải đứng mãi một chỗ chờ đợi người khác, nhưng với anh thì là ngoại lệ, anh sẽ mãi đứng nguyên tại đây để chờ em.]
+
+Tôi khẽ cụp mắt đọc lướt qua, rồi dứt khoát bấm xóa tin nhắn ấy. Ngồi bên cạnh, Mạnh Sầm An nghiêng đầu liếc sang, hỏi: “Ai nhắn tin cho em thế?”
+
+Tôi bật cười nhẹ nhõm: “Không có gì đâu anh, chỉ là tin nhắn rác quảng cáo thôi mà.”
+
+Nhiều năm sau, đúng năm Lý Hành Vân thi đỗ vào một trường đại học danh tiếng, tôi mới có dịp gặp lại Lý Thì Ngạn thêm lần nữa. Suốt ngần ấy năm xa cách, thi thoảng chúng tôi vẫn giữ liên lạc xã giao, nhưng tất cả cũng chỉ xoay quanh chuyện học hành và trưởng thành của con cái.
+
+Bước sang độ ngoài tứ tuần, thời gian vẫn ưu ái Lý Thì Ngạn, chẳng làm phai nét phong độ của hắn, lại còn tô thêm phong thái điềm đạm, lịch lãm, nho nhã của một người đàn ông từng trải. Gã công tử ham chơi bồng bột năm nào giờ đã dồn trọn tâm huyết nuôi con nên người, thực sự trở thành một người cha đơn thân mẫu mực, đáng nể.
+
+Trong bữa tiệc liên hoan mừng ngày khai giảng đại học của con, tôi nhấp một ngụm rượu vang rồi quay sang bắt chuyện với Lý Thì Ngạn: “Nghe mọi người kể suốt bao năm qua bên cạnh anh vẫn chẳng có người phụ nữ nào bầu bạn sao?”
+
+“Có con trai luôn kề bên chăm sóc, cuộc sống của anh cũng chưa đến mức cô đơn.” Hắn điềm đạm đáp.
+
+“Nhưng giờ thằng bé lớn rồi, sắp bước vào giảng đường đại học, căn nhà rộng lớn chỉ còn mình anh thui thủi ra vào. Anh thật sự không có ý định tìm một người bạn đời để bầu bạn tuổi già sao?”
+
+Hắn chỉ khẽ cười nhạt: “Sống một mình thế này anh cũng quen rồi. Còn em và Mạnh Sầm An bên đó vẫn hạnh phúc viên mãn chứ?”
+
+Tôi mỉm cười gật đầu: “Mọi thứ đều rất tốt đẹp. Mấy hôm trước anh ấy còn vừa mua tặng tôi một khu điền trang rộng lớn ở miền nam nước Pháp nữa.”
+
+“Nghe em sống tốt như vậy là anh yên tâm rồi.”
+
+Sau khi nâng ly cạn ba chén chúc mừng, màn hình điện thoại tôi sáng lên tin nhắn từ Mạnh Sầm An: [Anh lái xe tới đón em rồi, xe đang đỗ ngay ngoài cổng.]
+
+Tôi cầm túi xách đứng dậy: “Muộn rồi, tôi xin phép về trước.”
+
+Lý Thì Ngạn cũng đứng lên theo: “Để anh tiễn em ra cổng.”
+
+Bên ngoài sảnh tiệc, bầu trời bất chợt đổ cơn mưa rào nặng hạt từ lúc nào không hay, tôi vội bước nhanh ra ngoài.
+
+Phía sau lưng, Lý Thì Ngạn bỗng gọi lớn: “Trình Lâm!...” Hình như hắn còn định nói thêm điều gì, nhưng tiếng mưa rơi rào rào quá lớn đã át hết mọi âm thanh, khiến tôi chẳng nghe rõ.
+
+Đúng lúc đó, Mạnh Sầm An bung chiếc ô lớn sải bước tới. Tôi mừng rỡ chạy ùa đến nép sát vào người anh, chu miệng oán trách nũng nịu: “Biết thế trước khi ra khỏi nhà em đã xem dự báo thời tiết rồi. Đôi giày cao gót này em mới mua hôm qua đấy, tuyệt đối không được để dính nước mưa đâu!”
+
+“Không sao đâu bà xã, nếu ướt thì mình mua đôi khác mới hơn là được.” Nói rồi, anh ân cần nghiêng chiếc ô sang che kín người tôi.
+
+Trước khi bước lên xe, tôi chợt ngoái đầu hỏi Lý Thì Ngạn: “Lúc nãy anh gọi tôi định nói gì thế?”
+
+Lý Thì Ngạn vẫn đứng bất động ở vị trí cũ, trầm ngâm hồi lâu rồi mới khẽ mỉm cười, giơ tay vẫy chào tạm biệt: “Không có gì quan trọng đâu... Em đi đường cẩn thận nhé.”
+
+Tôi khẽ gật đầu đáp lại. Ngồi yên vị trong khoang xe ấm áp, tôi vô thức liếc nhìn qua gương chiếu hậu. Lý Thì Ngạn vẫn đứng sừng sững tại chỗ cũ, mặc cho nước mưa lạnh lẽo xối xả tạt ướt đẫm người, hắn dường như chẳng hề bận tâm.
+
+Chiếc xe lăn bánh ngày một nhanh, bóng dáng cô độc của hắn qua khung kính cũng nhỏ dần. Đến khi xe rẽ qua ngã tư, hình bóng ấy khuất hẳn nơi góc phố mịt mù mưa bay.
+
+Tôi khẽ khép mi, tận hưởng sự bình yên trọn vẹn của hiện tại.
+    
+</div>
+
+
+
+</div>
+
+
+<!-- ==================================================
+     JAVASCRIPT TRUYỆN
+================================================== -->
+
+<script src="../codetruyen/script.js"></script>
+<script src="../codetruyen/audio.js"></script>
+
+
+<!-- ==================================================
+     POPUP XÔI THỊT
+================================================== -->
+
+<div id="xoiThitPopup" class="xoi-thit-overlay" style="display:none;">
+
+<div class="xoi-thit-box">
+
+<!-- ICON WEB CŨ -->
+
+<img src="../codetruyen/icon.jpg" alt="Truyện Mới Miu Miu" class="xoi-thit-icon">
+
+
+<!-- MŨI TÊN -->
+
+<span class="xoi-thit-arrow">→</span>
+
+
+<!-- ICON XÔI THỊT -->
+
+<img src="../codetruyen/iconxoi.jpg" alt="Xôi Thịt Nhà Mui Miu" class="xoi-thit-icon">
+
+
+<!-- NỘI DUNG -->
+
+<div class="xoi-thit-text">
+Bạn đang chuyển qua web
+<strong>Xôi Thịt Nhà Mui Miu</strong>
+</div>
+
+<div class="xoi-thit-question">
+Bạn có muốn tiếp tục không?
+</div>
+
+
+<!-- BUTTONS -->
+
+<div class="xoi-thit-buttons">
+
+<button id="xoiThitYes" class="xoi-thit-yes" type="button">Có</button>
+
+<button id="xoiThitNo" class="xoi-thit-no" type="button">Không</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ==================================================
+     POPUP SCRIPT
+================================================== -->
+
+<script>
+
+const xoiThitLink = document.getElementById("xoiThitLink");
+const xoiThitPopup = document.getElementById("xoiThitPopup");
+const xoiThitYes = document.getElementById("xoiThitYes");
+const xoiThitNo = document.getElementById("xoiThitNo");
+
+
+/* ==================================================
+   KIỂM TRA PHẦN TỬ
+================================================== */
+
+if (
+  xoiThitLink &&
+  xoiThitPopup &&
+  xoiThitYes &&
+  xoiThitNo
+) {
+
+
+  /* ==================================================
+     ẤN XÔI THỊT
+  ================================================== */
+
+  xoiThitLink.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    xoiThitPopup.style.display = "flex";
+
+  });
+
+
+  /* ==================================================
+     CÓ → CHUYỂN WEB
+  ================================================== */
+
+  xoiThitYes.addEventListener("click", function() {
+
+    window.location.href = "https://tiemnhamiumiu.neocities.org/";
+
+  });
+
+
+  /* ==================================================
+     KHÔNG → ĐÓNG BẢNG
+  ================================================== */
+
+  xoiThitNo.addEventListener("click", function() {
+
+    xoiThitPopup.style.display = "none";
+
+  });
+
+
+  /* ==================================================
+     ẤN RA NGOÀI BẢNG → ĐÓNG
+  ================================================== */
+
+  xoiThitPopup.addEventListener("click", function(event) {
+
+    if (
+      event.target ===
+      xoiThitPopup
+    ) {
+
+      xoiThitPopup.style.display = "none";
+
+    }
+
+  });
+
+}
+
+</script>
+
+
+</body>
+</html>

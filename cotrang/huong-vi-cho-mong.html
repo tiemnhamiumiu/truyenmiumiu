@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hương Vị Chờ Mong</title>
+
+  <link rel="stylesheet" href="../codetruyen/style.css">
+<link rel="icon" type="image/png" href="../codetruyen/icon.jpg">
+</head>
+
+<body>
+<header class="menu">
+  <a href="../index.html">Trang chủ</a>
+  <a href="../ngontinh.html">Ngôn tình</a>
+  <a href="../dammy.html">Đam mỹ</a>
+    <a href="../cotrang.html">Cổ trang</a>
+  <a href="https://tiemnhamiumiu.neocities.org/" id="xoiThitLink">Xôi Thịt</a>
+</header>
+
+<div class="topbar">
+  Hương Vị Chờ Mong
+</div>
+<div class="container">
+<div id="lockedContent">
+
+<div class="audio-card" id="audioCard" data-audio="https://ia601909.us.archive.org/17/items/tiemnhamiumiu_cotrang/huong-vi-cho-mong.mp3" data-marker="14:32" data-marker-label="14:32">
+
+<div class="audio-header">
+<div class="audio-icon">🎧</div>
+<div class="audio-title">
+<div class="audio-name">Hương Vị Chờ Mong</div>
+<div class="audio-subtitle">Nghe truyện bằng audio</div>
+</div>
+</div>
+
+<div id="storyAudio" aria-hidden="true">
+<div id="youtubePlayer"></div>
+</div>
+
+<div class="audio-progress-wrap">
+<div id="audioTimeBubble" class="audio-time-bubble">14:32</div>
+<input id="audioProgress" class="audio-progress" type="range" min="0" max="1" value="0" step="0.1">
+</div>
+
+<div class="audio-time">
+<span id="currentTime">00:00</span>
+<span id="duration">00:00</span>
+</div>
+
+<div class="audio-main-controls">
+<button id="back10Btn" class="audio-control-btn" type="button">↶ <span>10s</span></button>
+<button id="playPauseBtn" class="audio-play" type="button">▶</button>
+<button id="forward10Btn" class="audio-control-btn" type="button"><span>10s</span> ↷</button>
+</div>
+
+<div class="audio-speed">
+<span class="speed-title">Tốc độ</span>
+<button class="speed-btn active" data-speed="1" type="button">1x</button>
+<button class="speed-btn" data-speed="1.25" type="button">1.25x</button>
+<button class="speed-btn" data-speed="1.5" type="button">1.5x</button>
+<button class="speed-btn" data-speed="2" type="button">2x</button>
+</div>
+
+
+<!-- =========================
+     THẺ NHẠC NỀN
+========================= -->
+
+<div class="background-music">
+
+<button id="musicToggleBtn" class="music-toggle-btn" type="button">
+<span class="music-toggle-left">🎵 <span>Chọn Nhạc nền</span></span>
+
+<span id="musicArrow" class="music-arrow">▼</span>
+</button>
+
+<div id="musicPanel" class="music-panel" style="display:none;">
+
+<div class="music-panel-title">🎶 Chọn nhạc nền</div>
+
+<div id="musicList" class="music-list"></div>
+
+<div id="selectedMusic" class="selected-music">
+Chưa chọn nhạc nền
+</div>
+
+<div class="music-volume-row">
+<span class="music-volume-icon">🔊</span>
+
+<input id="musicVolume" class="music-volume" type="range" min="0" max="1" step="0.01" value="0.35">
+
+<span id="musicVolumeValue" class="music-volume-value">35%</span>
+</div>
+
+<div class="music-controls">
+<button id="musicPlayPauseBtn" class="music-control-btn" type="button" disabled>▶ Phát nhạc</button>
+
+<button id="musicUseBtn" class="music-control-btn music-use-btn" type="button" disabled>☑ Dùng nhạc nền</button>
+</div>
+
+</div>
+</div>
+
+<div class="audio-marker">
+<div class="marker-info">
+<div class="marker-icon">📍</div>
+<div>
+<div class="marker-title">Mốc nghe</div>
+<div class="marker-description">Nhấn để nghe từ đoạn được chia sẻ từ TikTok/Facebook</div>
+</div>
+</div>
+
+<button id="markerBtn" class="marker-btn" type="button">
+▶ <span id="markerTime">14:32</span>
+</button>
+</div>
+
+</div>
+
+<div id="facebook-read" class="facebook-read">
+<a href="#facebook-point" class="fb-btn">👉 Nhấn vào đây để đọc truyện tiếp nếu bạn từ Facebook sang</a>
+</div>
+<div id="story">Từ nhỏ ta đã có một bản lĩnh khác người: chỉ cần ngửi mùi hương là nhận ra được từng người.
+
+A tỷ dung mạo đẹp như hoa, tâm hồn lại thanh cao như đóa lan, nên trên người lúc nào cũng thoang thoảng hương lan.
+
+Trần Ngọc Như nhà họ Trần vốn ghen ghét a tỷ, bụng dạ toàn mưu tính, vì thế người ả ta mang mùi nước vo gạo nhàn nhạt.
+
+Quý Tri Tiết thì khác hẳn. Mỗi ngày trên người hắn lại có một mùi mới: hôm nay là bánh bao thơm phức, mai là trúc tùng, ngày kia đã hóa thành mùi hoa.
+
+Mãi về sau ta mới vỡ lẽ, hóa ra ngày nào tên này cũng vắt óc nghĩ cách ướp hương cho mình.
+
+Tên ngốc này, ta muốn hòa ly!
+
+-----
+
+Mẫu thân bảo từ lúc mới lọt lòng, ta đã giống hệt một chú cún con, chỉ thích chạy khắp nơi để đánh hơi.
+
+Ta đáp rằng ta đang ngửi mùi trên người từng người một, vì ai cũng mang trên mình một mùi hương riêng.
+
+Mẫu thân có mùi rượu hoa quế, a tỷ mùi hoa lan, a huynh mùi nhựa thông. Còn phụ thân là mùi hương trầm nơi Phật đường, thứ mùi ta chẳng ưa chút nào.
+
+Mẫu thân nghe xong liền bảo ta nói bậy, trong phủ xưa nay chưa từng đốt hương, lấy đâu ra mùi hương nào chứ.
+
+Ít lâu sau, Trần Ngọc Như, bằng hữu thân thiết của a tỷ, đến phủ chơi. Ta ngửi thấy trên người nàng ta, và cả trên đĩa bánh táo nàng mang cho a tỷ, đều phảng phất mùi nước vo gạo nhàn nhạt.
+
+Nhân lúc chẳng ai để ý, ta đem số bánh táo ấy cho Đại Hắc ngoài sân ăn. A tỷ thơm tho như thế, tuyệt đối không thể ăn thứ mang mùi khó chịu kia.
+
+Thế nhưng Trần Ngọc Như vừa đi khỏi, Đại Hắc đã ủ rũ cụp đuôi, chạy khắp sân để đi ngoài. Lê Thanh thấy có điều chẳng lành, vội chạy đi báo cho mẫu thân.
+
+Mẫu thân nhìn bộ dạng ủ rũ của Đại Hắc rồi sai người mời đại phu tới xem xét kỹ số bánh táo, nét giận dữ hiện rõ trên mặt: “Trần Ngọc Như tuổi còn nhỏ mà tâm địa đã độc ác thế này! Buổi thi thơ ngày mai, rõ ràng nó muốn a tỷ con không thể góp mặt!”
+
+Ta khẽ nhăn mũi, nhận ra lúc nổi giận, mẫu thân lại có mùi pháo hoa.
+
+Mẫu thân ôm ta vào lòng, bàn tay dịu dàng vỗ lên tấm lưng nhỏ của ta: “A Tuế làm sao biết được trong bánh táo có bỏ thuốc?”
+
+“Người nàng ta có mùi nước vo gạo, đĩa bánh táo nàng ta mang đến cũng vương đúng mùi ấy. Con không thích.”
+
+Mẫu thân trầm ngâm một lát, rồi ôn tồn hỏi: “A Tuế, vậy mẫu thân có mùi gì?”
+
+Ta rúc sâu vào lòng mẫu thân, vẻ mặt rất nghiêm túc: “Mẫu thân có mùi rượu hoa quế, vừa thơm ngọt vừa hơi cay. Nhưng lúc nãy mẫu thân lại có mùi pháo hoa.”
+
+Mẫu thân vén lọn tóc mai ra sau tai cho ta, dịu giọng dặn: “A Tuế, sau này nếu ngửi thấy mùi chẳng lành trên người ai thì chỉ được nói riêng với mẫu thân thôi, được không con? Còn chuyện con ngửi ra được những mùi hương khác lạ ngoài mùi thường ngày của họ, từ nay tuyệt đối không được hé răng với bất kỳ ai.”
+
+Ta khắc ghi lời dặn của mẫu thân vào lòng, từ đó về sau không bao giờ nhắc chuyện này với ai nữa.
+
+Thế nhưng dạo gần đây, khách đến tìm a huynh trong phủ ngày một nhiều, ngoài sân vì vậy cũng có thêm những mùi hương mới.
+
+Mẫu thân bảo nhà họ Lâm đang có ý cầu hôn a tỷ. Vị nam nhân mặc trường bào xanh hay lui tới dạo này chính là Lâm đại lang, người muốn hỏi cưới a tỷ.
+
+“Vậy còn vị công tử mặc y phục trắng kia thì sao ạ?”
+
+Mẫu thân hơi khựng lại, rồi bật cười giải thích: “Đó là đích tử út của Quý gia. Tuy chỉ hơn con có mấy tuổi, nhưng xét vai vế thì con phải gọi hắn một tiếng tiểu thúc. Sao A Tuế lại hỏi đến hắn?”
+
+“Người hắn có mùi bánh bao, thơm lắm ạ.”
+
+Mẫu thân mỉm cười, đưa ngón tay chọc nhẹ lên trán ta: “Vậy Lâm công tử kia thì có mùi gì?”
+
+“Mùi rượu mạnh, còn cay nồng nữa ạ.”
+
+Mẫu thân lập tức gọi Trần ma ma tới, sai người bỏ ra một khoản tiền lớn đi điều tra chuyện nơi hậu viện của Lâm đại lang. Người quay về bẩm báo rằng Lâm Húc bề ngoài ôn hòa, nhưng thực chất tính tình hung bạo, thường xuyên đánh đập hạ nhân trong viện.
+
+Phụ thân nghe tin ấy liền giật lấy chiếc bánh trên tay ta, rồi dùng chòm râu cọ vào mặt ta thật lâu, làm ra vẻ hung dữ: “Ta bảo sao con hễ thấy ta là chạy biến, hóa ra là chê mùi hương trên người ta.”
+
+Ta bị phụ thân chọc cho cười khanh khách không ngừng. Đúng lúc ấy, ngoài cửa vọng vào tiếng Trần thúc, bẩm rằng Quý tiểu lang đến thỉnh an lão gia và phu nhân.
+
+Ta vội vùng khỏi vòng tay phụ thân, ngoan ngoãn ngồi nép bên mẫu thân. Đợi Quý Tri Tiết hành lễ với phụ mẫu xong, ta lén hít nhẹ một hơi.
+
+Mắt ta lập tức sáng rực, chằm chằm nhìn Quý Tri Tiết: là mùi sơn tra!
+
+Đợi Quý Tri Tiết cáo từ ra về, ta tụt ngay xuống khỏi giường, vội chạy theo sau hắn, ngẩng đầu hỏi: “Huynh muốn cưới a tỷ của ta phải không?”
+
+Quý Tri Tiết rút từ ngực áo ra hai xâu kẹo hồ lô đưa cho ta, mỉm cười hỏi lại: “Muội muốn ta cưới a tỷ của muội sao?”
+
+Ta đón lấy hai xâu kẹo hồ lô, gật đầu nghiêm túc: “Huynh thơm lắm, a tỷ ta cũng thơm lắm, ta muốn huynh cưới a tỷ ta.”
+
+A tỷ rốt cuộc chẳng gả cho Quý Tri Tiết. Mẫu thân bảo a tỷ vốn có chủ kiến riêng, đã tự mình chọn Vệ Hành, đích trưởng tử của Vệ tướng quân.
+
+Nghe tin ấy ta nhíu chặt mày, vì mùi hương trên người Vệ Hành còn nồng hơn cả phụ thân. Thế nhưng mẫu thân lại khen hắn rất tốt, thậm chí còn trầm ổn hơn phụ thân ta đến hai phần.
+
+Đến ngày a tỷ xuất giá, ta khóc đến nước mắt giàn giụa. Quý Tri Tiết chẳng biết từ xó nào chui ra, dúi vào tay ta một nắm hạt thông.
+
+Ta nghiêng đầu ngửi thử, mới nhận ra hôm nay trên người Quý Tri Tiết là mùi hạt thông.
+
+Thấy phụ mẫu ta đều đang bận túi bụi, Quý Tri Tiết đưa tay vỗ nhẹ lên đầu ta: “A tỷ và tỷ phu của muội đã mua sẵn một tòa trạch viện ở phía Đông thành rồi, sau này muội vẫn có thể thường xuyên đến gặp a tỷ. Đi thôi, khóc mệt rồi thì đi dùng cơm trước đã.”
+
+Ta nắm chặt nắm hạt thông, ngoan ngoãn đi theo sau Quý Tri Tiết, trong lòng vẫn lơ mơ thấy có chỗ nào đó sai sai.
+
+Lúc ta quay về phủ, tay trái cầm kẹo đường Quý Tri Tiết mua, tay phải cầm kẹo mạch nha, thì a huynh đã tựa lưng vào cây cột trước hiên đợi sẵn. Huynh ấy liếc ta một cái rồi hỏi: “Ăn cơm xong là chẳng thấy bóng dáng đâu, muội chạy đi đâu thế?”
+
+“Tri Tiết ca ca dẫn muội đi mua kẹo đường.”
+
+“Phải gọi là tiểu thúc.”
+
+Ta mặt đầy khó hiểu, giọng run run lặp lại: “Tiểu thúc, Tri Tiết ca ca dẫn muội đi mua kẹo đường.”
+
+A huynh khẽ thở dài, bất lực véo má ta: “Cầm Tuế Tuế, ý của ta là bảo muội phải gọi Quý Tri Tiết một tiếng tiểu thúc.”
+
+Ta ngơ ngác đáp: “Ồ ồ ồ ồ ồ ồ.”
+
+Xem ra a huynh rất ghét Quý Tri Tiết. Hễ Quý Tri Tiết bước vào phủ, a huynh lại cố ý cất giọng thật to gọi: “Tiểu thúc.”
+
+Không những thế, huynh ấy còn huých nhẹ vào tay ta. Ta lập tức hiểu ý, hòa giọng theo a huynh: “Tiểu thúc.”
+
+Tiếng “tiểu thúc” cứ vang lên liên tục, sắc mặt Quý Tri Tiết tối sầm lại. Đến lúc ấy a huynh mới chịu túm cổ áo ta, kéo tuột về phía hậu viện.
+
+Ta ngẩng đầu hỏi a huynh, tò mò vì sao huynh ấy lại bắt ta hùa theo gọi hai tiếng tiểu thúc như vậy.
+
+A huynh làm ra vẻ người từng trải, liếc ta một cái rồi lẩm bẩm gì đó về chuyện phòng bệnh hơn chữa bệnh, rằng phải để Quý Tri Tiết sớm hình thành bóng ma tâm lý.
+
+Thế nhưng ta chẳng dám nói thật với a huynh rằng hình như Quý Tri Tiết chẳng có chút bóng ma tâm lý nào. Mỗi lần hắn tới tìm a huynh đều tiện tay mang cho ta ít điểm tâm ăn vặt, ta gọi hắn là ca ca hay tiểu thúc, hắn cũng chẳng bận tâm.
+
+Dẫu vậy, Quý Tri Tiết dường như cũng đã nhìn ra quy luật của ta: món ăn vặt hắn mang tới hợp khẩu vị thì ta ngọt ngào gọi ca ca, còn không thích thì lập tức đổi sang gọi tiểu thúc. Thế nên hắn đã nắm rõ thóp ta vốn hảo ngọt, nhất là thích món bánh cuộn đậu đỏ.
+
+Quý Tri Tiết lấy lại chiếc bánh cuộn đậu đỏ trên tay ta, ôn tồn khuyên: “Hôm nay ăn thế là đủ rồi, ăn thêm sẽ đầy bụng khó tiêu đấy.”
+
+Ta chưa kịp phản đối thì cổ đã bắt đầu thấy ngứa. Ta vội đưa tay lên gãi nhẹ, nào ngờ bị một chiếc cán quạt gõ khẽ xuống mu bàn tay.
+
+Quý Tri Tiết bất chợt cúi người xuống xem cổ ta, mùi đậu đỏ ngọt ngào từ người hắn phả thẳng vào mặt.
+
+Toàn thân ta cứng đờ, giọng cũng run: “Huynh, huynh đừng ghé sát như vậy.”
+
+“Trên cổ muội nổi đầy mẩn đỏ rồi kia kìa. Buổi trưa nay muội đã ăn những món gì?”
+
+Lê Thanh đứng bên chợt nhớ ra, vội bẩm: “Buổi trưa tiểu thư dùng thịt dê nướng và canh thịt dê ạ.”
+
+“Là lỗi tại ta sơ suất, đậu đỏ vốn kỵ với thịt dê.” Quý Tri Tiết rút từ trong tay áo ra một bình sứ nhỏ, đổ ra hai viên thuốc rồi nhét luôn vào miệng ta.
+
+Mắt ta bỗng sáng rực: “Có vị sơn tra sao?”
+
+Quý Tri Tiết gật đầu xác nhận: “Là thuốc giải dị ứng. Ta sợ thuốc đắng khó uống nên mới thêm chút sơn tra. Ngày nào muội cũng ăn uống linh tinh chẳng kiêng khem, ta đành phải thường xuyên mang loại thuốc này bên người.”
+
+Ta ngước nhìn gương mặt ấm áp của Quý Tri Tiết, không kìm được tò mò hỏi: “Tiểu thúc, sao mỗi ngày trên người huynh lại có một mùi hương khác nhau vậy?”
+
+Quý Tri Tiết lộ vẻ khó hiểu: “Ta xưa nay chưa từng dùng hương liệu. A Tuế ngửi thấy mùi gì thế?”
+
+“Hôm qua huynh có mùi hoa đào, hôm nay lại đổi sang mùi đậu đỏ.” Ta đầy thắc mắc, tên này hình như hễ tặng ta món ăn vặt nào là trên người lại vương đúng mùi hương của món ấy, thật kỳ quái!
+
+“Vậy còn a huynh của muội thì có mùi gì?”
+
+“A huynh trước đây là mùi tùng bách, nhưng giờ lại đổi thành mùi mực tàu rồi.”
+
+Kể từ lần ta bị dị ứng ấy, a huynh hạ lệnh cho lão bá gác cổng phải canh chừng nghiêm ngặt, tuyệt đối không cho Quý Tri Tiết bước qua cửa phủ thêm lần nào nữa.
+
+“Lạt mềm buộc chặt.” A huynh bực bội khẳng định rằng Quý Tri Tiết hễ rảnh là tìm cớ chui vào phủ ta, chắc chắn chẳng ôm ý đồ tốt đẹp gì.
+
+Ta không nhịn được bèn phản bác: “A huynh, thật ra tiểu thúc rất tốt mà.”
+
+A huynh kéo nhẹ tai ta, mắng yêu: “Tiểu cô nương ngây thơ như muội chắc chắn bị bộ mặt cáo già của hắn mê hoặc rồi. Hắn thì tốt ở điểm nào chứ?”
+
+Ta cũng nổi giận cãi lại: “Hắn chính là rất tốt, vừa tuấn tú, lớn tuổi nên biết quan tâm chăm sóc người khác, lại còn mỗi ngày tỏa ra một mùi hương khác nhau nữa.”
+
+A huynh bỗng sững lại, gương mặt hiện vẻ kinh hãi tột độ: “Cái gì cơ? Hắn đã có mùi người già rồi sao?”
+
+Mẫu thân đứng gần đó liền vung tay đánh lên người a huynh một cái thật mạnh. Người bảo nếu a huynh rảnh rỗi sinh nông nổi thì mau sang phủ bên trông con giúp a tỷ đi.
+
+Dẫu a huynh có cấm cửa không cho Quý Tri Tiết vào phủ, bản thân Quý Tri Tiết cũng đã bặt vô âm tín suốt mấy ngày liền. Mẫu thân bảo Hoàng hậu nương nương sắp tổ chức yến tiệc mùa xuân trong cung, có lẽ Quý Tri Tiết cũng đang bận rộn chuẩn bị cho dịp này.
+
+Mẫu thân dặn ta cũng phải theo người vào cung dự yến tiệc mùa xuân. Nghĩ đến chuyện lúc ấy có thể gặp lại Quý Tri Tiết, ta vui mừng khôn xiết.
+
+Tại yến tiệc mùa xuân, ta ngoan ngoãn ngồi bên cạnh mẫu thân, lén rướn người ra ngoài vẫy tay chào Quý Tri Tiết.
+
+Quý Tri Tiết vừa khẽ nhướng mày đáp lại thì giọng vị thái giám trong cung đã lanh lảnh vang lên: “Hoàng thượng, Hoàng hậu giá đáo ~”
+
+Quần thần cùng gia quyến đồng loạt đứng dậy hành lễ. Hành lễ xong, ta ngoan ngoãn co rúm bên cạnh mẫu thân, giả làm một chú chim cút im lìm.
+
+Hoàng hậu nương nương đưa mắt nhìn quanh khắp điện rồi dịu dàng nói: “Cầm gia tiểu nữ, mau tiến lên để bổn cung ngắm dung mạo một chút nào.”
+
+Mẫu thân khẽ huých khuỷu tay ta. Ta vội chỉnh lại nếp váy áo, bước những bước nhỏ tiến lên, cúi người hành lễ: “Thần nữ Cầm Tuế Tuế tham kiến Hoàng hậu nương nương, kính chúc Hoàng hậu nương nương thiên tuế.”
+
+Hoàng hậu mỉm cười ôn hòa, ra hiệu cho ta đứng dậy, rồi nghiêng đầu nói với Thái tử ngồi bên cạnh: “Đây chính là tiểu cô nương mà thuở nhỏ con từng bảo trông hệt viên bánh trôi nước đấy, thấm thoắt đã lớn chừng này rồi.”
+
+Ta vội xoay người hành lễ với Thái tử: “Thần nữ tham kiến Thái tử điện hạ.”
+
+Sau đôi câu xã giao, lúc ta quay về chỗ ngồi, Thái tử sai cung nữ bưng tới hai phần điểm tâm tinh xảo. Ta chỉ mải cúi đầu thưởng thức bánh ngọt, hoàn toàn không hay nỗi lo âu đang hằn sâu nơi đáy mắt mẫu thân.
+
+Đợi tan yến, xe ngựa nhà ta vừa về tới cổng phủ thì đã thấy xe ngựa Quý gia đỗ sẵn ở đó. Hóa ra xe ngựa của Quý Tri Tiết còn chạy nhanh hơn xe nhà ta.
+
+Quý Tri Tiết nói hắn có chuyện quan trọng cần bàn riêng với huynh trưởng.
+
+Mẫu thân than mệt sau buổi yến tiệc, bảo ta dẫn đường cho Quý Tri Tiết. Rõ ràng hắn thừa biết thư phòng của huynh trưởng ở đâu, cần gì phải để ta dẫn đường nữa.
+
+Quý Tri Tiết liền dúi chiếc hộp đựng thức ăn vào tay ta, khẽ nói: “Là bánh hoa sen chiên giòn.”
+
+Nếu đã vậy thì con đường này, ta hoàn toàn có thể dẫn.
+
+Quý Tri Tiết mở nắp hộp, lấy ra một chiếc bánh đưa cho ta, rồi thản nhiên hỏi: “Thái tử trên người có mùi gì?”
+
+“Mùi mè ạ.”
+
+Gương mặt Quý Tri Tiết lập tức tràn đầy vẻ dịu dàng, nơi khóe mắt còn thoáng ý cười nhàn nhạt: “Ý muội là hắn lòng dạ đen tối phải không?”
+
+Ta vội lắc đầu lia lịa: “Không phải, không phải đâu, Thái tử ca ca là kiểu mùi nhân mè ngọt ngào cơ.”
+
+Sắc mặt Quý Tri Tiết bỗng tối sầm. Hắn giật phắt chiếc bánh hoa sen chiên giòn khỏi tay ta rồi quay đầu bỏ đi thẳng, miệng còn lẩm bẩm trách ta suốt ngày mở miệng ra là gọi ai cũng thành ca ca.
+
+Ta nhìn mấy mảnh vụn bánh còn vương trên đầu ngón tay, không nhịn được lầm bầm đáp trả: “Đâu phải ai ta cũng gọi là ca ca, rõ ràng huynh là thúc thúc của ta mà.”
+
+Nghe vậy, Quý Tri Tiết xách hộp bánh hoa sen chiên giòn của ta, bước chân càng sải dài, nhanh hơn trước.
+
+Mẫu thân bảo Hoàng thượng đang có ý định tuyển phi cho Thái tử. Nghe tin ấy, a tỷ ôm đứa nhỏ lo lắng đi tới đi lui khắp phòng, ngay cả phụ thân cũng giữ gương mặt lạnh tanh, ngồi nhấp trà.
+
+Huynh trưởng kéo ta ra ngoài hiên, do dự suy nghĩ một hồi lâu rồi mới hỏi: “Tuế Tuế, muội nói thật cho huynh trưởng biết, muội có thích Quý Tri Tiết không?”
+
+Ta gật đầu cái rụp, nghiêm túc đáp: “Tiểu thúc ngày nào trên người cũng thơm tho, muội thích huynh ấy.”
+
+“Vậy còn Thái tử thì có hôi không?”
+
+Ta lắc đầu: “Thái tử cũng thơm mà.”
+
+Huynh trưởng chẳng sao hiểu nổi lời ta, ngẫm thêm một lát rồi hỏi tiếp: “Thế giữa Quý Tri Tiết và Thái tử, rốt cuộc ai thơm hơn?”
+
+“Tất nhiên là tiểu thúc thơm hơn rồi, vì ngày nào trên người tiểu thúc cũng có một mùi hương khác nhau.”
+
+Huynh trưởng ôm hai tay quanh đầu ta lắc qua lắc lại, thở dài than: “Trong đầu muội suốt ngày chỉ có ăn với uống, không thể nghĩ đến chuyện gì có ích hơn một chút sao!”
+
+Ngay hôm sau, Quý Tri Tiết đã xách mấy vò rượu hoa đào hảo hạng tìm đến phủ, bảo rằng chính huynh trưởng cho gọi hắn sang.
+
+Huynh trưởng liếc xéo Quý Tri Tiết một cái, tiện tay kéo luôn cả ta đi cùng: “Mang mấy vò rượu hoa đào của ngươi, theo ta về viện của ta.”
+
+Trong viện huynh trưởng có dựng một tòa đình nghỉ mát ngay cạnh mặt hồ. Gió nhẹ thổi qua, mùi rượu hoa đào quyện cùng hương hoa đào vương trên người Quý Tri Tiết lan khắp không gian.
+
+Chỉ cần hít nhẹ một hơi cũng đủ say lòng người. Ta mới nhấp được nửa chén rượu hoa đào thì huynh trưởng đã nhanh tay giật chén khỏi tay ta.
+
+Ta gục xuống mặt bàn, cằm tì lên nửa vạt áo Quý Tri Tiết, đầu óc dần mơ màng. Nơi chóp mũi bỗng thoang thoảng một mùi hương mà ta chưa từng ngửi thấy trên người Quý Tri Tiết.
+
+Đó là mùi thanh khiết như xà phòng được hong khô dưới ánh nắng nhạt mùa đông.
+
+Ta khẽ dụi đầu vào tay áo Quý Tri Tiết. Trong cơn say mơ màng, hình như ta còn nghe văng vẳng tiếng huynh trưởng khóc nức nở.
+
+Ta vội bò đến bên huynh trưởng, luống cuống đưa tay lau nước mắt cho huynh ấy, rồi quay đầu trừng mắt nhìn Quý Tri Tiết, cảnh cáo: “Tiểu thúc, huynh không được bắt nạt huynh trưởng của ta.”
+
+Quý Tri Tiết nhìn ta, đôi mắt cũng hơi ngấn nước, dịu giọng đáp: “Được, ta tuyệt đối không bắt nạt huynh trưởng của muội.”
+
+*****
+
+Bề ngoài phủ Cầm gia vẫn êm đềm bình lặng, nhưng ngay cả phụ thân, người vốn luôn trầm ổn điềm tĩnh, cũng bắt đầu thường xuyên thở dài.
+
+Huynh trưởng không còn dặn lão bá gác cổng ngăn Quý Tri Tiết vào phủ nữa. Mẫu thân thậm chí còn chủ động bảo Quý Tri Tiết đưa ta ra ngoài dạo chơi cho khuây khỏa.
+
+Giữa tiết trời trong xanh mây tạnh, ta ngồi thư thái trên thuyền hoa của Quý Tri Tiết, vừa nhâm nhi bát bánh trôi nước ướp lạnh do chính tay hắn chuẩn bị, vừa thong thả ngắm cảnh đôi bờ.
+
+Ta khẽ nhích lại gần Quý Tri Tiết để ngửi thử, lập tức một mùi mè thoang thoảng bay thẳng vào mũi.
+
+Ta nghi hoặc hỏi: “Tiểu thúc, sao hôm nay trên người huynh cũng có mùi mè?”
+
+Quý Tri Tiết liếc ta một cái, giọng có chút hờn dỗi: “Sao nào? Mùi mè trên người ta không thơm bằng Thái tử ca ca của muội à?”
+
+Ta còn chưa kịp khen Quý Tri Tiết thơm hơn thì một luồng mùi kinh khủng đã xộc thẳng vào mũi. Ta vội ném chiếc thìa trong tay xuống, hai tay bịt chặt mũi.
+
+Cứu mạng, mùi này hôi thối đến mức không chịu nổi, đầu ta sắp nổ tung rồi.
+
+Ta yếu ớt khua tay trong không trung: “Mùi tôm thối nồng nặc quá đi mất.”
+
+Quý Tri Tiết thoáng sững người, vội đẩy cửa sổ thuyền hoa nhìn ra mặt hồ: “Kia chẳng phải thuyền hoa của Thái tử sao.”
+
+“Nhưng rõ ràng ta chỉ sai người lén bôi chút nước đậu phụ thối lên mạn thuyền của hắn thôi, đâu có bôi thứ gì thối rữa đến mức này.” Quý Tri Tiết ngẩn ra giây lát.
+
+Rồi hắn sai phu thuyền chèo thuyền hoa áp sát lại gần hơn, đồng thời rút từ ngực áo ra chiếc khăn tay tẩm mùi mè đưa cho ta: “A Tuế, muội chịu khó nhịn một chút, chúng ta ghé xem tình hình thế nào rồi sẽ đi ngay.”
+
+Thuyền hoa tiến lại gần chừng một khắc thì Quý Tri Tiết bỗng rời khoang thuyền, ra đứng ở mũi thuyền, cất tiếng hỏi vọng sang: “Phía trước có phải thuyền hoa của Thái tử điện hạ không?”
+
+Giọng Thái tử từ bên ngoài vọng lại: “Thật trùng hợp, hôm nay Quý huynh cũng dẫn người đi du ngoạn hồ à. Ta cũng đang có hẹn với người khác ở đây.”
+
+“Vậy là tại hạ đã vô tình quấy rầy nhã hứng rồi, xin Thái tử cứ tự nhiên.”
+
+Quý Tri Tiết lập tức sai người chèo thuyền hoa cập vào bờ, rồi mới ghé sát tai ta thì thầm: “Trên thuyền hoa của Thái tử ban nãy còn có một người nữa, nhưng kẻ đó nhất quyết không chịu lộ diện nên ta không rõ là ai.”
+
+Ta đứng trên bờ hít sâu một hơi để lấy lại bình tĩnh, rồi đoán: “Chắc chắn là Triệu gia tỷ tỷ. Ta từng ngửi thấy mùi hương của nàng ta ở yến tiệc mùa xuân hôm trước, trên người nàng ta luôn có mùi chua chua rất khó ngửi.”
+
+Quý Tri Tiết đột nhiên thu lại vẻ đùa cợt, nghiêm mặt do dự một lát rồi hỏi: “Mùa thu năm nay Hoàng thượng định tổ chức tuyển tú chọn phi cho các vị hoàng tử, Cầm gia của muội cũng có tên trong danh sách ấy. Muội có muốn tham gia không?”
+
+Ta siết chặt chiếc khăn tay trong lòng bàn tay, khẽ hỏi lại: “Nếu ta không muốn tham gia, Hoàng thượng có vì thế mà làm khó Cầm gia không?”
+
+“A Tuế, muội không cần bận tâm nghĩ cho bất kỳ ai khác, chỉ cần nói thật cho ta biết bản thân muội có muốn hay không thôi.”
+
+Ta ngẩng đầu nhìn thẳng vào mắt Quý Tri Tiết, gằn từng chữ hỏi ngược lại: “Vậy tiểu thúc có muốn ta tham gia không?”
+
+Chẳng hiểu vì cớ gì mà phụ thân và huynh trưởng bỗng bận rộn tối ngày, ngay cả Quý Tri Tiết cũng tất bật theo.
+
+Suốt nửa tháng ròng ta không được gặp Quý Tri Tiết. Bù lại, ngày nào hắn cũng sai người mang tới phủ cho ta ít đồ ăn vặt, kèm theo những chiếc khăn tay mang cùng một mùi hương giống hệt nhau.
+
+A tỷ nhìn chiếc khăn tay trong tay ta với vẻ chán ghét, khẽ rùng mình rồi thẳng thắn nhận xét: Quý Tri Tiết tính tình yểu điệu như khuê nữ, bảo sao tuổi đã lớn chừng ấy mà vẫn chẳng cưới nổi một tấm thê tử.
+
+Ta đang mải trêu đứa bé trong lòng a tỷ, còn chưa kịp lên tiếng bênh Quý Tri Tiết thì lão bá gác cổng đã vội vào bẩm: Triệu gia đích nữ, tức Triệu Lệ, đang tới tìm ta chơi.
+
+A tỷ ngơ ngác quay sang hỏi ta: “Phủ ta ngày thường vốn chẳng qua lại với Tướng quân phủ, nàng ta tự dưng tìm đến đây làm gì vậy?”
+
+Mẫu thân chỉnh lại vạt áo cho ta, dịu giọng dặn: “Khách đến nhà thì vẫn là khách. Người ta đã đích thân tới nói muốn gặp con thì con cứ ra tiền sảnh xem sao. Nhỡ đâu nàng ta có ý bắt nạt con...”
+
+Ta vội ngắt lời mẫu thân: “Con biết rồi mà, huynh trưởng đã dạy con kỹ lắm, hễ gặp biến là phải quay đầu bỏ chạy ngay, chạy thục mạng đến mức rớt cả giày luôn.”
+
+Lê Thanh bẩm rằng Triệu Lệ đang ngồi đợi ta ngoài tiền sảnh. Ta còn chưa bước tới nơi đã ngửi thấy một luồng mùi chua nồng nặc bốc lên.
+
+Hai bên hành lễ chào hỏi xong, ta vội sai nha hoàn dâng trà bánh mời khách, rồi tươi cười hỏi: “Hôm nay Triệu tỷ tỷ ghé phủ ta, không biết có chuyện gì vậy?”
+
+Triệu Lệ nhón một miếng bánh đậu xanh, khẽ cười: “Hôm trước đi du ngoạn trên hồ, ta nghe Thái tử biểu ca nhắc rằng Cầm gia muội muội là người vô cùng thú vị, nên hôm nay đặc biệt ghé qua xem thú vị đến nhường nào.”
+
+Ta làm như không nghe ra lời mỉa mai ấy, chỉ chăm chú cúi đầu thưởng thức đĩa bánh ngọt.
+
+“Muội muội có định tham gia đợt tuyển tú mùa thu sắp tới này không?”
+
+Ta khẽ gật đầu đáp: “Đương kim Hoàng thượng coi trọng văn học, phụ thân ta lại giữ chức Thái phó. Hôm yến tiệc mùa xuân, Hoàng hậu nương nương còn đích thân gọi ta tiến lên cho Thái tử xem mặt. Xem ra ta khó mà không tham gia được, biết đâu chừng...”
+
+Ta cố ý nói lấp lửng đến nửa chừng thì dừng. Triệu Lệ lập tức bực bội ném mạnh miếng bánh đậu xanh xuống đĩa: “Muội có biết ta và Thái tử biểu ca vốn là thanh mai trúc mã, lớn lên bên nhau không hả?”
+
+Ta lắc đầu phủ nhận: “Chuyện này ta quả thật không hay. Nhưng giờ biết rồi thì tốt quá, đến kỳ tuyển tú sắp tới, nhất định phải nhờ tỷ tỷ chiếu cố cho ta nhé.”
+
+Triệu Lệ tức giận mắng ta là kẻ không biết điều, tuyên bố sớm muộn gì cũng sẽ cho ta biết tay, nói xong liền hậm hực đứng dậy bỏ về.
+
+Ta nhìn chằm chằm đĩa bánh đậu xanh trên bàn, trong lòng tiếc nuối vô cùng. Một đĩa bánh ngon lành như thế mà bị con heo nào đó sờ mó làm hỏng mất rồi!
+
+Ta còn chưa than thở xong thì huynh trưởng đã hùng hổ sải bước tới bên cạnh. Sau khi nhìn một lượt để chắc chắn ta vẫn bình an vô sự, huynh ấy mới hỏi: “Nữ nhi nhà họ Triệu, cái đồ điên khùng ấy lại mò tới tìm muội gây sự nữa à? Nàng ta đã nói gì với muội vậy?”
+
+Ta gãi nhẹ đầu, thật thà kể lại: “Nàng ta bảo nàng ta với Thái tử là thanh mai trúc mã, ý tứ trong lời nói rõ ràng là muốn khuyên muội biết khó mà rút lui. Muội cũng đáp thẳng với nàng ta rồi, chuyện tuyển tú mùa thu cứ để ai có bản lĩnh thì người nấy giành được.”
+
+Sắc mặt huynh trưởng bỗng hoảng hốt, huynh ấy hạ giọng trách: “Muội nói những lời khiêu khích đó với nàng ta làm gì chứ? Cả nhà chúng ta nhất định sẽ tìm mọi cách để muội không phải bước chân vào hoàng cung đâu.”
+
+Ta bèn bắt chước dáng vẻ ung dung tự tại của Quý Tri Tiết hôm đi du ngoạn trên hồ, bình thản đáp: “Chính tiểu thúc dạy muội nói như vậy đấy. Huynh ấy bảo muốn câu được cá lớn thì trước tiên phải khuấy cho mặt nước đục lên đã.”
+
+Huynh trưởng nghe xong cau chặt đôi mày, gương mặt lộ rõ vẻ ẩn ý khó nói.
+
+Chẳng bao lâu sau, tin Thái tử thất thế lan truyền rầm rộ khắp kinh thành. Nghe đồn chuyện Thái tử tư đức bại hoại, lại ngấm ngầm cấu kết với nhà họ Triệu để tham ô quân lương, đã bị Hoàng thượng điều tra ra rõ mồn một.
+
+Hoàng thượng xưa nay chẳng mấy ưa Thái tử, nhân cơ hội này liền thẳng tay trấn áp toàn bộ Triệu gia, nhà mẹ đẻ của Hoàng hậu. Toàn bộ binh quyền họ nắm trong quân đội cũng bị triều đình thu hồi sạch sẽ.
+
+Chưa dừng lại ở đó, thiên hạ còn đồn rằng nữ nhi nhà họ Triệu đã cam tâm hạ mình leo lên giường Thái tử, nên Hoàng thượng thuận nước đẩy thuyền, trực tiếp ban chỉ đưa nàng ta vào phủ của phế Thái tử làm chính thê, ngày ngày hầu hạ sinh hoạt thường nhật cho hắn.
+
+Huynh trưởng nghe tin liền thở phào nhẹ nhõm, tuyên bố từ nay lại có thể dặn lão bá gác cổng đóng chặt cửa, cấm tiệt Quý Tri Tiết bước chân vào phủ nữa rồi.
+
+Ta thật sự không kìm được tò mò, bèn quay sang hỏi huynh trưởng rốt cuộc vì sao huynh ấy lại có địch ý sâu nặng với Quý Tri Tiết đến thế.
+
+Phụ thân đứng bên liếc huynh trưởng rồi khẽ lắc đầu, tiết lộ rằng năm xưa lúc ta mới lên hai tuổi, từng bị Quý Tri Tiết lén bế thẳng về phủ của hắn.
+
+Báo hại huynh trưởng khóc lóc chạy đi tìm suốt nửa ngày trời. Mãi đến khi phu nhân Quý gia đích thân bế ta trả về, huynh ấy mới chịu nín, và từ dạo đó trở đi, huynh trưởng không bao giờ dành cho Quý Tri Tiết một sắc mặt tử tế nào nữa.
+
+Dưới sự canh phòng nghiêm ngặt của lão bá gác cổng lẫn huynh trưởng, Quý Tri Tiết quả thật chẳng tìm nổi cơ hội nào để lẻn vào phủ gặp ta.
+
+Thế nhưng ta thì có thừa cách tự trốn ra ngoài tìm hắn chơi! Đúng lúc hai chúng ta đang đứng bên vệ đường chờ mua kẹo hồ lô, một đoàn rước dâu rầm rộ đi ngang qua.
+
+Tiếng trống chiêng kèn sáo vang lên náo nhiệt, rõ ràng là hỉ sự tưng bừng, vậy mà hai hàng lông mày của Quý Tri Tiết lại nhíu chặt đến suýt dính vào nhau. Hắn ủ rũ than: “Cả kinh thành đều đồn rằng ta ở cái tuổi này rồi e là chẳng cưới nổi nương tử, đành phải chấp nhận sống một mình đến hết đời.”
+
+Thấy bộ dạng buồn bã ủ ê của hắn, ta không nhịn được bèn đưa tay kéo khẽ ống tay áo, dịu giọng an ủi: “Tiểu thúc đừng buồn nữa, họ toàn là kẻ ăn nói bừa bãi thôi. Huynh trưởng của ta tuổi cũng xấp xỉ tiểu thúc, dung mạo lại còn chẳng tuấn tú bằng tiểu thúc, huynh ấy nhất định sẽ đứng ra lót đường trước cho tiểu thúc.”
+
+Quý Tri Tiết cất giọng khàn khàn trầm buồn: “A Tuế không cần cố tìm lời an ủi ta đâu. Ta tự biết mình tuổi đã cao, trong tay lại chẳng có chút công danh địa vị nào, tiểu thư khuê các nhà lành nào chịu gả cho kẻ như ta chứ, những điều này ta đều hiểu cả. Không sao, ta sống một mình cũng rất tốt.”
+
+Càng nói, bộ dạng Quý Tri Tiết càng đáng thương. Ta vội lên tiếng bênh: “Kẻ nào dám nói vậy chứ! Trong lòng ta, tiểu thúc là nam tử tốt nhất thiên hạ này, chỉ xếp sau mỗi phụ thân ta thôi đấy.”
+
+“Dẫu được muội khen như vậy thì có ích gì đâu?”
+
+“Vậy hay là ta gả cho tiểu thúc nhé!”
+
+Quý Tri Tiết vẫn giữ bộ dạng ủ rũ nhìn ta: “A Tuế không cần vì nhất thời thương hại mà bằng lòng gả cho ta.”
+
+“Không phải thương hại đâu, Quý Tri Tiết, ta thực sự rất thích tiểu thúc mà.”
+
+Ta còn chưa nói hết câu thì huynh trưởng không biết chui ra từ đâu, xuất hiện phía sau lưng, xách thẳng cổ áo ta lôi xềnh xệch về phủ: “Cầm Tuế Tuế, đợi huynh trưởng tìm thêm cho muội mấy vị công tử trẻ môn đăng hộ đối để xem mặt. Tuyệt đối không thể chọn Quý Tri Tiết, tên đó bụng dạ đen tối lắm, muội không đấu lại hắn đâu.”
+
+Huynh trưởng nghiêm túc hết mức, lôi ra cả một rương lớn toàn tranh chân dung các bậc nam tử tuấn kiệt, ép ta ngồi xem. Miệng huynh ấy không ngừng giới thiệu: công tử nhà họ Trương tài cao bát đấu, thiếu gia nhà họ Lý tính tình trầm ổn chất phác, đại ca nhà họ Tề võ nghệ cái thế, còn đệ đệ nhà họ Việt thì dung mạo tuấn mỹ tựa Phan An.
+
+Ta lật xem đống tranh đến hoa cả mắt, chỉ ngẩng lên hỏi huynh trưởng đúng một câu: “Những người này có thể ngày ngày ở bên cạnh bầu bạn với muội không?”
+
+Huynh trưởng thoáng ngẩn ra, rồi hì hục đi tìm thêm một rương tranh chân dung khác mang tới. Huynh ấy khẳng định chắc nịch rằng tất cả những người này đều có thể ngày ngày ở bên ta, bảo ta cứ thoải mái mà chọn.
+
+Thế nhưng huynh trưởng còn chưa kịp giúp ta chọn được người ưng ý thì thánh chỉ trong cung đã ban xuống. Kỳ tuyển tú mùa thu vẫn diễn ra đúng như dự định, chỉ khác là lần này đổi thành tuyển chính phi cho Nhị hoàng tử.
+
+Mà lúc này, trong triều ngoài nội ai cũng rõ Nhị hoàng tử chính là vị Thái tử tương lai, chỉ còn chờ chọn được ngày lành tháng tốt để chính thức tuyên bố thánh chỉ sắc phong.
+
+Huynh trưởng giận đến dậm chân thình thịch xuống sàn, miệng lẩm bẩm than trời: “Nhị hoàng tử vốn chính trực đoan chính, giờ biết đào đâu ra chuyện xấu của hắn để phanh phui đây?”
+
+Nói rồi huynh ấy liếc sang nhìn ta đang mải gặm bánh, thở dài nói tiếp: “Huống hồ Hoàng thượng từ lâu đã ngầm có ý đưa A Tuế vào Đông cung, nhưng mà...”
+
+Phụ thân lập tức cắt ngang lời huynh trưởng: “A Tuế, con xuống bếp nhỏ tự tay nấu cho phụ thân một bát mì đi, phụ thân thấy hơi đói rồi.”
+
+Ta đặt miếng bánh đang ăn dở xuống đĩa, vẻ mặt nghiêm túc: “Phụ thân, con đã lớn và hiểu chuyện rồi. Người nhà mình không muốn con phải bước chân vào chốn thâm cung chịu khổ phải không ạ? Phụ thân, hay là người mau tới Quý gia hỏi cưới cho con đi, con thật lòng thích Quý Tri Tiết.”
+
+Huynh trưởng giận đến mức đầu óc sắp bốc khói: “Cầm gia chúng ta đã có tên trong danh sách tuyển tú rồi, giờ muội lại đột ngột đính hôn với Quý Tri Tiết thì chẳng khác nào tát thẳng vào mặt Hoàng thượng sao? Tuyển với chẳng tú, cứ nhất định phải tuyển phi mới chịu, chẳng lẽ trong thiên hạ không thể thích ai thì đính hôn thẳng với người đó hay sao?”
+
+Giữa lúc cả nhà chìm trong bầu không khí u sầu ảm đạm, ta lặng lẽ dẫn Lê Thanh tới Thanh Long Tự. Lê Thanh cứ ngỡ ta đến chùa để cầu Phật tổ phù hộ cho mình bị đánh trượt khỏi kỳ tuyển tú, nên nàng ta còn chắp tay bái lạy thành tâm hơn cả ta.
+
+Thế nhưng đến lúc Lê Thanh vô tình thấy ta lén nhét xấp ngân phiếu dày cộp vào tay vị trụ trì, nàng ta liền há hốc mồm kinh ngạc: “Thanh Long Tự hóa ra lại có thế lực lớn đến vậy sao, còn có thể can thiệp cả chuyện tuyển chọn trong hoàng cung nữa à?”
+
+Ta gõ nhẹ lên trán Lê Thanh, khẽ trách: “Ăn nói bậy bạ gì thế hả? Ta chỉ nhờ trụ trì giúp ta phao tin ra ngoài rằng mệnh cách của ta thiếu Mộc, bát tự không tốt lành. Hoàng thượng thương Nhị hoàng tử nhất mực, chắc chắn chẳng đời nào để ngài ấy cưới một cô nương có bát tự xung khắc như vậy.”
+
+Lê Thanh nghe xong ngơ ngác hồi lâu, rồi mới ngập ngừng hỏi lại: “Vậy, vậy nhỡ công tử Quý gia nghe tin ấy cũng chê tiểu thư thì phải làm sao ạ?”
+
+“Chuyện này ta đã tính chu toàn từ lâu rồi. Mệnh ta thiếu Mộc, mà chữ Quý trong họ hắn lại mang bộ Mộc, đây chẳng phải nhân duyên trời sinh một cặp hay sao?”
+
+Ta ghé sát tai Lê Thanh thì thầm: “Còn nếu hắn thật sự dám mở miệng chê ta, từ nay ta sẽ cấm lão bá gác cổng mở cửa cho hắn vào phủ, lại sai huynh trưởng ra đứng canh ngay trước cổng.”
+
+Đúng lúc ta vui vẻ hớn hở cùng Lê Thanh quay về phủ, thì thấy huynh trưởng đang lo âu đi tới đi lui không yên ngay trước cửa.
+
+Huynh trưởng hốt hoảng báo rằng có thái giám trong cung đến tuyên thánh chỉ ngoài tiền sảnh. Toàn thân ta khẽ run lên, vội nắm chặt tay huynh trưởng, rảo bước vào tiền sảnh.
+
+Người đích thân đến tuyên chỉ lần này là Cầm công công, thân tín bên cạnh Hoàng thượng. Tờ thánh chỉ dài dằng dặc được đọc suốt nửa ngày trời, hết lời ban hôn lại đến lời ban thưởng hậu hĩnh.
+
+Thế nhưng bên tai ta lúc ấy chỉ còn văng vẳng đúng ba chữ: “Quý Tri Tiết.”
+
+Cầm công công mỉm cười tiết lộ rằng đạo thánh chỉ ban hôn này do chính Quý Tri Tiết vào cung cầu xin Hoàng thượng. Thậm chí vì chuyện này, hắn còn bằng lòng nhận lời với Hoàng thượng, sang năm sẽ chính thức bước chân vào Hàn Lâm Viện nhậm chức.
+
+Phụ mẫu ta cung kính nhận thánh chỉ, vui đến mức đôi mắt cong tít. Ngay cả huynh trưởng cũng dịu sắc mặt đôi chút, chỉ còn cứng miệng lẩm bẩm rằng phen này thật là quá tiện nghi cho tên Quý Tri Tiết kia.
+
+Ta thật sự sắp được gả cho Quý Tri Tiết rồi.
+
+Vừa định thần lại, ta vội dặn Lê Thanh mang thêm ít bạc chạy ngay tới Thanh Long Tự tìm trụ trì, cầu mong ông vẫn chưa kịp truyền ra ngoài tin đồn ta mang mệnh thiếu Mộc.
+
+Hôn sự đã định xong, huynh trưởng chẳng biết từ xó xỉnh nào lôi ra cả đống tâm pháp và binh pháp, ngày nào cũng bắt ta ngồi học thuộc. Huynh ấy bảo có thông thạo những thứ này thì đầu óc mới khôn ra, về sau khỏi lo bị Quý Tri Tiết bày mưu tính kế.
+
+Từ dạo đó, Quý Tri Tiết được tự do ra vào phủ ta, không còn bị ngăn cấm. Chỉ có điều mỗi lần hắn ghé thăm, huynh trưởng đều kè kè ngồi bên cạnh, dán mắt giám sát nhất cử nhất động của hai chúng ta.
+
+Lúc Quý Tri Tiết xách theo cả một xấp thoại bản dày cộp tới tặng ta, huynh trưởng lập tức tỏ vẻ khinh thường ra mặt, khẳng định chính hắn là kẻ đầu têu dạy hư muội muội mình.
+
+Vừa tỏ ra khinh thường xong, huynh trưởng bỗng nở nụ cười gian xảo, nhích lại gần Quý Tri Tiết: “Quý Tri Tiết, nếu ngươi đã muốn cưới A Tuế thì từ nay phải gọi ta một tiếng huynh trưởng đấy nhé.”
+
+“Huynh trưởng.”
+
+Quý Tri Tiết gọi vô cùng dứt khoát, nhanh gọn, khiến huynh trưởng đang đắc ý bỗng chốc sững người.
+
+Quý Tri Tiết khẽ bật cười, rồi gọi thêm một tiếng nữa: “Huynh trưởng.”
+
+Huynh trưởng đưa tay véo má Quý Tri Tiết, gương mặt đầy vẻ kinh ngạc không thể tin nổi: “Quý Tri Tiết, kẻ đứng trước mặt ta đây vẫn là ngươi đấy chứ?”
+
+Ta vội gạt tay huynh trưởng ra, bước tới chắn ngay trước mặt Quý Tri Tiết, tức giận trách: “Huynh trưởng, huynh không thể cứ mãi bắt nạt Tri Tiết như vậy. Suy cho cùng cũng chỉ là một cách xưng hô thôi mà, sau này cứ để Tri Tiết gọi huynh là huynh trưởng, còn huynh gọi chàng ấy là tiểu thúc, hai người cứ theo đúng vai vế mà gọi nhau là được.”
+
+Quý Tri Tiết đưa tay xoa nhẹ mái tóc ta, ôn tồn an ủi: “A Tuế, không sao đâu. Dù sao ta cũng lớn tuổi hơn nàng, đời này cưới được nàng làm thê tử đã là phúc phận lớn lắm rồi. Chỉ cần nàng vui, bắt ta ngày ngày gọi huynh ấy một tiếng huynh trưởng cũng hoàn toàn xứng đáng.”
+
+Ta liếc huynh trưởng bằng ánh mắt đầy bất lực, giơ ngón tay út ra trước mặt huynh ấy: “Tầm nhìn của huynh rốt cuộc cũng chỉ hạn hẹp có bấy nhiêu thôi sao?”
+
+Nói xong, ta kéo tay Quý Tri Tiết quay lưng bỏ đi thẳng, mặc huynh trưởng đứng phía sau gào lên đầy uất ức: “Quý Tri Tiết, ngươi cứ việc tiếp tục diễn kịch đi! Cầm Tuế Tuế, ngay cả những lời dối trá đó của hắn mà muội cũng tin sái cổ sao!”
+
+Vào đêm trước ngày đại hôn, phụ thân đặc biệt gọi riêng ta vào thư phòng, trao tận tay ta một chiếc hộp làm bằng gỗ trầm hương, bên trong xếp đầy những tờ ngân phiếu mệnh giá lớn.
+
+Ta kinh ngạc trừng lớn đôi mắt: “Phụ thân, người đã lén tích cóp nhiều tiền riêng đến thế này từ bao giờ vậy ạ?”
+
+Phụ thân vội đưa tay ra hiệu bảo ta im lặng, hạ giọng nói nhỏ: “Khẽ tiếng thôi con gái. Đây là tiền ta lén bán mấy cuốn cổ thư quý hiếm để dành riêng cho con đấy. Quý gia vốn là gia tộc danh giá bậc nhất kinh thành, nay Tri Tiết lại bước chân vào triều làm quan, con gả về làm dâu Quý gia thì mọi việc thu xếp thưởng phạt cho đám hạ nhân trong phủ đều cần chu toàn. Có thêm chút bạc phòng thân bên mình thì cuộc sống mới yên ổn vững vàng được.”
+
+Ta rưng rưng cảm tạ phụ thân bằng đôi mắt sáng long lanh.
+
+Phụ thân khẽ thở dài: “Vụ án phế truất Thái tử dạo trước thực ra là nhờ Tri Tiết âm thầm ra sức giúp Hoàng thượng điều tra chân tướng. Nay hắn lại vì con mà chấp nhận bước vào quan trường. Ta đã có dịp trò chuyện riêng với Tri Tiết, hắn bảo không muốn sau này con phải chịu cảnh bị người đời chỉ trỏ bàn tán rằng phu quân mình chỉ là kẻ ăn chơi trác táng, vô công rồi nghề.”
+
+Nói đến đây, khóe mắt phụ thân bỗng đỏ hoe, bàn tay ấm áp khẽ vuốt ve đỉnh đầu ta: “Thế nhưng A Tuế nhà ta cũng là đứa trẻ vô cùng ngoan ngoãn, hiểu chuyện, biết điều, sẵn sàng hy sinh tất cả vì những người mình thương yêu. Nữ nhi của ta hoàn toàn xứng đáng với tấm chân tình của Quý Tri Tiết.”
+
+Ta vừa định bước tới an ủi phụ thân thì huynh trưởng đang lén nghe trộm ngoài cửa bất ngờ òa lên khóc nức nở.
+
+Phụ thân lập tức sải bước mở tung cửa, tung chân đá huynh trưởng hai cái thật mạnh: “Chuyện của người lớn mà con cũng dám đứng ngoài nghe lén hả! Nếu con dám hé răng với mẫu thân chuyện ta giấu bán cổ thư quý, ta nhất định sẽ đánh gãy chân con đấy.”
+
+Đến ngày đại hôn, lúc huynh trưởng cõng ta bước ra kiệu hoa, huynh ấy khóc đến mức nước mắt nước mũi tèm lem khắp mặt.
+
+Ta còn chưa kịp rơi giọt nước mắt nào đã phải quay sang dỗ dành huynh trưởng. Nhưng thấy huynh ấy cứ khóc nức nở không dứt, lòng ta lại đau xót vô cùng.
+
+Cuối cùng không kìm nổi nữa, ta đưa tay kéo vạt áo Quý Tri Tiết đang chuẩn bị lên ngựa, giọng nghẹn ngào hỏi: “Chàng có thể tiện thể cưới luôn huynh trưởng của ta về phủ được không?”
+
+Huynh trưởng nghe vậy liền vung tay đấm mạnh lên vai Quý Tri Tiết một cái, hậm hực quát: “Hắn mà cũng đủ tư cách xứng với bổn thiếu gia này sao? Quý Tri Tiết, nếu sau này ngươi dám đối xử tệ với A Tuế, cho dù phải viết sớ đến gãy cả ngòi bút, ta cũng quyết lôi ngươi ra khỏi Hàn Lâm Viện cho bằng được.”
+
+Xem ra huynh trưởng thật sự bị kích động đến mất trí rồi. Ta lắc đầu chui thẳng vào kiệu hoa, quyết định không cho huynh ấy biết chuyện Quý Tri Tiết cũng đã chu đáo mua sẵn một tòa trạch viện ngay phố Bắc.
+
+Đoàn kiệu hoa rước dâu diễu hành quanh kinh thành đủ ba vòng lớn, Quý Tri Tiết mới hạ lệnh cho đội ngũ rẽ hướng, tiến thẳng vào cổng Quý phủ.
+
+Quý Tri Tiết dùng chiếc cân gậy hỉ khẽ khàng vén khăn trùm đầu của ta. Ta ngước nhìn hắn trong bộ hỉ phục đỏ rực, ngẩn ngơ hồi lâu không chớp mắt.
+
+Quý Tri Tiết hôm nay thật quá đỗi tuấn tú!
+
+Tiếng cười giòn của bà mối đứng bên cạnh mới kéo tâm trí ta trở về thực tại: “Hai vị tân nhân đừng mải ngẩn người nhìn nhau nữa, mau uống chén rượu hợp cẩn đi nào, đêm nay còn dài, tha hồ mà ngắm.”
+
+Ta ngượng ngùng đỏ mặt, đón lấy chén rượu giao bôi, hoàn toàn không hay vành tai Quý Tri Tiết lúc này cũng đã đỏ ửng tự bao giờ.
+
+Quý Tri Tiết dẫn khách khứa ra tiền sảnh tiếp tục tiệc rượu. Lê Thanh vừa giúp ta tháo bộ trâm cài tóc nặng nề thì có nha hoàn nhỏ khẽ gõ cửa bẩm báo, rằng Quý Tri Tiết đã chu đáo sai người chuẩn bị sẵn chút điểm tâm lót dạ cho ta, dặn ta cứ dùng bữa rồi nghỉ ngơi trước.
+
+Đợi ta ăn uống no nê, nằm thư giãn trên giường, Quý Tri Tiết mới trong bộ dạng say khướt được đám gia đinh khiêng vào tân phòng.
+
+Ta vội sai nha hoàn chuẩn bị một chậu nước ấm, định bụng tự tay lau mặt cho hắn. Nào ngờ bàn tay ta còn chưa chạm tới mặt hắn đã bị bàn tay nóng hổi của hắn nắm chặt lấy.
+
+Ta khẽ đánh lên vai Quý Tri Tiết một cái, hờn dỗi trách: “Hay lắm Quý Tri Tiết, hóa ra chàng cố tình giả vờ say rượu phải không? Chẳng trách huynh trưởng lúc nào cũng mắng chàng là con cáo già gian xảo.”
+
+Quý Tri Tiết bất chợt ngồi bật dậy, ánh mắt sáng quắc nhìn ta: “Ngày đại hỉ tốt đẹp như thế này, sao ta nỡ lãng phí thời gian quý báu ở ngoài kia chứ? Ta đi tắm rửa qua một chút trước, A Tuế ngoan ngoãn ngồi trong phòng đợi ta nhé.”
+
+Chỉ chừng một nén nhang trôi qua, Quý Tri Tiết đã sạch sẽ thơm tho bước ra, ngồi xuống mép giường, vòng tay ôm gọn ta đặt lên đùi mình rồi khẽ đặt một nụ hôn dịu dàng lên đuôi mắt ta.
+
+“A Tuế, hôm nay trên người ta có mùi gì nào?”
+
+Ta ngượng ngùng đỏ mặt, hạ thấp giọng lí nhí đáp: “Là mùi quả mơ.”
+
+“Vậy nàng có thích mùi hương này không?”
+
+“Ừm.”
+
+Đó vốn là mùi quả mơ mà ta yêu thích nhất trên đời.
+
+Sáng hôm sau, khi nắng đã chiếu sáng khắp phòng, ta đưa tay mò khoảng trống bên cạnh thì phát hiện Quý Tri Tiết đã rời giường từ lúc nào.
+
+Ta khẽ hít một hơi, cảm nhận mùi quả mơ ngọt ngào còn vương vấn trên tấm chăn gấm, rồi cất giọng khàn khàn gọi khẽ: “Lê Thanh.”
+
+Lê Thanh nhẹ nhàng đẩy cửa bước vào phòng, nhỏ giọng thưa: “Tiểu thư đã tỉnh rồi ạ? Cô gia ra hậu viện từ sớm, còn đặc biệt căn dặn nô tì không được đánh thức tiểu thư dậy.”
+
+“Ta cũng phải dậy thôi.”
+
+Ta với lấy bộ y phục bên cạnh, vừa mặc vừa nói: “Trước khi xuất giá, mẫu thân đã dặn ta phải học cách quan tâm chăm sóc Quý Tri Tiết, không thể để chàng ấy cứ mãi một mình chăm sóc ta.”
+
+Ta bảo Lê Thanh xuống bếp xem bữa sáng đã chuẩn bị tươm tất chưa, nhớ dặn nhà bếp nấu thêm một món canh thanh đạm dễ tiêu để chàng giải rượu. Nói xong, ta một mình rảo bước đi tìm Quý Tri Tiết.
+
+Vừa tới gần gian phòng tắm, ta đã nghe bên trong vọng ra tiếng Quý Tri Tiết đang sai A Khánh bỏ thêm táo tàu khô vào thùng nước: “A Khánh, mau bỏ thêm một nắm táo tàu khô nữa vào đi. Còn đĩa bánh táo tàu dưới bếp nhỏ thì cứ dâng lên cho thiếu phu nhân dùng trước.”
+
+Giọng tiểu đồng A Khánh đầy vẻ u oán vang lên đáp lại: “Thiếu gia ơi là thiếu gia, ngày nào người cũng ngâm mình trong bồn nước, sáng ngâm rồi tối lại ngâm, ngày nào cũng đổi sang một mùi hương mới, người làm vậy thì thiếu phu nhân có chịu nổi không đấy ạ?”
+
+“Ngươi tưởng bổn thiếu gia dựa vào cái gì mới mê hoặc được thiếu phu nhân nhà ngươi hả?”
+
+“Chàng bảo chàng dựa vào cái gì cơ ạ?” Ta bất ngờ đẩy tung cửa sổ, bốn mắt chạm thẳng với Quý Tri Tiết đang ngồi trong thùng tắm.
+
+Ta cười tủm tỉm trêu: “Phu quân của ta quả thực vất vả quá nha, ngày nào cũng phải chịu khó tắm cả sáng lẫn tối.”
+
+Quý Tri Tiết xấu hổ vội rụt người xuống sâu trong làn nước, gượng gạo cười khẩy chống chế: “Chỉ cần, chỉ cần lấy lòng được nương tử, phu quân có phải ngâm mình suốt cả ngày cũng cam lòng.”
+
+Ta bật cười tít cả mắt, ngọt ngào đáp: “Nếu đã vậy thì tiểu thúc cứ việc ngày đêm ngâm mình ở trong này đi nhé.”
+
+Ngoại truyện: Quý Tri Tiết
+
+Năm ta lên bảy, mẫu thân dẫn ta tới Cầm phủ dự tiệc. Người bảo hôm nay tiểu thư nhỏ nhà họ Cầm tổ chức lễ thôi nôi, nên đặc biệt mời bằng hữu thân thiết đến chung vui.
+
+Vừa đặt chân tới Cầm phủ, Sầm Tùy khi ấy mới năm tuổi đã ôm khư khư một tiểu nha đầu mũm mĩm trắng trẻo như viên thịt tròn, chạy tới khoe với ta: “Nhìn này, đây là muội muội ruột của ta, tên là Tuế Tuế, có đáng yêu không?”
+
+Ta ngẩn người nhìn bé con A Tuế mềm mại đưa bàn tay nhỏ xíu nắm chặt vạt tay áo mình, nhất thời luống cuống chẳng biết làm sao. Chỉ nhớ lúc ấy trong tay áo ta đang giấu sẵn một miếng bánh mơ ăn dở từ buổi sáng.
+
+Kể từ hôm đó, ta thường kiếm cớ sang Cầm phủ tìm Sầm Tùy chơi, cốt để cùng hắn trêu cô bé A Tuế.
+
+Dần dà ta phát hiện chiếc mũi nhỏ của A Tuế vô cùng thính. Tối hôm trước ta vừa tắm bằng nước vỏ cam, sáng hôm sau A Tuế đã nhìn chằm chằm vào ta mà gọi: “Quả cam.”
+
+Về sau, ta mơ hồ nhận ra có điều không ổn, vì cứ hễ thấy tiểu đồng Thanh Hàn theo hầu bên cạnh ta, A Tuế lại nhăn mũi bảo hắn ta có mùi hôi thối.
+
+Mãi đến một hôm, ta tình cờ bắt quả tang Thanh Hàn chính là kẻ trộm vặt trong phủ, mới bàng hoàng nhận ra A Tuế thật sự có khả năng nhìn ra bản chất con người qua mùi hương.
+
+Càng lớn, bài vở sách vở của ta càng chất chồng. Dẫu vậy ta vẫn luôn cố tranh thủ từng chút thời gian rảnh để chạy sang Cầm phủ chơi cùng A Tuế.
+
+Cho đến một hôm, mẫu thân nghiêm túc hỏi ta có phải đã đem lòng yêu mến đại tiểu thư nhà họ Cầm là Cầm Tuế Hà hay không. Ta sững người, chợt nhận ra mình cũng đã đến tuổi bàn chuyện đính hôn, sợ gây ra hiểu lầm không đáng có nên đành cắn răng không dám lui tới Cầm phủ nữa.
+
+Thế nhưng trong lòng ta luôn thấp thỏm, sợ A Tuế sẽ quên mất mình. Vì vậy mỗi dịp lễ hội lớn nhỏ hay hội đèn lồng náo nhiệt trên phố, ta đều lén tìm đến, giả vờ tình cờ chạm mặt nàng.
+
+Tiếc thay, trong đôi mắt tròn xoe của A Tuế lúc nào cũng chỉ chứa toàn đồ ăn ngon. Chẳng còn cách nào khác, về sau mỗi lần chuẩn bị đi gặp A Tuế, ta đều phải vắt óc nghĩ đủ cách tắm rửa để ướp hương thơm lên người.
+
+Vậy mà A Tuế vẫn ngây thơ quên bẵng ta. Ta đành mượn cớ đi cùng công tử Lâm gia đưa thiệp mời cho Cầm Tuế Hà, nhờ vậy mới có dịp gặp lại A Tuế.
+
+Khi bắt gặp ánh mắt mông lung xa lạ của A Tuế nhìn mình, ta thật sự thấy vô cùng mệt mỏi và bất lực. Bao năm qua ta cố tình lượn qua lượn lại trước mặt nàng không biết bao nhiêu lần, ấy thế mà cái tên tiểu tham ăn này chẳng ghi nhớ nổi lấy một lần.
+
+Biết thế năm xưa ta cứ lén bế thẳng A Tuế về phủ, giấu kín trong hậu viện tự tay nuôi cho xong chuyện.
+
+Kể từ đó, ta lại mượn cớ tìm Sầm Tùy đàm đạo, ngày nào cũng cất công mang theo vô số món ăn vặt ngon tới dỗ A Tuế. Hôm nào mang kẹo mạch nha tới thì ngay từ tối hôm trước, ta đã phải ngâm mình tắm bằng nước mạch nha rồi.
+
+Cứ kiên trì mỗi ngày một mùi hương mới lạ như thế, ta không tin A Tuế vẫn có thể dửng dưng không nhớ nổi ta là ai.
+
+Quả nhiên không ngoài dự đoán, ngày nào A Tuế cũng chạy lăng xăng quanh ta, ngửi hết bên này tới bên kia. Nếu có thể gạt đi cái bản mặt đáng ghét khó ưa của tên Sầm Tùy kia, có lẽ ta đã sớm không nhịn được mà véo nhẹ chiếc mũi nhỏ của A Tuế rồi.
+
+Tháng ngày trôi qua êm đềm giữa những màn đấu trí đấu dũng không hồi kết với Sầm Tùy. Chẳng bao lâu sau, Hoàng thượng ban ý chỉ tổ chức kỳ tuyển tú vào mùa thu, cốt để chọn chính phi cùng phi tần cho Thái tử và Nhị hoàng tử, mà Cầm gia lại nằm đầu danh sách tuyển chọn ấy.
+
+Một buổi tối nọ, Hoàng thượng đích thân tới phủ tìm phụ thân ta uống rượu giải sầu. Trong cơn ngà ngà say, người từng bóng gió than phiền rằng Hoàng hậu ỷ vào quyền thế ngập trời của Triệu gia mà can thiệp sâu vào cả chuyện triều chính, khiến người vô cùng phiền lòng.
+
+Rượu đã quá ba tuần, Hoàng thượng say khướt, ngủ gục ngay trên long ỷ trước khi được nội thị đưa hồi cung. Phụ thân ta lau mặt bằng khăn, khẽ thở ra một hơi nồng mùi rượu rồi quay sang hỏi ta: “Con có hiểu thâm ý trong những lời than thở vừa rồi của Hoàng thượng là gì không?”
+
+Ta điềm tĩnh gật đầu. Phụ thân liền bảo, nếu ta muốn mở lời cầu xin Hoàng thượng ban hôn cho mình thì trước tiên trên người phải lập được chút công lao hiển hách đã.
+
+Quả không hổ là phụ thân ruột thịt, thấu hiểu lòng con.
+
+Suốt mấy ngày đêm bận rộn điều tra không nghỉ, cuối cùng ta cũng thu thập đủ bằng chứng vạch trần chuyện Thái tử ngấm ngầm cấu kết với Triệu gia, tham ô một khoản ngân lượng quân lương khổng lồ.
+
+Khi lục soát Đông cung, người ta không chỉ bắt gặp Triệu Lệ trong bộ dạng ăn mặc xộc xệch, mà nghiêm trọng hơn cả, còn tìm thấy một bộ long bào giấu kín.
+
+Thái tử lập tức bị phế truất ngôi vị. Đợi Hoàng thượng giải quyết ổn thỏa mọi chuyện triều chính, ta mới chính thức vào cung, quỳ xin người ban thánh chỉ tứ hôn cho ta và A Tuế.
+
+Hoàng thượng bảo phụ thân ta nay đã cáo lão hồi hương, người rất muốn ta vào triều đình phò tá. Ta thừa hiểu đây là Hoàng thượng muốn mượn tay ta dọn đường, ngấm ngầm bồi dưỡng vây cánh vững chắc cho Nhị hoàng tử sau này.
+
+Dõi mắt nhìn Hoàng thượng hạ bút viết xong tờ thánh chỉ ban hôn, ta chẳng chút do dự, gật đầu ưng thuận với người.
+
+Hoàng thượng bật cười trêu ta, bảo nhất định phải cho gọi A Tuế vào cung gặp một lần, để xem rốt cuộc là vị tiểu cô nương thần thánh phương nào mà khiến ta hao tâm tổn sức đến vậy.
+
+Ngoài mặt ta vui vẻ nhận lời, nhưng trong thâm tâm hoàn toàn không muốn chuyện đó xảy ra. Hoàng thượng vốn là bậc đế vương lòng dạ thâm sâu hiểm độc, lỡ để A Tuế vào cung lại ngửi thấy mùi mực tàu thối hoắc từ người ngài thì sao.
+
+Sau khi chính thức bái đường thành thân, A Tuế rốt cuộc cũng phát hiện ra bí mật tắm ướp hương bấy lâu nay của ta. Báo hại ta phải dỗ dành năn nỉ suốt nhiều ngày liền, nàng mới chịu nguôi giận, cho phép ta lên giường ngủ chung.
+
+Nằm gọn trong vòng tay ấm áp của ta, A Tuế thủ thỉ kể rằng trước kia nàng từng có lần ngửi thấy mùi hương vốn có trên người ta, thanh khiết như mùi xà phòng bạc hà phơi nắng, khiến lòng nàng thấy vô cùng bình yên và tin cậy.
+
+Kể từ giây phút ấy, ta tuyệt nhiên không đụng đến thứ hương liệu linh tinh nào để tắm rửa nữa.
+
+Vào khoảng thời gian A Tuế sắp đến ngày lâm bồn, ta một mình tới Thanh Long Tự dâng hương cầu bình an. Vị trụ trì bất ngờ tiết lộ rằng năm xưa A Tuế không muốn vào cung tuyển tú nên đã chẳng tiếc bỏ ra một khoản ngân phiếu lớn, nhờ ông phao tin nàng mang mệnh cách xung khắc, bát tự thiếu Mộc.
+
+Nghe xong lời kể ấy, lòng ta ấm hẳn lên, vội sai A Khánh dâng thêm một khoản tiền hương hỏa hậu hĩnh cho nhà chùa.
+
+Bát tự của nàng thiếu Mộc, mà họ Quý của ta lại mang bộ Mộc, vậy chẳng phải định mệnh đã sinh nàng ra để thiếu vắng riêng mình ta hay sao?
+
+Hu hu hu, hóa ra A Tuế nhà ta cũng yêu ta đến chết đi được!
+
+Ngoại truyện: Quý Kim An
+
+Cữu cữu từng bảo, phẩm chất tốt đẹp nhất trên người phụ thân ta chính là thói sợ thê tử.
+
+Còn phụ thân ta lại khẳng định, điều phiền phức nhất đời của cữu cữu là căn bệnh cuồng muội muội.
+
+Ngoại tổ mẫu nghe vậy liền phán rằng hai người đều mắc bệnh nặng như nhau. Bởi lẽ hôm mẫu thân chuyển dạ sinh ta, phụ thân và cữu cữu đứng ngoài cửa phòng, nghe tiếng rên đau đớn của mẫu thân mà ôm đầu khóc rống thảm thiết.
+
+Vì quá thương xót mẫu thân, phụ thân nhất quyết không để người phải chịu nỗi đau sinh nở thêm lần nào nữa, thành thử trong nhà chỉ có một mình ta.
+
+Thế nhưng ta lại khao khát có một cô muội muội nhỏ. Phụ thân bảo bên phủ cữu cữu vừa hay có sẵn muội muội, dặn ta lúc nào rảnh cứ sang nhà ngoại mà ngắm cặp muội muội sinh đôi đáng yêu của cữu cữu.
+
+Hai tiểu muội muội mềm mại non nớt, chỉ cần đưa ngón tay chọc nhẹ một cái là đã bật cười khúc khích. Đáng yêu đến mức ta không kìm lòng nổi, thừa lúc người lớn chẳng ai chú ý, lén bế trộm một muội muội chạy thẳng về phủ.
+
+Chỉ khoảng một nén nhang sau, cữu cữu đã hầm hầm xông tới phủ ta, giật lấy tiểu muội muội ôm chặt vào lòng, rồi nghiến răng mắng phụ thân ta: “Cái thói xấu này của tiểu tử thối nhà ngươi rõ ràng là học y hệt từ ngươi mà ra. Quý Tri Tiết, ngươi có thể dạy con trai chút gì tốt đẹp hơn không hả!”
+
+Cữu cữu vừa ôm muội muội đi khỏi, ta đã bị phụ thân xách cổ gửi thẳng sang nhà ngoại.
+
+Phụ thân thành khẩn thưa với ngoại tổ mẫu rằng mình tài hèn sức mọn, không đủ khả năng dạy ta nên người, đành phải trông cậy vào vị cữu cữu đầy bụng kinh luân ra tay uốn nắn.
+
+Cữu cữu trừng mắt lườm ta một cái cháy mặt, hậm hực bảo phụ thân ta chẳng qua chỉ muốn tống khứ ta đi để tiện hưởng thế giới riêng ngọt ngào của hai người với mẫu thân mà thôi.
+
+Ta thản nhiên gật đầu thừa nhận: “Con biết thừa chuyện đó mà, chính con bày mưu này cho phụ thân đấy. Vì làm như vậy thì ngày nào con cũng được ở bên chơi với muội muội.”
+
+Cữu cữu tức đến nghiến răng kèn kẹt nhưng chẳng nỡ ra tay đánh ta, đành ngậm ngùi chấp nhận mỗi ngày sau khi dạy ta đọc sách luyện chữ xong lại tự thân đưa ta về phủ.
+
+Nào ngờ sáng tinh mơ hôm sau, phụ thân lại tiếp tục tống ta sang nhà ngoại trước khi vào triều điểm danh.
+
+Cứ chạy đi chạy lại như thế suốt nửa năm trời, cữu cữu gầy rộc đi hẳn một vòng, còn ta được chăm bẵm ngày càng tròn trịa mũm mĩm. Cữu cữu chỉ biết âm trầm than rằng kiếp trước chắc chắn đã mắc nợ phụ thân ta.
+
+Ta ngẩng đầu nhìn thẳng vào mặt cữu cữu, bình thản đề nghị: “Nếu cữu cữu thấy phiền, không muốn đưa đón con nữa thì cũng được thôi. Phụ thân con từng bảo xét theo vai vế thì người vẫn phải gọi phụ thân con một tiếng tiểu thúc, tính ra cữu cữu với con vốn là người ngang hàng. Đã ngang hàng thì con xin người một cô muội muội cũng hoàn toàn hợp lý chứ ạ, dù sao trong phủ người cũng có tới hai tiểu nữ nhi cơ mà.”
+
+Tối hôm ấy, lúc cữu cữu đưa ta về trả cho mẫu thân, người còn cố tình mách lại toàn bộ câu chuyện. Báo hại ta bị mẫu thân vỗ cho một cái thật đau vào mông, khiến khắp sân phủ vang vọng tiếng gào khóc oan ức của ta: “Con chẳng qua chỉ muốn có một cô muội muội nhỏ để chơi cùng thôi mà, con có tội tình gì chứ!”
+    
+</div>
+</div>
+
+
+
+</div>
+
+
+<!-- ==================================================
+     JAVASCRIPT TRUYỆN
+================================================== -->
+
+<script src="../codetruyen/script.js"></script>
+<script src="../codetruyen/audio.js"></script>
+
+
+<!-- ==================================================
+     POPUP XÔI THỊT
+================================================== -->
+
+<div id="xoiThitPopup" class="xoi-thit-overlay" style="display:none;">
+
+<div class="xoi-thit-box">
+
+<!-- ICON WEB CŨ -->
+
+<img src="../codetruyen/icon.jpg" alt="Truyện Mới Miu Miu" class="xoi-thit-icon">
+
+
+<!-- MŨI TÊN -->
+
+<span class="xoi-thit-arrow">→</span>
+
+
+<!-- ICON XÔI THỊT -->
+
+<img src="../codetruyen/iconxoi.jpg" alt="Xôi Thịt Nhà Mui Miu" class="xoi-thit-icon">
+
+
+<!-- NỘI DUNG -->
+
+<div class="xoi-thit-text">
+Bạn đang chuyển qua web
+<strong>Xôi Thịt Nhà Mui Miu</strong>
+</div>
+
+<div class="xoi-thit-question">
+Bạn có muốn tiếp tục không?
+</div>
+
+
+<!-- BUTTONS -->
+
+<div class="xoi-thit-buttons">
+
+<button id="xoiThitYes" class="xoi-thit-yes" type="button">Có</button>
+
+<button id="xoiThitNo" class="xoi-thit-no" type="button">Không</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ==================================================
+     POPUP SCRIPT
+================================================== -->
+
+<script>
+
+const xoiThitLink = document.getElementById("xoiThitLink");
+const xoiThitPopup = document.getElementById("xoiThitPopup");
+const xoiThitYes = document.getElementById("xoiThitYes");
+const xoiThitNo = document.getElementById("xoiThitNo");
+
+
+/* ==================================================
+   KIỂM TRA PHẦN TỬ
+================================================== */
+
+if (
+  xoiThitLink &&
+  xoiThitPopup &&
+  xoiThitYes &&
+  xoiThitNo
+) {
+
+
+  /* ==================================================
+     ẤN XÔI THỊT
+  ================================================== */
+
+  xoiThitLink.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    xoiThitPopup.style.display = "flex";
+
+  });
+
+
+  /* ==================================================
+     CÓ → CHUYỂN WEB
+  ================================================== */
+
+  xoiThitYes.addEventListener("click", function() {
+
+    window.location.href = "https://tiemnhamiumiu.neocities.org/";
+
+  });
+
+
+  /* ==================================================
+     KHÔNG → ĐÓNG BẢNG
+  ================================================== */
+
+  xoiThitNo.addEventListener("click", function() {
+
+    xoiThitPopup.style.display = "none";
+
+  });
+
+
+  /* ==================================================
+     ẤN RA NGOÀI BẢNG → ĐÓNG
+  ================================================== */
+
+  xoiThitPopup.addEventListener("click", function(event) {
+
+    if (
+      event.target ===
+      xoiThitPopup
+    ) {
+
+      xoiThitPopup.style.display = "none";
+
+    }
+
+  });
+
+}
+
+</script>
+
+
+</body>
+</html>

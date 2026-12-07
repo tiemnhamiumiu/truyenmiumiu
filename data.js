@@ -27249,6 +27249,144 @@ Về sau, chính phụ thân phải quỳ rạp dưới đất, nước mắt đ
 Mẫu thân chỉ nhếch môi cười nhạt, mũi trường thương lạnh lẽo trong tay nàng chĩa thẳng vào cổ ông ta.
 
 “Còn không mau cút đi, coi chừng cái mạng nhỏ của ngươi.”`
+  },{
+    id: 1328,
+    title: "Hết Duyên Rồi Mới Biết Thương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/het-duyen-roi-moi-biet-thuong.jpg",
+    link: "ngontinh/het-duyen-roi-moi-biet-thuong.html",
+    type: "ngontinh",
+    desc: `Ba năm sau ngày ly hôn, Lý Thì Ngạn dẫn con trai tìm đến tôi. Sự nôn nóng hiện rõ trên mặt hắn khi cất lời: “Con trai chỉ lỡ miệng nói thích dì Nam Nam hơn thôi, có gì to tát đâu? Em định giận dỗi đến bao giờ nữa? Chuyện cũ bỏ qua đi, chúng ta tái hôn.”
+
+Lời đề nghị ấy khiến tôi ngẩn ra một lúc.
+
+Đến khi hoàn hồn, tôi bế cô con gái đang dụi mắt từ phòng ngủ bước ra, bình thản đối diện ánh mắt kinh ngạc của hắn: “Không! Tôi đã kết hôn và có con rồi.”
+`
+  },{
+    id: 1329,
+    title: "Lạc Nhau Giữa Hai Thế Giới",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/lac-nhau-giua-hai-the-gioi.jpg",
+    link: "dammy/lac-nhau-giua-hai-the-gioi.html",
+    type: "dammy",
+    desc: `Đại sư huynh ôn hòa và nhị sư huynh âm trầm của ta cùng lúc trúng phải tình độc, mà trớ trêu thay, giải dược chỉ có vỏn vẹn một viên.
+
+Hệ thống lập tức lên tiếng: “Một người uống thuốc, người còn lại thì… dùng ngươi.”
+
+Dùng ta sao?! Chuyện này là đùa kiểu gì vậy?!
+
+Ta bẻ viên thuốc làm hai nửa đều nhau, mỗi tay cầm một phần rồi nở nụ cười tiêu chuẩn hành nghề: “Hai vị sư huynh cứ yên tâm, việc này ta rất có kinh nghiệm.”
+
+Nửa nén hương trôi qua.
+
+Đôi mắt đại sư huynh phủ một tầng sương long lanh, còn hai gò má nhị sư huynh thì đỏ bừng.
+
+Ta thong thả lau sạch ngón tay, thầm nghĩ đặt thuốc qua trực tràng quả nhiên hiệu quả tăng lên gấp đôi.
+`
+  },{
+    id: 1330,
+    title: "Hào Môn Sụp Đổ Sau Đêm Tân Hôn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/hao-mon-sup-do-sau-dem-tan-hon.jpg",
+    link: "cotrang/hao-mon-sup-do-sau-dem-tan-hon.html",
+    type: "cotrang",
+    desc: `Cha chồng qua đời, phu quân thì dắt biểu muội bỏ trốn từ sớm.
+
+Bà bà ngã bệnh nặng, tê liệt đến mức không thể tự lo cho mình.
+
+Các tỷ muội của phu quân đều đã xuất giá, vậy mà lũ lượt kéo về. Ngoài miệng bảo là chăm sóc bà bà, thực chất chỉ chực chờ vơ vét sạch gia sản của phủ Đại tướng quân.
+
+Vì chữ nghĩa tình, ta dốc hết tâm sức túc trực bên giường, hầu hạ bà bà suốt mười năm ròng.
+
+Bà bà vốn là người mạnh mẽ, không muốn trở thành gánh nặng cho ta nên đã nuốt vàng tự vẫn.
+
+Thế nhưng chẳng ai ngờ, bà không hề chết. Bà trọng sinh, trở về đúng ngày ta bước chân vào cửa phủ tướng quân làm dâu.
+`
+  },{
+    id: 1331,
+    title: "Thư Ký Chuyên Dọn Hậu Quả Của Tổng Tài",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/thu-ky-chuyen-don-hau-qua-cua-tong-tai.jpg",
+    link: "ngontinh/thu-ky-chuyen-don-hau-qua-cua-tong-tai.html",
+    type: "ngontinh",
+    desc: `Bên cạnh Thẩm Hách, tôi là cô thư ký đắc lực nhất, và công việc của tôi là dọn dẹp tàn cuộc với những người phụ nữ anh đã chán ngấy.
+
+Thế rồi trong một lần say khướt ngoài ý muốn, người leo thẳng lên giường tôi lại chính là anh.
+
+Tình cảnh lúc này, tôi hiểu quá rõ. Những chuyện kiểu này xưa nay đều do tôi đứng ra xử lý cho người khác, còn lần này, người cần được xử lý lại chính là tôi.
+
+Thẩm Hách nhíu mày nhìn lá đơn xin nghỉ việc tôi vừa đặt lên bàn: “Cô làm vậy là có ý gì?”
+
+“Tôi xin về quê lấy chồng.”`
+  },{
+    id: 1332,
+    title: "Vạn Tiễn Quy Lai Tìm Lại Cố Nhân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    link: "dammy/van-tien-quy-lai-tim-lai-co-nhan.html",
+    type: "dammy",
+    desc: `Ta vốn luôn tránh mặt Tống Tử Trần, vị đệ tử xuất thân danh môn chính phái ấy, vậy mà lại chẳng thể nào quên được vị hôn thê của hắn là Lê Tô Nhi. Thế nên dù đã chết và hóa thành lệ quỷ, ta vẫn quyết tâm cướp nàng ngay trong ngày đại hỷ.
+
+Ngờ đâu phen này, tân nương chẳng bắt được, ta lại vơ nhầm ngay tân lang.
+`
+  },{
+    id: 1333,
+    title: "Bao Nuôi Thư Sinh Nghèo",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bao-nuoi-thu-sinh-ngheo.jpg",
+    link: "cotrang/bao-nuoi-thu-sinh-ngheo.html",
+    type: "cotrang",
+    desc: `Trên đường hồi kinh, ta tình cờ gặp một vị công tử diện mạo tuấn tú, vừa nhìn đã thấy rất hợp mắt.
+
+Chàng nói mình là thư sinh nghèo, đang trên đường lên kinh ứng thí. Ta cũng bịa ra thân phận cô nhi tội nghiệp, lặn lội vào kinh thành tìm người thân.
+
+Đêm nào chàng cũng miệt mài đọc sách, còn ta thì thức khuya thêu thùa. Hai người cùng dốc sức, vì một tiền đồ sáng sủa ở phía trước.
+
+Ai ngờ đến buổi yến tiệc trong hoàng cung, ta và chàng nhìn thấy nhau mà chết lặng.
+
+Chàng chính là đương kim Thái tử, còn ta lại là vị hôn thê sắp bị chàng từ hôn.
+
+Ta: “???”`
+  },{
+    id: 1334,
+    title: "Ta Đoạt Lại Thân Xác",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/ta-doat-lai-than-xac.jpg",
+    link: "ngontinh/ta-doat-lai-than-xac.html",
+    type: "ngontinh",
+    desc: `Sang năm thứ bảy kể từ ngày thân xác bị cướp mất, tôi đã giành lại được nó.
+
+“Cô ta” từng mượn thân thể tôi để kết hôn, rồi mang thai.
+
+Tôi quyết định ly hôn và bỏ đứa bé.
+
+Tin ly hôn nhanh chóng leo lên hot search, nhưng tôi chẳng buồn bận tâm.
+
+Tôi chỉ muốn mau chóng tìm được người mình yêu, người đang mang đầy thương tích.`
+  },{
+    id: 1335,
+    title: "Mượn Giống Alpha Đỉnh Cấp",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/muon-giong-alpha-dinh-cap.jpg",
+    link: "dammy/muon-giong-alpha-dinh-cap.html",
+    type: "dammy",
+    desc: `Tôi vốn chỉ là một Omega hạng thấp.
+
+Để có thể mang thai, tôi đã liều lĩnh nhốt cậu chủ nhỏ nhà họ Cố, Cố Cảnh An, trong phòng.
+
+Ban đầu, cậu ta chửi tôi là đồ biến thái chết tiệt, gào lên bắt tôi không được đụng vào người mình.
+
+Vậy mà đến lúc tôi thật sự ngồi lên, cậu ta lại sốt ruột thúc giục: “Rốt cuộc anh có biết làm không vậy? Động tác chậm thế, mài dao à?”
+`
+  },{
+    id: 1336,
+    title: "Hương Vị Chờ Mong",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/huong-vi-cho-mong.jpg",
+    link: "cotrang/huong-vi-cho-mong.html",
+    type: "cotrang",
+    desc: `Từ nhỏ ta đã có một bản lĩnh khác người: chỉ cần ngửi mùi hương là nhận ra được từng người.
+
+A tỷ dung mạo đẹp như hoa, tâm hồn lại thanh cao như đóa lan, nên trên người lúc nào cũng thoang thoảng hương lan.
+
+Trần Ngọc Như nhà họ Trần vốn ghen ghét a tỷ, bụng dạ toàn mưu tính, vì thế người ả ta mang mùi nước vo gạo nhàn nhạt.
+
+Quý Tri Tiết thì khác hẳn. Mỗi ngày trên người hắn lại có một mùi mới: hôm nay là bánh bao thơm phức, mai là trúc tùng, ngày kia đã hóa thành mùi hoa.
+
+Mãi về sau ta mới vỡ lẽ, hóa ra ngày nào tên này cũng vắt óc nghĩ cách ướp hương cho mình.
+
+Tên ngốc này, ta muốn hòa ly!`
   },
 
 
