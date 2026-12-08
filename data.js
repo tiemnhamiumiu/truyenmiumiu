@@ -27317,7 +27317,7 @@ Thẩm Hách nhíu mày nhìn lá đơn xin nghỉ việc tôi vừa đặt lên
   },{
     id: 1332,
     title: "Vạn Tiễn Quy Lai Tìm Lại Cố Nhân",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/van-tien-quy-lai-tim-lai-co-nhan.jpg",
     link: "dammy/van-tien-quy-lai-tim-lai-co-nhan.html",
     type: "dammy",
     desc: `Ta vốn luôn tránh mặt Tống Tử Trần, vị đệ tử xuất thân danh môn chính phái ấy, vậy mà lại chẳng thể nào quên được vị hôn thê của hắn là Lê Tô Nhi. Thế nên dù đã chết và hóa thành lệ quỷ, ta vẫn quyết tâm cướp nàng ngay trong ngày đại hỷ.
