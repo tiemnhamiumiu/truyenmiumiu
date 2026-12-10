@@ -27387,6 +27387,168 @@ Quý Tri Tiết thì khác hẳn. Mỗi ngày trên người hắn lại có m�
 Mãi về sau ta mới vỡ lẽ, hóa ra ngày nào tên này cũng vắt óc nghĩ cách ướp hương cho mình.
 
 Tên ngốc này, ta muốn hòa ly!`
+  },{
+    id: 1337,
+    title: "Biến Thái Gặp Nhau Thành Một Đôi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bien-thai-gap-nhau-thanh-mot-doi.jpg",
+    link: "ngontinh/bien-thai-gap-nhau-thanh-mot-doi.html",
+    type: "ngontinh",
+    desc: `Để giành được dự án, tôi đã lén theo dõi đối thủ của mình.
+
+Tôi cài camera kín khắp nhà anh, ngày nào cũng quan sát từng cử động của anh qua màn hình giám sát.
+
+Gan ngày một lớn, đến mức tôi còn dám nhắn tin quấy rối anh.
+
+[Anh mặc cái quần lót màu xám ấy đi, trông sẽ “hoành tráng” hơn đấy.]
+
+Đến ngày dự án về tay, tôi cho người gỡ sạch camera.
+
+Ai ngờ kẻ thù không đội trời chung lại xông thẳng vào phòng làm việc của tôi, khóc đến lê hoa đái vũ mà chất vấn: “Sao em lại gỡ camera đi?”
+
+Lúc ấy tôi mới nhìn thấy, trong căn phòng khóa kín của anh, ảnh của tôi treo đầy tường.
+
+Đối thủ nắm lấy cằm tôi: “Sợ gì chứ? Chẳng phải em thích nhất là rình mò anh sao?”
+`
+  },{
+    id: 1338,
+    title: "Bẻ Cong Cậu Ấy Bằng Một Nụ Cười",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/ben-cong-cau-ay-bang-mot-nu-cuoi.jpg",
+    link: "dammy/be-cong-cau-ay-bang-mot-nu-cuoi.html",
+    type: "dammy",
+    desc: `Tống Yến, cậu bạn cùng phòng đẹp trai đến nghẹt thở của tôi, lúc nào cũng vỗ ngực tự nhận mình thẳng như thép.
+
+Thế nhưng hễ men rượu ngấm vào người, cậu lại lén leo lên giường tôi, ôm ghì lấy tôi chặt cứng như muốn hòa làm một.
+
+“A Dũ, người cậu thơm thật đấy… ngoan nào, cho tớ ôm một lát thôi, tớ không làm gì khác đâu.”
+
+Chỉ một câu nói ấy cũng đủ làm trái tim nhỏ bé của một tiểu thụ như tôi đập loạn nhịp.
+
+Đến khi tôi gom hết dũng khí để bày tỏ lòng mình: “Tống Yến… tớ thích cậu. Cậu… ở bên tớ được không?”
+
+Nào ngờ nụ cười trên môi cậu vụt tắt, đôi mày nhíu chặt, bàn tay lạnh lùng đẩy tôi ra khỏi vòng tay ấm áp ấy.
+
+Vẻ dịu dàng ban nãy biến mất không còn dấu vết, chỉ sót lại sự xa cách và lời từ chối phũ phàng: “Tô Dũ, tớ không thích đàn ông. Tớ là trai thẳng.”
+
+Lòng tôi nguội lạnh như vừa bị dội cả gáo nước đá.
+
+Đã vậy, tôi quyết định sẽ tìm một người đàn ông khác thật sự biết thương yêu mình.
+
+Nào ngờ vừa hay tin, Tống Yến đã lao tới ôm chặt lấy tôi, nhất quyết không chịu buông tay.
+
+Đôi mắt cậu đỏ hoe, giọng nói lạc đi vì hoảng loạn: “A Dũ… cậu có tớ rồi, còn tìm người khác làm gì? Đừng rời xa tớ… được không?”`
+  },{
+    id: 1339,
+    title: "Bánh Bao Của A Man",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/banh-bao-cua-a-man.jpg",
+    link: "cotrang/banh-bao-cua-a-man.html",
+    type: "cotrang",
+    desc: `Từ lúc lọt lòng, ta đã là một đứa trẻ ăn mày lang thang đầu đường xó chợ.
+
+Ta chẳng biết mình là kết quả của một tiểu thư khuê các lỡ lầm, hay là con rơi của một kỹ nữ chốn thanh lâu gặp rủi ro. Tóm lại, ta đến với cõi đời này như thế đó.
+
+Thuở nhỏ, ta lớn lên nhờ cơm thừa canh cặn của thiên hạ. Có những lúc khốn cùng nhất, ta còn phải liều mạng giành thức ăn với lũ chó dữ.
+
+Về sau, để tìm một đường sống, ta đành bám theo một bà mối mà bán mình vào chốn thâm cung.
+
+Hôm bước qua cổng hoàng thành, ta ngước nhìn vầng mặt trời đỏ ối vừa nhô lên nơi chân trời. Hình ảnh ấy làm ta nhớ ngay đến lòng đỏ trứng vịt từng lăn đến bên chân mình ở quán rượu năm nào.
+
+Ta chép miệng, nhớ lại dư vị ấy trong chốc lát, rồi quay người bước lên con đường dài hun hút dẫn vào nội cung.
+
+Kể từ giây phút này, đứa trẻ ăn mày bị muôn người khinh rẻ là ta đã trở thành cung nữ, sống giữa hoàng cung nguy nga tráng lệ.
+`
+  },{
+    id: 1340,
+    title: "Báo Trắng Nhớ Lời Hứa Năm Xưa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bao-trang-nho-loi-hua-nam-xua.jpg",
+    link: "ngontinh/bao-trang-nho-loi-hua-nam-xua.html",
+    type: "ngontinh",
+    desc: `“Em có thể sờ đuôi anh một chút không?” Tôi ngập ngừng hỏi ông chủ.
+
+Anh ấy đã say, nên bên dưới bộ vest chỉnh tề, phần cuối xương sống bỗng lộ ra một chiếc đuôi trắng muốt, vừa to vừa xù.
+
+“Được.” Vị tổng tài nổi tiếng lạnh lùng vô tình giờ đây hai má đã ửng đỏ.
+
+Anh ấy hạ giọng, trầm trầm: “Phương Tiểu Linh, em có thể sờ.”
+`
+  },{
+    id: 1341,
+    title: "Trình Gia Có Một Tiểu Tổ Tông",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/trinh-gia-co-mot-tieu-to-tong.jpg",
+    link: "dammy/trinh-gia-co-mot-tieu-to-tong.html",
+    type: "dammy",
+    desc: `Tôi và đại gia thương trường Trình Yến quen nhau từ năm lên ba, đến năm mười tám tuổi thì chính thức yêu nhau.
+
+Người ngoài đều đinh ninh kẻ chinh phục được vị Diêm Vương mặt lạnh này hẳn phải là một người dịu dàng, thấu hiểu lòng người.
+
+Họ nào biết, cứ về đến nhà là tôi lại quậy phá tung trời.
+
+Còn anh có thể mặt không đổi sắc, bình thản nhìn tôi làm loạn đến mức muốn lật tung cả mái nhà.
+`
+  },{
+    id: 1342,
+    title: "Phế Phu Nhân Nam Quyền Triệu Chính",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/phe-phu-nhan-nam-quyen-trieu-chinh.jpg",
+    link: "cotrang/phe-phu-nhan-nam-quyen-trieu-chinh.html",
+    type: "cotrang",
+    desc: `Ta vốn là bạn đồng hành của Cửu Hoa công chúa, theo lẽ thường thì sau này ta sẽ thuận lý thành chương mà vào cung làm nữ quan.
+
+Ai ngờ giữa tiệc mừng công, vị Phiêu Kỵ tướng quân kia lại mở miệng xin Hoàng thượng ban ta cho hắn.
+
+Đêm tân hôn, hắn lạnh nhạt nói với ta: “Chuyện ngày đó chỉ là lời say, ta nói ra để dọn đường cho muội muội ta thôi. Nhưng thánh chỉ khó trái, diễn xong vở kịch này thì ai về chỗ nấy.”
+
+Ta hỏi vặn lại: “Tướng quân xem ta như một món đồ, chỉ vài câu nói đã chặt đứt con đường làm nữ quan của ta, vậy mà bây giờ còn bảo ai về chỗ nấy?”
+
+Hắn đáp thản nhiên: “Đó là số mệnh của ngươi, trách ta làm gì.”
+
+Nhưng ta nhất quyết không cam lòng cúi đầu nhận cái số mệnh ấy.
+`
+  },{
+    id: 1343,
+    title: "Không Phụ Chân Tình",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/khong-phu-chan-tinh.jpg",
+    link: "ngontinh/khong-phu-chan-tinh.html",
+    type: "ngontinh",
+    desc: `Tôi xuyên không vào một cuốn tiểu thuyết, trở thành nữ phụ độc ác trong đó.
+
+Theo nguyên tác, nam chính phải vất vả làm thuê ở công trường để kiếm tiền cho tôi học đại học, vậy mà cuối cùng tôi lại phụ bạc anh, chạy theo một thiếu gia nhà giàu rồi đá anh ra rìa. Về sau, nam chính cùng nữ chính gây dựng nên cả một đế chế kinh doanh, còn tôi thì mặt dày tìm đến, cầu xin anh quay lại.
+`
+  },{
+    id: 1344,
+    title: "Đại Ca Thẳng Như Thép Ngày Đầu Yêu Đương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/dai-ca-thang-nhu-thep-ngay-dau-yeu-duong.jpg",
+    link: "dammy/dai-ca-thang-nhu-thep-ngay-dau-yeu-duong.html",
+    type: "dammy",
+    desc: `Khắp trường dạo này xôn xao trước một tin động trời: Kỳ Tứ, tên đại ca ngông nghênh và lạnh lùng nhất, lại bắt đầu yêu đương.
+
+Thế nhưng ai nấy đều thừa biết, hắn chỉ đi tỏ tình với tôi vì lỡ thua một ván trò chơi mạo hiểm.
+
+Sang ngày đầu tiên hẹn hò, Kỳ Tứ vẫn giữ vẻ mặt tỉnh bơ: “Chơi vui thôi, tôi thẳng như thép.”
+
+Đến ngày thứ hai, giọng điệu của hắn đã đổi khác: “Cậu ấy chỉ hơi dễ thương một chút thôi mà, có gì to tát đâu.”
+
+Cả trường chống mắt chờ xem trò cười của tôi, cho đến một hôm đám anh em lên tiếng rủ rê: “Kỳ ca, tối nay đi karaoke không?”
+
+Kỳ Tứ nhíu mày liếc cả bọn một cái, đoạn khoác gọn chiếc balo của tôi lên vai: “Không đi. Vợ tôi bảo tôi về nấu cơm.”
+
+Đám anh em đồng loạt ngớ người: “Kỳ ca thẳng băng của tôi đâu rồi?”
+`
+  },{
+    id: 1345,
+    title: "Giữ Mạng Ở Đông Cung",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/giu-mang-o-dong-cung.jpg",
+    link: "cotrang/giu-mang-o-dong-cung.html",
+    type: "cotrang",
+    desc: `Vừa nghe hắn ngỏ ý muốn nạp thiếp, ngay trong tối hôm ấy ta đã đưa hai tì nữ xinh đẹp vào phòng cho hắn.
+
+Chẳng bao lâu sau, hắn lại đến báo rằng Trần Bảo lâm ở Đông Uyển đã có thai, còn dặn ta tự liệu mà xử lý.
+
+Khoan đã, xử lý là ý gì?
+
+Ta trợn tròn mắt, dè dặt hỏi lại: “Có phải điện hạ muốn thần thiếp chăm sóc Trần Bảo lâm suốt tháng ở cữ hay không?”
+
+Hắn nghiến chặt răng: “Cô chưa từng chạm vào Trần Bảo lâm, đám oanh oanh yến yến nàng đưa tới, cô cũng chẳng đụng đến một ai!”
+
+Mắt ta lại càng trợn to hơn trước. Thế này rốt cuộc là nghĩa làm sao?`
   },
 
 
