@@ -27412,7 +27412,7 @@ Lúc ấy tôi mới nhìn thấy, trong căn phòng khóa kín của anh, ảnh
   },{
     id: 1338,
     title: "Bẻ Cong Cậu Ấy Bằng Một Nụ Cười",
-    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/ben-cong-cau-ay-bang-mot-nu-cuoi.jpg",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/be-cong-cau-ay-bang-mot-nu-cuoi.jpg",
     link: "dammy/be-cong-cau-ay-bang-mot-nu-cuoi.html",
     type: "dammy",
     desc: `Tống Yến, cậu bạn cùng phòng đẹp trai đến nghẹt thở của tôi, lúc nào cũng vỗ ngực tự nhận mình thẳng như thép.
