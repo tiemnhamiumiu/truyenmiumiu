@@ -259,7 +259,7 @@ function refreshViewCounts() {
    thì tự vẽ thêm đợt tiếp theo.
 ================================================== */
 
-const PAGE_SIZE = 40;
+const PAGE_SIZE = 30;
 
 let currentData = [];
 let shown = 0;
@@ -368,7 +368,7 @@ function fillViewport() {
 
   if (
     sentinel.getBoundingClientRect().top <
-    window.innerHeight + 800
+    window.innerHeight + 400
   ) {
 
     renderMore();
@@ -425,7 +425,7 @@ new IntersectionObserver(
 
   },
   {
-    rootMargin: "800px"
+    rootMargin: "400px"
   }
 ).observe(sentinel);
 
