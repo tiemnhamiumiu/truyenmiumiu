@@ -27549,6 +27549,187 @@ Ta trợn tròn mắt, dè dặt hỏi lại: “Có phải điện hạ muốn 
 Hắn nghiến chặt răng: “Cô chưa từng chạm vào Trần Bảo lâm, đám oanh oanh yến yến nàng đưa tới, cô cũng chẳng đụng đến một ai!”
 
 Mắt ta lại càng trợn to hơn trước. Thế này rốt cuộc là nghĩa làm sao?`
+  },{
+    id: 1346,
+    title: "Không Cúi Đầu Vương Miện Sẽ Không Rơi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/khong-cui-dau-vuong-mien-se-khong-roi.jpg",
+    link: "ngontinh/khong-cui-dau-vuong-mien-se-khong-roi.html",
+    type: "ngontinh",
+    desc: `Tôi và cô bạn thân cùng được trọng sinh.
+
+Bạn thân tôi là thanh mai trúc mã của tên đại ca trường, một cô nàng chẳng mấy màng đến chuyện học hành. Còn tôi là cô bạn cùng bàn kiêm học bá gương mẫu, ngày ngày sánh đôi bên cậu học thần.
+
+Cả hai đứa chúng tôi đều thuộc kiểu thanh mai trúc mã môn đăng hộ đối, thứ mà đám học sinh trong trường vẫn thường ngầm gán ghép với nhau.
+
+Mọi chuyện cứ êm đềm trôi như thế, cho đến ngày một nữ sinh chuyển trường xinh đẹp, đáng yêu xuất hiện.
+
+Vì cô ta, đại ca trường đánh nhau đến mức phải nghỉ học. Cũng vì cô ta, cậu học thần nỡ bỏ trống cả bài thi.
+
+Đến lúc ấy mọi người mới vỡ lẽ: tôi và bạn thân chẳng qua chỉ là hai nữ phụ si tình, yêu mà không bao giờ được đáp lại.
+`
+  },{
+    id: 1347,
+    title: "Bí Mật Của Cậu Em Nuôi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bi-mat-cua-cau-em-nuoi.jpg",
+    link: "dammy/bi-mat-cua-cau-em-nuoi.html",
+    type: "dammy",
+    desc: `Tôi vốn là thiếu gia của một gia đình giàu có, nhưng năm bốn tuổi bị bắt cóc, đến năm sáu tuổi lại bị bán sang vùng khác.
+
+Tống Du Thâm chính là đứa em nuôi mà bố tôi nhận về vì tôi.
+
+Bố từng bảo: “Có thêm nó, nguy cơ con bị bắt cóc cũng giảm bớt.”
+
+Tôi hiểu ý bố. Trước kia kẻ xấu chỉ có thể nhắm vào mình tôi, còn giờ chúng có thể chọn một trong hai.
+
+Từ nhỏ đến lớn, hễ gây ra rắc rối gì tôi đều đẩy hết sang cho Tống Du Thâm, và lần nào cậu ấy cũng đứng ra thu dọn giúp tôi.
+
+Đến cả tội yêu đương với con gái nhà kẻ thù, tôi cũng định đổ nốt lên đầu cậu ấy.
+
+Chỉ có điều lần này, Tống Du Thâm lạnh lùng khước từ: “Anh à, chuyện này em không gánh thay được đâu.”
+
+Cậu ấy nói tiếp: “Bố biết em thích con trai rồi.”`
+  },{
+    id: 1348,
+    title: "Bội Ước Rồi Tới Lúc Trả Giá",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/boi-uoc-roi-toi-luc-tra-gia.jpg",
+    link: "cotrang/boi-uoc-roi-toi-luc-tra-gia.html",
+    type: "cotrang",
+    desc: `Đêm Nguyên tiêu.
+
+Vạn Thanh Thanh vốn là cô nương mồ côi, do ta và phu quân cùng nhặt về từ chiến trường năm nào. Vậy mà lúc này, nàng ta lại quỳ rạp dưới chân ta, ôm chặt lấy chân ta mà khóc lóc kể lể: “Tỷ tỷ, muội đến đây là muốn hòa nhập vào gia đình này, tuyệt đối không phải để phá hoại nó!”
+
+Ta bật cười thành tiếng, viên bánh trôi đang ngậm trong miệng cũng theo đó văng ra ngoài.
+
+Viên bánh trắng muốt như ngọc vạch một đường cong hoàn hảo giữa không trung, rồi rơi thẳng xuống gương mặt xinh đẹp đang ngơ ngác của Vạn Thanh Thanh.
+
+“Tỷ!” Vạn Thanh Thanh kêu lên đầy bất ngờ, trong đáy mắt thoáng qua vẻ ghê tởm.
+
+Ta đứng bật dậy, khẽ vận nội lực rồi hất mạnh nàng ta ra khỏi chân mình.
+
+Vạn Thanh Thanh đổ sụp xuống nền đất như một đống bùn nhão. Những giọt lệ long lanh lăn dài trên má, trông nàng ta thật đáng thương, yếu đuối và bất lực.
+
+Ta lạnh lùng buông lời: “Ngày mai mà ta còn thấy con sói mắt trắng vô ơn nhà ngươi lượn lờ trước mặt, ta sẽ giết ngươi!”`
+  },{
+    id: 1349,
+    title: "Chú Nhỏ Sập Bẫy Rồi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/chu-nho-sap-bay-roi.jpg",
+    link: "ngontinh/chu-nho-sap-bay-roi.html",
+    type: "ngontinh",
+    desc: `Tôi thầm thương trộm nhớ chú nhỏ từ rất lâu, người đàn ông lúc nào cũng giữ vẻ mặt lạnh lùng ấy, và tôi muốn được kết hôn với anh ấy.
+
+Thế nhưng anh ấy chỉ xem tôi như một đứa em gái.
+
+Để chọc tức anh ấy, tôi bày ra trò chuyền bánh quy ngay trong phòng riêng của một quán. Tôi ngậm một đầu thanh sô cô la đưa sang cho cậu bạn ngồi đối diện; người kia còn chưa kịp chạm môi vào đầu bên kia thì chú nhỏ đã bước vào, gương mặt tối sầm, và cuộc chơi bị anh ấy cắt ngang.
+
+Anh ấy đẩy thẳng tôi vào xe, giọng trầm xuống đầy nguy hiểm: “Muốn chơi lắm phải không?”
+
+“Về nhà đi, anh chơi với em.”`
+  },{
+    id: 1350,
+    title: "Nam Thư Ký Lạnh Lùng Của Cha Để Lại",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/nam-thu-ky-lanh-lung-cua-cha-de-lai.jpg",
+    link: "dammy/nam-thu-ky-lanh-lung-cua-cha-de-lai.html",
+    type: "dammy",
+    desc: `Cha tôi qua đời, toàn bộ di sản ông để lại đương nhiên thuộc về tôi. Kể cả người thư ký nam mang vẻ ngoài xinh đẹp mà kiêu kỳ kia.
+
+Ban đầu, Từ Ánh Từ luôn giữ thái độ lạnh nhạt, xa cách, thậm chí có phần bài xích tôi. Mọi chuyện chỉ thay đổi khi tôi tình cờ phát hiện ra bí mật giấu kín trên cơ thể anh.
+
+Để rồi cuối cùng, anh chỉ còn biết đỏ hoe mắt, hạ giọng van nài tôi: “Đừng vào... xin cậu.”
+`
+  },{
+    id: 1351,
+    title: "Đuôi Hồ Ly Rơi Vào Tay Sư Tỷ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/duoi-ho-ly-roi-vao-tay-su-ty.jpg",
+    link: "cotrang/duoi-ho-ly-roi-vao-tay-su-ty.html",
+    type: "cotrang",
+    desc: `Ở Thiên Linh tông, ta vốn là kẻ xưng hùng xưng bá một phương.
+
+Tên trúc mã của ta ngày nào cũng bị ta bắt nạt đến ủ rũ cả người, vậy mà hắn tuyệt nhiên không dám phản kháng nửa lời.
+
+Sư tôn nhìn cảnh ấy thì xót xa khôn xiết, bèn ra sức dạy bảo ta: “Bé ngoan, con phải nhân lúc nữ chính chưa xuất hiện mà tóm gọn lấy nó đi.”
+
+Ta nghe xong chỉ thấy buồn cười. Đã chẳng nghe thì chớ, ta còn bắt nạt hắn quá quắt hơn trước.
+
+Ai ngờ đến khi trúc mã lớn lên, vị chân mệnh thiên nữ của hắn lại thực sự xuất hiện.
+
+Hóa ra lời sư tôn dặn năm xưa đều là thật cả! Bao nhiêu năm qua, ta đúng là đã tự tay chuốc họa vào thân rồi!
+
+Thế nhưng, người đứng ra bênh vực ta lại chính là tên trúc mã ấy: “Sư tôn người cũng thật là, có thể bớt đọc mấy quyển tiểu thuyết linh tinh đó được không? Đã muốn nói bậy thì phải nói sư tỷ mới là chân mệnh thiên nữ của con chứ.”
+
+Ta đang trên đường bỏ trốn, nghe thấy vậy thì đứng sững người.
+
+Ta đã nhẫn tâm bỏ lại cuộc sống ăn bám sung sướng để ra ngoài tự lập, vậy mà bây giờ hắn lại bảo tất cả chỉ vì sư tôn đọc tiểu thuyết nhiều quá nên sinh ra hoang tưởng sao?!
+`
+  },{
+    id: 1352,
+    title: "Khuyên Ngọc Phá Phong Ấn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/khuyen-ngoc-pha-phong-an.jpg",
+    link: "ngontinh/khuyen-ngoc-pha-phong-an.html",
+    type: "ngontinh",
+    desc: `Ngay trong lần đầu đóng phim, nữ chính đã làm gãy đôi khuyên ngọc lục bảo mà tôi luôn mang theo bên mình.
+
+Tôi tái mặt, cố hít vào một hơi thật sâu.
+
+Vậy mà gã bạn trai được tôn là Ảnh đế của tôi lại quay sang khuyên tôi nên rộng lượng hơn.
+
+Chẳng ai hay biết rằng con “Lam Nữ cộng sinh” vừa thoát khỏi phong ấn sau năm năm đang kề sát tai tôi, thì thầm: “Lần này chúng ta lấy vận may của ai trước đây?”
+`
+  },{
+    id: 1353,
+    title: "Vừa Gặp Đã Yêu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/vua-gap-da-yeu.jpg",
+    link: "dammy/vua-gap-da-yeu.html",
+    type: "dammy",
+    desc: `Thái tử gia giới Kinh khuyên hoàn toàn không biết nghệ danh của tôi.
+
+Vừa thấy phía chương trình có ý định ép ghép đôi, cậu ấy đã dứt khoát từ chối: “Đừng có tới đây làm trò tởm lợm, cái show rác rưởi gì thế này, ông đây không quay nữa!”
+
+Thế là tôi, với thân phận ánh trăng sáng thời niên thiếu của cậu ấy, vừa đáp chuyến bay về nước đã bị làn sóng người hâm mộ của cậu ấy chửi rủa đến mức leo thẳng lên đỉnh hot search.
+
+【Đồ đàn ông hãm tài cút đi, thứ rẻ mạt thì biến cho xa vào!】
+
+Tôi không bỏ cuộc, quyết định nhắn riêng cho cậu ấy: “Cậu còn nhớ Tần Vọng Thư không?”
+
+Cậu ấy đáp lại ngay lập tức: “Cái tên này không đến lượt hạng người như cậu nhắc tới.”
+
+Dứt lời, cậu ấy tống luôn tôi vào danh sách đen.
+
+Cho đến ngày tham gia chương trình thực tế phát trực tiếp, tôi xuất hiện với tư cách khách mời đặc biệt.
+
+Những dòng bình luận đang chửi rủa tàn nhẫn bỗng khựng lại.
+
+Kế đó là một màn “lật mặt” trên diện rộng của cư dân mạng: 【Xem cái việc tôi vừa làm kìa, sao bạn không nói sớm là bạn đẹp thế này? Hiểu lầm lớn rồi!】
+
+【Mẹ nó, xin phép thực hiện màn xoay vòng nhảy múa, lộn nhào 360 độ quỳ trượt tới trước mặt em cầu hôn!】
+
+【Khoan đã, mỹ nhân cỡ này mà con chó họ Chung kia còn không thích, thế anh ta định yêu tiên nữ hạ phàm à?】
+
+Còn Thái tử gia giới Kinh khuyên, Chung Thời Việt, ngay khoảnh khắc thấy gương mặt tôi hiện lên trên màn hình, đôi bàn tay cậu ấy đã run lên vì kích động, không sao dừng được.
+
+Cậu ấy lập tức gọi điện cho đạo diễn: “Muốn quay lại chương trình thì phải nộp bao nhiêu tiền?”
+
+Đạo diễn ngẩn ngơ: “Tiền thù lao mời anh vốn là 5 triệu tệ mà...”
+
+Giây tiếp theo, âm thanh báo tài khoản nhận tiền vang lên: “Chuyển qua rồi đấy.”
+
+Đạo diễn: [...] Chẳng phải tôi mới là người phải trả cát xê cho cậu sao?`
+  },{
+    id: 1354,
+    title: "Mỹ Nhân Miệng Độc Chốn Thâm Cung",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/my-nhan-mieng-doc-choan-tham-cung.jpg",
+    link: "cotrang/my-nhan-mieng-doc-choan-tham-cung.html",
+    type: "cotrang",
+    desc: `Ta là đệ nhất mỹ nhân kinh thành. Vậy mà đám công tử quyền quý chẳng ai dám cưới ta về làm chính thất, trong khi kẻ nào cũng lăm le nạp ta làm thiếp, chỉ để khóa chặt cái miệng này lại, giấu cho thật kỹ như mèo giấu phân.
+
+Nguyên do nằm ở cái tật chỉ biết nói thật của ta. Câu nào thốt ra cũng động trời, đủ khiến người nghe tức đến phát bệnh.
+
+Lục hoàng tử Tiêu Văn Thịnh là người nhanh tay nhất, đã dâng sớ xin thánh chỉ nạp ta làm trắc phi.
+
+Sau ngày ta gả vào Thịnh vương phủ, vị vương gia này bóp chặt má ta, nghiến răng nghiến lợi: “Nếu không có cái nhan sắc này, thì cái miệng của nàng đã khiến nàng chết ngàn vạn lần rồi.”
+
+Ta bật cười khẽ: “Sao nào, lão Lục, ngài còn muốn hạ độc cho ta câm luôn à?”
+
+Tiêu Văn Thịnh đáp gọn: “Ý kiến hay đấy.”`
   },
 
 
