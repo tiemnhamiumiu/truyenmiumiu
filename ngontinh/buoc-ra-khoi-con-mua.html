@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bước Ra Khỏi Cơn Mưa</title>
+
+  <link rel="stylesheet" href="../codetruyen/style.css">
+<link rel="icon" type="image/png" href="../codetruyen/icon.jpg">
+</head>
+
+<body>
+<header class="menu">
+  <a href="../index.html">Trang chủ</a>
+  <a href="../ngontinh.html">Ngôn tình</a>
+  <a href="../dammy.html">Đam mỹ</a>
+    <a href="../cotrang.html">Cổ trang</a>
+  <a href="https://tiemnhamiumiu.neocities.org/" id="xoiThitLink">Xôi Thịt</a>
+</header>
+
+<div class="topbar">
+  Bước Ra Khỏi Cơn Mưa
+</div>
+<div class="container">
+<div id="lockedContent">
+
+<div class="audio-card" id="audioCard" data-audio="https://ia601909.us.archive.org/17/items/tiemnhamiumiu_ngontinh/buoc-ra-khoi-con-mua.mp3" data-marker="14:13" data-marker-label="14:13">
+<div class="audio-header">
+  <div class="audio-icon">🎧</div>
+<div class="audio-title">
+<div class="audio-name">Bước Ra Khỏi Cơn Mưa</div>
+<div class="audio-subtitle">Nghe truyện bằng audio</div>
+</div>
+</div>
+
+<div id="storyAudio" aria-hidden="true">
+<div id="youtubePlayer"></div>
+</div>
+
+<div class="audio-progress-wrap">
+<div id="audioTimeBubble" class="audio-time-bubble">14:13</div>
+<input id="audioProgress" class="audio-progress" type="range" min="0" max="1" value="0" step="0.1">
+</div>
+
+<div class="audio-time">
+<span id="currentTime">00:00</span>
+<span id="duration">00:00</span>
+</div>
+
+<div class="audio-main-controls">
+<button id="back10Btn" class="audio-control-btn" type="button">↶ <span>10s</span></button>
+<button id="playPauseBtn" class="audio-play" type="button">▶</button>
+<button id="forward10Btn" class="audio-control-btn" type="button"><span>10s</span> ↷</button>
+</div>
+
+<div class="audio-speed">
+<span class="speed-title">Tốc độ</span>
+<button class="speed-btn active" data-speed="1" type="button">1x</button>
+<button class="speed-btn" data-speed="1.25" type="button">1.25x</button>
+<button class="speed-btn" data-speed="1.5" type="button">1.5x</button>
+<button class="speed-btn" data-speed="2" type="button">2x</button>
+</div>
+
+
+<!-- =========================
+     THẺ NHẠC NỀN
+========================= -->
+
+<div class="background-music">
+
+<button id="musicToggleBtn" class="music-toggle-btn" type="button">
+<span class="music-toggle-left">🎵 <span>Chọn Nhạc nền</span></span>
+
+<span id="musicArrow" class="music-arrow">▼</span>
+</button>
+
+<div id="musicPanel" class="music-panel" style="display:none;">
+
+<div class="music-panel-title">🎶 Chọn nhạc nền</div>
+
+<div id="musicList" class="music-list"></div>
+
+<div id="selectedMusic" class="selected-music">
+Chưa chọn nhạc nền
+</div>
+
+<div class="music-volume-row">
+<span class="music-volume-icon">🔊</span>
+
+<input id="musicVolume" class="music-volume" type="range" min="0" max="1" step="0.01" value="0.35">
+
+<span id="musicVolumeValue" class="music-volume-value">35%</span>
+</div>
+
+<div class="music-controls">
+<button id="musicPlayPauseBtn" class="music-control-btn" type="button" disabled>▶ Phát nhạc</button>
+
+<button id="musicUseBtn" class="music-control-btn music-use-btn" type="button" disabled>☑ Dùng nhạc nền</button>
+</div>
+
+</div>
+</div>
+
+<div class="audio-marker">
+<div class="marker-info">
+<div class="marker-icon">📍</div>
+<div>
+<div class="marker-title">Mốc nghe</div>
+<div class="marker-description">Nhấn để nghe từ đoạn được chia sẻ từ TikTok/Facebook</div>
+</div>
+</div>
+
+<button id="markerBtn" class="marker-btn" type="button">
+▶ <span id="markerTime">13:38</span>
+</button>
+</div>
+
+</div>
+
+<div id="facebook-read" class="facebook-read">
+<a href="#facebook-point" class="fb-btn">👉 Nhấn vào đây để đọc truyện tiếp nếu bạn từ Facebook sang</a>
+</div>
+<div id="story">Suốt quãng thời gian thầm thương trộm nhớ Lục Chước, nam thần của trường, tôi đã dốc hết sức để giảm cân.
+
+Hôm ấy, giữa giờ thể dục, cơn đói cồn cào làm tôi suýt ngất xỉu ngay trên sân.
+
+Lục Chước chẳng cho tôi cơ hội từ chối, cứ thế kéo thẳng tôi đi ăn.
+
+Cậu ta nén cơn bực bội trong lòng, gằn giọng: “Cậu thôi cái trò nhịn ăn chết tiệt ấy đi được không? Sau này ai còn dám lôi cơ thể cậu ra làm trò đùa, tôi sẽ tự tay xử lý kẻ đó, được chưa?”
+
+Thế mà cũng chính hôm ấy, tôi lại gom hết can đảm để tỏ tình với Lục Chước.
+
+Cậu ta chỉ bật cười mỉa mai, đảo mắt nhìn tôi từ đầu đến chân, rồi lạnh lùng buông một câu hỏi: “Béo như thế này, cậu không thấy bản thân ghê tởm sao?”
+
+-----
+
+Tôi vừa thốt ra câu “Mình thích cậu” thì người phản ứng dữ dội nhất lại không phải Lục Chước.
+
+Mà là cậu ủy viên thể dục đang đứng ngay cạnh cậu ta.
+
+“Cái gì cơ?! Đào Lật! Cậu vừa nói là cậu thích Chước ca đấy à??!!”
+
+Giọng cậu ta vang gấp nhiều lần tiếng lí nhí của tôi, khiến cả lớp đang ồn ào bỗng im bặt. Đang giữa giờ giải lao mà căn phòng lặng ngắt, ngột ngạt đến khó thở.
+
+Nhưng chỉ một thoáng sau, những tràng cười nhạo báng lại ập tới, thậm chí còn rôm rả hơn lúc trước.
+
+“Trời đất ơi! Chước ca đúng là đỉnh thật, sức hút lớn đến mức cô nàng béo nhất lớp mình cũng phải đem lòng thầm mến!”
+
+“Này Chước ca! Bao nhiêu hoa khôi tỏ tình cậu đều từ chối, hóa ra gu của cậu là kiểu mũm mĩm thế này à? Buồn cười chết mất thôi!”
+
+Lục Chước thu nụ cười trên môi lại, ánh mắt gắt gao khóa chặt lấy tôi.
+
+Giọng cậu ta nghe vẫn khá bình thản: “Cậu nói thật lòng đấy chứ?”
+
+Giữa tiếng cười cợt không dứt của đám đông, hai gò má tôi nóng bừng, chỉ biết cúi gằm mặt, chẳng dám hé răng.
+
+Tôi thật sự không ngờ Lục Chước lại để mặc tôi trở thành trò cười cho cả lớp như vậy. Đáng lẽ tôi nên kiên nhẫn đợi đến lúc tan học mới nói lời tỏ tình này.
+
+Đúng lúc đó, một tiếng va chạm chát chúa vang lên, cắt ngang dòng suy nghĩ rối bời của tôi.
+
+Lục Chước bật dậy, thẳng chân đạp đổ chiếc bàn học của chính mình.
+
+Sách vở trên bàn văng tung tóe, rơi lả tả ngay dưới chân tôi.
+
+Những người ban nãy còn hùa nhau trêu chọc lập tức im bặt, vì họ nhận ra Lục Chước đang thật sự nổi trận lôi đình.
+
+Cậu ta chênh tôi cả một cái đầu, đứng từ trên cao nhìn xuống, khóe môi nhếch lên thành một nụ cười châm biếm: “Tôi thật sự muốn biết, trong đầu cậu nghĩ cái gì mà dám mở miệng tỏ tình với tôi? Cậu cho rằng gu thẩm mỹ của tôi lệch lạc đến mức đó à?”
+
+Toàn thân tôi cứng đờ, không dám nhúc nhích dù chỉ một phân.
+
+Mặt tôi tái nhợt, chẳng cách nào giấu nổi nỗi bẽ bàng.
+
+Lục Chước chậm rãi cất giọng, từng chữ đều chân thành đến tàn nhẫn: “Này, cô béo. Cậu không thấy bản thân mình rất kinh tởm sao?”
+
+Từ nhỏ, tôi đã phải chịu vô số lời cười nhạo chỉ vì vóc dáng quá khổ của mình. Năm tháng trôi qua, tính tôi cũng dần khép kín, ít nói hơn hẳn.
+
+Cho đến khi Lục Chước chuyển tới và trở thành bạn cùng bàn của tôi.
+
+Cậu ta nhìn tôi bằng ánh mắt chưa từng có chút kỳ thị nào, thậm chí mỗi khi có kẻ lấy thân hình tôi ra đùa cợt, cậu ta còn lạnh mặt đáp trả thay tôi.
+
+Giữa quãng thanh xuân ngây ngô, khi lòng vẫn khao khát một mối tình đầu ngọt ngào, Lục Chước chính là điểm tựa lớn nhất trong cuộc đời tôi.
+
+Vậy mà hôm nay, hành động của cậu ta chẳng khác nào hắt thẳng vào người tôi một gáo nước lạnh buốt.
+
+Hóa ra từ trước đến giờ, trong mắt cậu ta, tôi chưa bao giờ là ngoại lệ.
+
+Trước khi chuông vào tiết vang lên, Lục Chước đưa tay day nhẹ trán rồi sải bước ra khỏi lớp.
+
+Lớp trưởng kéo ghế xích lại gần tôi, nhẹ giọng an ủi: “Đừng buồn nữa mà Đào Lật. Chắc chắn Lục Chước chỉ lỡ lời chứ không cố ý nói mấy câu đó đâu. Với lại chuyện này cậu cũng không thể trách cậu ấy được, đúng không? Cậu thử nghĩ mà xem...”
+
+Cô ấy ngập ngừng một lát rồi nói tiếp: “Làm vậy chẳng khác nào lấy oán báo ơn sao? Cậu ấy đối xử với cậu tốt như thế, dù cậu có nảy sinh tình cảm thì cũng đâu nên tỏ tình đường đột như vậy chứ... Lần này cậu làm cậu ấy thấy kinh tởm thật rồi...”
+
+Tôi tuyệt vọng nhận ra, chính mình cũng đang ngầm đồng tình với những lời phân tích của lớp trưởng.
+
+Tôi lặng lẽ gật đầu, khẽ đáp: “Là do tớ không biết thân biết phận. Lát nữa Lục Chước quay lại, tớ sẽ xin lỗi cậu ấy trực tiếp.”
+
+Lớp trưởng dịu dàng xoa nhẹ đỉnh đầu tôi: “Đúng rồi, chỉ cần xin lỗi là mọi chuyện sẽ ổn thôi. Thật ra nhìn cậu cũng dễ thương mà, da trắng lại mũm mĩm, trông hệt như một chiếc bánh nếp vậy.”
+
+Câu an ủi cuối cùng ấy tôi tự động bỏ ngoài tai, chỉ khẽ nhếch môi cười gượng.
+
+Đáng tiếc, suốt cả buổi học hôm đó, tôi vẫn không đợi được bóng dáng Lục Chước quay lại lớp.
+
+Từ ngày ấy trở đi, tôi cũng mãi mãi mất cơ hội nói với cậu ta một lời xin lỗi tử tế.
+
+Bởi vì ngay sáng sớm hôm sau, cậu bạn thân của Lục Chước đã tới tận lớp để dọn và chuyển bàn của cậu ta sang chỗ khác.
+
+Nam sinh ấy nhìn tôi, cười ngượng ngùng: “À... hôm qua Chước ca lỡ bị dầu mỡ dính bẩn lên người, phải xin nghỉ ba ngày ở nhà tĩnh dưỡng. Cậu ấy nhờ tớ qua chuyển giúp chỗ ngồi...”
+
+Vừa dứt lời, cậu ta liền nhận ra câu nói của mình có chỗ không ổn. Bắt gặp ánh mắt trống rỗng của tôi, cậu ta vội sửa lại: “Không liên quan gì đến cậu đâu nhé! Cậu đừng nghĩ lung tung!”
+
+Tôi khẽ chớp đôi mắt đang cay xè, nỗi tủi thân và khó chịu dâng lên, nghẹn ứ trong lòng.
+
+Tại sao chỉ vì tôi ăn nhiều hơn người bình thường nửa bát cơm, ăn thêm một cái đùi gà, mà tôi lại bị mọi người ghét bỏ đến mức này?
+
+Tôi cúi nhìn đôi bàn tay tròn trịa, mũm mĩm của mình, thầm hạ quyết tâm sẽ không bao giờ mơ mộng hão huyền làm công chúa nữa.
+
+Ba ngày sau, Lục Chước chính thức quay lại trường, còn ngang nhiên ôm eo cô bạn gái mới là hoa khôi của lớp.
+
+Hoa khôi Đinh Viên vốn là học sinh chuyên ngành múa.
+
+Cô ta cao 1m68, nặng 92 cân, đúng chuẩn lý tưởng.
+
+Còn tôi, Đào Lật, cao vỏn vẹn 1m62 mà nặng tới 140 cân.
+
+Cậu ủy viên thể dục đứng gần đó không nhịn được, cất tiếng trêu: “Chước ca cuối cùng cũng chịu nở hoa kết trái rồi à~~ Chuyện này là thật hay giả đấy?”
+
+Đinh Viên bĩu môi, làm ra vẻ hờn dỗi đầy kiêu kỳ: “Cậu nói vậy là có ý gì hả? Tớ là kiểu người dễ dãi, ai muốn ôm eo cũng được chắc?”
+
+Lục Chước chỉ lười biếng nhướn mày, không hề lên tiếng phủ nhận lời cô ta.
+
+Xung quanh lập tức rộ lên tiếng reo hò chúc mừng của đám bạn cùng lớp.
+
+Tôi lặng lẽ cúi đầu, mắt dán vào trang sách giáo khoa, tay cầm bút vạch những nét nguệch ngoạc.
+
+May mà giờ đây chẳng ai còn bận tâm đến chuyện xấu hổ của tôi, cũng không ai rảnh để cười nhạo tôi nữa. Với tôi, như vậy đã là quá tốt rồi.
+
+Suốt một thời gian dài sau đó, giữa tôi và Lục Chước hoàn toàn không còn bất kỳ sự giao tiếp nào.
+
+Tôi dần quen với việc ngồi học một mình, không có bạn cùng bàn, dồn hết tâm trí vào bài vở.
+
+Kỳ thi đại học khốc liệt giờ chỉ còn tính bằng tháng, chưa đầy một năm nữa là đến.
+
+Trong kỳ thi thử toàn khối vừa rồi, tôi đạt 149 điểm môn tiếng Anh. Đó là lần đầu tiên điểm của tôi vượt cả cậu ủy viên học tập đứng đầu lớp.
+
+Tiếng chuông tan học vừa vang lên, cậu ấy đã tự mình kéo bàn sang đặt cạnh tôi, chính thức thành bạn cùng bàn mới.
+
+Thấy tôi ngạc nhiên, cậu ấy chỉ mỉm cười giải thích: “Cô Vương bảo điểm văn của tớ tệ quá, dặn tớ sang ngồi cạnh cậu để học hỏi thêm. Bạn cùng bàn mới, sau này mong cậu chỉ giáo nhiều hơn nhé.”
+
+Tôi ngẩn người mất vài giây mới tiêu hóa nổi chuyện mình vừa có thêm một người bạn cùng bàn.
+
+Trong lòng tôi bất giác nhen lên một niềm vui nho nhỏ.
+
+Vì thế, tôi vội lấy cuốn sổ tay mà mình dày công ghi chép, tổng hợp những mẫu câu hay và từ vựng nâng cao, đưa cho cậu ấy, miệng cười nhẹ: “Nè, cậu cầm xem đi. Tớ học thuộc lòng hết từ những ghi chép trong này đấy.”
+
+“Cảm ơn cậu nhiều nhé.”
+
+Nào ngờ, đúng lúc tôi vô tình ngẩng đầu lên, ánh mắt lại chạm phải cái nhìn lạnh lẽo của Lục Chước từ phía xa.
+
+Xem chừng ánh mắt ấy đã dừng ở bàn tôi từ rất lâu rồi.
+
+Lục Chước nhanh chóng quay mặt đi trước, nơi khóe môi cậu ta thoáng hiện một nụ cười chế giễu.
+
+Tôi thật sự không hiểu nổi, hóa ra cậu ta ghê tởm lời tỏ tình năm đó của tôi đến mức này.
+
+Ghê tởm đến độ chỉ thấy tôi sống yên ổn, vui vẻ thôi cũng đã khiến cậu ta chướng mắt.
+
+Sáng hôm sau, người bạn cùng bàn mới kiêm ủy viên học tập của tôi mang đến lớp hai chiếc bánh bao nhân cải mặn còn nóng hổi, đưa cho tôi.
+
+Tôi hơi bất ngờ, hỏi lại: “Cậu mua cho tớ thật à?”
+
+Cậu ấy mỉm cười gật đầu: “Ừ, coi như quà cảm ơn cuốn sổ ghi chép hôm qua của cậu.”
+
+Tôi trịnh trọng đưa cả hai tay đón lấy hai chiếc bánh bao, nhẹ giọng đáp: “Cảm ơn cậu nhiều.”
+
+Với tôi, món ngon nào trên đời cũng xứng đáng được nâng niu và trân trọng.
+
+Bỗng từ phía bên cạnh vang lên một tiếng cười khẩy đầy mỉa mai.
+
+Lục Chước kéo khóa áo đồng phục lên tận cằm, hai tay chống mạnh xuống bàn của ủy viên học tập, ánh mắt săm soi cậu ấy từ đầu đến chân: “Bạn học à, không ngờ khẩu vị của cậu lại đặc biệt đến vậy đấy nhỉ.”
+
+Trong đáy mắt cậu ta ánh lên một tia cười cợt đầy ác ý.
+
+Ủy viên học tập lườm cậu ta một cái, giọng nghiêm lại: “Lục Chước, cậu làm vậy là có ý gì?”
+
+Lục Chước không buồn đáp, thẳng tay ném một xấp bưu thiếp dày cộp xuống giữa hai chiếc bàn đang ghép sát của chúng tôi.
+
+Những tấm bưu thiếp ấy in hình các người phụ nữ béo phì đến mức đáng kinh ngạc, mỡ thừa chồng chất từng lớp, gần như tràn cả ra ngoài mép giấy.
+
+“Quà tớ tặng riêng cho cậu đấy.”
+
+Lục Chước cười nhạt, điềm nhiên cúi nhìn ủy viên học tập từ trên cao: “Chẳng phải cậu thích mẫu người có thân hình thế này lắm sao? Thiếu thì mai tớ mang thêm vài tấm áp phích cỡ lớn cho cậu dán tường nhé?”
+
+Ủy viên học tập giận dữ đẩy ghế đứng bật dậy, mặt đỏ bừng, quát lớn: “Ai thèm thích loại heo nái như thế chứ?!”
+
+Nghe câu phản bác gay gắt ấy, Lục Chước chẳng những không giận mà còn nhướn mày, chậm rãi kéo dài giọng: “À... Thấy cậu tự dưng chuyển chỗ sang đây ngồi, tớ cứ tưởng cậu đem lòng thích cậu ấy rồi chứ. Hóa ra không phải à?”
+
+Đám bạn thân của Lục Chước ngồi gần đó cũng hùa theo cười ồ lên, biến hai chúng tôi một lần nữa thành tâm điểm bàn tán của cả lớp.
+
+Ủy viên học tập hạ giọng chửi thề một tiếng bực bội.
+
+Chẳng giải thích với tôi lấy một lời, cậu ấy tự tay bưng bàn của mình quay về chỗ cũ.
+
+Suốt cuộc cãi vã, cả hai người họ chưa một lần liếc về phía tôi. Vậy mà từng câu họ nói ra, câu nào cũng nhắm thẳng vào tôi để sỉ nhục.
+
+Tôi lặng lẽ nhìn xuống xấp bưu thiếp phản cảm vương vãi trên bàn. Hai chiếc bánh bao nóng hổi trong tay, tôi cứ để mặc chúng nguội dần, chẳng còn tâm trí nào động vào một miếng.
+
+Đúng lúc Lục Chước xoay người định đi, tôi khẽ mấp máy đôi môi khô khốc, hỏi: “Tại sao cậu lại làm như vậy?”
+
+Bước chân Lục Chước khựng lại, cậu ta đứng yên ngay cạnh chỗ tôi ngồi. Mắt cậu ta nhìn thẳng lên tấm bảng đen trên bục giảng, chẳng trả lời mà lạnh lùng vặn lại: “Làm sao? Cậu thiếu thốn tình cảm của đàn ông đến mức đó à? Hễ là bạn cùng bàn của cậu thì cậu đều sẵn sàng dâng hết tất cả hay sao?”
+
+Từ sau hôm đó, không chỉ riêng ủy viên học tập, hầu như tất cả nam sinh trong lớp đều cố ý giữ khoảng cách, tránh xa tôi.
+
+Đến các bạn nữ trong lớp cũng chẳng còn ai muốn bắt chuyện với tôi nữa.
+
+Suy cho cùng, ai trên đời cũng thích những cô gái vui vẻ, hoạt bát, dễ hòa đồng.
+
+Còn một người lúc nào cũng trầm tính, lầm lì như tôi thì chẳng khác nào chiếc bánh bao chưa ủ men kỹ đã vội đem đi hấp, vừa không đẹp mắt vừa không ngon miệng, kết cục tất yếu là bị vứt vào một góc khuất không ai đoái hoài.
+
+Dù bị cô lập đến mức ấy, trong đầu tôi vẫn chưa một lần nảy ra ý định giảm cân nữa.
+
+Lần duy nhất tôi chịu ép cân, hành hạ bản thân, là khi tình cảm đơn phương dành cho Lục Chước đủ lớn để thắng nổi sự cám dỗ của đồ ăn ngon.
+
+Còn hiện tại, tôi đã hoàn toàn không còn chút tình cảm nào với cậu ta nữa.
+
+Sau một ngày dài gồng mình nuốt nỗi tủi nhục, tôi ngỡ rằng chỉ cần tự thưởng cho mình một chiếc bánh trứng của KFC là có thể chữa lành vết thương lòng.
+
+Nhưng thực tế lại chứng minh điều hoàn toàn ngược lại.
+
+Hóa ra trên đời có những nỗi nhục lớn đến mức, đồ ăn ngon cũng chẳng còn tác dụng gì.
+
+Chiều thứ Sáu, tiết thể dục, giáo viên chủ nhiệm hiếm hoi lắm mới cho cả lớp ra sân trường tự do hoạt động để thư giãn đầu óc.
+
+Ai ngờ tiết học mới trôi qua một nửa, bầu trời bất chợt tối sầm rồi trút xuống một cơn mưa rào xối xả.
+
+Những hạt mưa nặng trĩu ào ào đổ xuống, vừa dữ dội vừa đột ngột.
+
+Cả sân hoảng hốt, ai nấy cắm đầu chạy thục mạng về phía tòa nhà giảng đường tìm chỗ trú.
+
+Tôi còn chưa kịp chạy khỏi sân thể dục thì khớp đầu gối đột nhiên trật ra ngoài, làm tôi ngã khuỵu xuống đất.
+
+Đúng lúc phần xương tự trượt về lại vị trí cũ, một cơn đau nhói thấu tim gan ập đến như muốn xé toạc cơ thể tôi.
+
+Tôi nằm nghiêng, co quắp trên đường chạy phủ cao su, đau đến run bần bật, không tài nào tự ngồi dậy nổi.
+
+Mãi cho đến khi có hai đôi chân dừng lại ngay cạnh chỗ tôi nằm.
+
+Theo phản xạ của một người đang cầu cứu, tôi vội đưa tay nắm chặt gấu quần của một trong hai người.
+
+Tôi vừa định mở miệng nhờ giúp thì nước mưa lạnh buốt đã tạt thẳng vào miệng: “Tớ không tự đứng lên được... cậu đỡ tớ dậy một chút được không...”
+
+Chủ nhân chiếc quần đứng bất động vài giây ngắn ngủi, rồi cử động chân, dứt khoát giật ống quần ra khỏi bàn tay đang bám víu của tôi: “Không thể.”
+
+Đó chính là giọng nói lạnh lùng quen thuộc của Lục Chước.
+
+Đinh Viên đứng nép sát bên cậu ta, bất giác bật cười khúc khích đầy hả hê: “Ai bảo cậu lười không chịu giảm cân, giờ chạy cũng không nổi, tự ngã ra đấy cũng đáng đời lắm.”
+
+Lục Chước một tay cầm ô che chắn cẩn thận, tay kia vòng qua ôm chặt Đinh Viên vào lòng.
+
+Dưới tán ô, hai người họ chỉ ướt nhẹ phần mũi giày, trái ngược hoàn toàn với bộ dạng ướt sũng, thê thảm từ đầu đến chân của tôi lúc này.
+
+Gương mặt điển trai của Lục Chước lạnh tanh, không lộ ra một chút thương hại nào.
+
+Cậu ta thậm chí chẳng buồn cúi xuống liếc tôi lấy một cái, giọng nhạt nhẽo hòa vào tiếng mưa rào rào: “Tôi không giúp được cậu đâu.”
+
+Nước mưa tràn vào miệng nhiều đến mức bụng tôi gần như căng tròn, vậy mà cổ họng vẫn khô khốc, rát bỏng.
+
+Khô đến mức tôi chẳng còn sức thốt thêm một lời cầu cứu nào.
+
+Tôi chỉ có thể cắn răng dồn sức vào đôi tay, chật vật chống xuống mặt sân ẩm ướt để cố ngồi dậy.
+
+Từ hành lang tòa nhà giảng đường cách đó không xa, tôi nghe loáng thoáng tiếng xì xào của đám bạn cùng lớp đang trú mưa.
+
+“Nhìn bộ dạng cậu ấy không giống giả vờ đâu, chắc bị thương thật nên không đứng dậy nổi. Hay bọn mình chạy ra giúp một tay đi?”
+
+“Nếu cậu thích cô nàng tròn vo như quả bóng đó thì cứ tự chạy ra mà làm anh hùng cứu mỹ nhân.”
+
+“Xì, ai thèm thích mấy đứa béo ú như thế chứ?!”
+
+Tôi loay hoay mất khoảng bảy tám phút mới chật vật chống tay ngồi dậy được.
+
+Nhưng đôi chân đau nhức vẫn chưa cho tôi đứng thẳng lên.
+
+Tôi đành bất lực ngồi yên giữa màn mưa trắng xóa.
+
+Lúc này, tôi chỉ cố nghĩ xem tối nay về nhà bà nội sẽ nấu món gì ngon, để tự đánh lạc hướng bản thân.
+
+Nếu không tìm cách phân tâm như vậy, cơn đau buốt ở đầu gối cùng những ánh mắt soi mói, mỉa mai sau lưng chắc chắn sẽ khiến tinh thần tôi suy sụp hoàn toàn.
+
+*****
+
+Buổi chiều định mệnh hôm ấy, rốt cuộc tôi vẫn phải tự bám víu, chống tay từng chút một để đứng dậy.
+
+Ở cửa ra vào tòa nhà giảng đường, những lời xì xào về bộ dạng thảm hại của tôi vẫn chưa hề có dấu hiệu dừng.
+
+Tôi không đủ dũng khí để quay đầu nhìn lại dù chỉ một lần.
+
+Tôi cố chấp lê từng bước tập tễnh thẳng tới phòng bảo vệ ở cổng trường, mượn điện thoại bàn gọi về nhà xin nghỉ học, rồi tự bắt xe đến bệnh viện kiểm tra.
+
+Họa vô đơn chí, hết chuyện này lại đến chuyện khác ập xuống.
+
+Khi biết tôi bị trật khớp xương bánh chè, bà nội khăng khăng cho rằng nguyên nhân là do cơ thể tôi quá béo, đôi chân không chịu nổi sức nặng nên mới gây ra tai nạn.
+
+Từ hôm đó, bà bắt đầu áp dụng chế độ kiểm soát ăn uống cực kỳ nghiêm ngặt với tôi, quyết tâm bằng mọi giá phải giúp tôi giảm cân thành công.
+
+Tôi xin nghỉ ở nhà tĩnh dưỡng hai ngày rồi mới quay lại trường đi học.
+
+Sáng trước khi đến lớp, tôi chỉ được ăn vỏn vẹn một chiếc bánh sandwich kẹp trứng chiên làm từ ngũ cốc nguyên cám do chính tay bà nội chuẩn bị, nên dạ dày cứ cồn cào, khó chịu.
+
+Thế nhưng vừa vào tiết, sự xuất hiện bất ngờ của cô giáo chủ nhiệm ở cửa lớp đã thu hút toàn bộ sự chú ý của tôi.
+
+Theo sát sau lưng cô là một học sinh mới chuyển đến, vẻ ngoài vô cùng kỳ lạ.
+
+Cậu ta đeo khẩu trang đen kín mít, lại đội mũ lưỡi trai kéo thấp vành.
+
+Mọi đường nét trên gương mặt đều bị che khuất, không để lộ một kẽ hở.
+
+Cô chủ nhiệm đảo mắt một vòng khắp lớp, cuối cùng dừng lại ở chiếc bàn trống cạnh chỗ tôi: “Tống Thời Việt, từ hôm nay em tạm thời ngồi cạnh bạn Đào Lật nhé.”
+
+Dặn dò vài câu ngắn gọn xong, cô vội vã rời khỏi lớp.
+
+Nam sinh tên Tống Thời Việt lặng lẽ bước xuống ngồi vào chiếc ghế cạnh tôi, và suốt cả buổi, hai chúng tôi không nói với nhau câu nào.
+
+Trái với sự im lặng của chúng tôi, cậu ủy viên thể dục ngồi bàn trên lại hiếu kỳ đến mức không giữ nổi cái miệng.
+
+Cậu ta quay ngoắt sang phía bàn Lục Chước, nháy mắt đầy ẩn ý: “Chước ca, nhìn sang bên kia xem. Thằng nhóc mới chuyển đến trông cứ như ma ấy, che kín mít cả mặt thế kia, không lẽ bị tai nạn hủy dung rồi?”
+
+Đinh Viên ngồi ngay cạnh Lục Chước cũng nhanh miệng phụ họa: “Chắc chắn là vậy rồi. Mặt mũi mà đẹp đẽ thì việc gì phải giấu kỹ như sợ người ta nhìn thấy?”
+
+Ủy viên thể dục lắc đầu, chép miệng mỉa mai: “Nam sinh mặt ma ngồi cạnh nữ sinh béo ú. Đúng là cặp đôi trời sinh mới nổi của lớp mình.”
+
+Từ đầu đến cuối, Lục Chước vẫn thờ ơ như chẳng có chuyện gì, chỉ vô tư xoay xoay cây bút trên các ngón tay, không thốt ra một lời.
+
+Tôi và Tống Thời Việt cứ thế im lặng, nước sông không phạm nước giếng, suốt gần một tháng trời.
+
+Bản thân tôi cũng không có ý định bắt chuyện trước, vì thật sự sợ phải đối mặt lần nữa với tình huống bẽ bàng như hồi ngồi cạnh ủy viên học tập.
+
+Thế nhưng một buổi trưa sau giờ tan học, tôi vô tình liếc sang và thấy cậu ấy đang gục đầu xuống bàn, hai tay ôm chặt bụng, bờ vai run khẽ từng hồi.
+
+Do dự đắn đo một lúc, rốt cuộc tôi vẫn bước lại gần, hạ giọng hỏi dò: “Bạn... bạn bị đau dạ dày à?”
+
+Phải một lúc lâu sau, cậu ấy mới uể oải đáp một tiếng “Ừm” từ trong cổ họng.
+
+Phần gáy trắng bệch lộ ra ngoài của Tống Thời Việt đã lấm tấm mồ hôi lạnh. Nhìn bộ dạng này, rõ ràng cậu ấy đang chịu đau đến mức cực điểm.
+
+“Để mình dìu bạn xuống phòng y tế kiểm tra nhé.”
+
+May là cậu ấy không tỏ ra bài xích hay từ chối việc tôi chạm vào. Thân hình cao gần 1m9 của cậu ấy dồn gần hết trọng lượng lên người tôi.
+
+Cũng may tôi vốn là đứa con gái béo tròn, sức vóc khỏe mạnh, chứ người khác thì chắc chắn không tài nào đỡ nổi cậu ấy.
+
+Sau khi thăm khám, bác sĩ trực phòng y tế kê cho cậu ấy vài viên thuốc giảm đau, đồng thời dặn tôi tranh thủ đi mua một tô mì nước thanh đạm về cho cậu ấy lót dạ.
+
+Tôi chạy một mạch xuống căng tin mua phần mì nóng hổi rồi nhanh chóng quay lại phòng y tế.
+
+Lúc này, trong phòng chỉ còn một mình Tống Thời Việt.
+
+Cậu ấy ngồi tựa lưng vào thành ghế, đôi mắt duy nhất lộ ra ngoài khẩu trang khẽ nheo lại nhìn tôi, ánh mắt như mang chút ý vị khinh khỉnh khó đoán: “Cậu ghét tôi như vậy mà vẫn chịu ra tay cứu tôi à? Xem ra cậu cũng khá tốt bụng đấy chứ, bạn cùng bàn.”
+
+Tôi thoáng ngẩn người, mơ màng thốt lên một tiếng “Hả?” đầy khó hiểu: “Mình đâu có ghét bạn bao giờ. Chẳng qua mình cứ đinh ninh là bạn ghét mình nên mới không bắt chuyện với mình suốt thời gian qua thôi.”
+
+Cậu ấy nhướn nhẹ chân mày, tò mò hỏi lại: “Sao cậu lại nghĩ tôi ghét cậu?”
+
+Tôi ngập ngừng giây lát rồi quyết định trả lời thẳng: “Vì mình quá béo.”
+
+Tống Thời Việt bất giác bật cười khẽ, tiếng cười nghe trong trẻo và êm tai. Đôi mắt lộ ra ngoài khẩu trang cũng đẹp lạ thường, trong veo như mặt hồ mùa thu lấp lánh những gợn sóng nhẹ.
+
+Khoảnh khắc ấy, tôi bỗng thấy cậu ấy chẳng giống chút nào với lời đồn ác ý của đám bạn trong lớp, rằng cậu ấy là một kẻ quái dị bị hủy hoại dung nhan.
+
+Từ hôm đó, quan hệ giữa tôi và Tống Thời Việt dần trở nên thoải mái, tự nhiên hơn trước rất nhiều.
+
+Có điều, cậu ấy vẫn giữ những thói quen cư xử vô cùng kỳ lạ.
+
+Chưa bao giờ cậu ấy chịu tháo khẩu trang hay bỏ mũ lưỡi trai trước mặt người khác, và ngoài tôi ra, cậu ấy tuyệt đối không mở miệng nói chuyện với bất kỳ học sinh nào trong lớp.
+
+Cùng lúc ấy, cân nặng của tôi cũng bắt đầu thay đổi rõ rệt.
+
+Chẳng biết từ lúc nào, số cân của tôi đã giảm xuống còn 128.
+
+Bà nội rất hài lòng với kết quả này, bảo rằng nếu tôi kiên trì giảm thêm đến 115 cân nữa là coi như đạt chuẩn.
+
+Điều tôi không ngờ nhất là người đầu tiên tinh ý nhận ra tôi đã gầy đi lại chính là Lục Chước.
+
+Trưa hôm đó, tôi ngồi một mình trong chiếc đình nghỉ mát nhỏ ở sân trường, lặng lẽ ăn hết phần cơm thịt bò ít béo mà bà nội đã cất công chuẩn bị từ sáng.
+
+Mang theo tâm trạng chán nản vì khẩu phần nhạt nhẽo, tôi xách hộp cơm rỗng quay về lớp.
+
+Lục Chước bất ngờ sải bước đi ngang qua, đưa tay chộp chặt cổ tay tôi.
+
+Cậu ta nhíu chặt chân mày, trầm giọng: “Cậu lại bắt đầu giở trò ăn kiêng hành hạ bản thân nữa à?”
+
+Tôi cố vùng tay ra khỏi sự kìm kẹp của cậu ta, yếu ớt đáp: “Chuyện của tôi không liên quan gì đến cậu. Lục Chước, buông tay tôi ra.”
+
+Đã không buông, Lục Chước còn dùng sức kéo thẳng tôi về phía căng tin.
+
+“Cứ nhịn ăn kiêng khem kiểu đó, cơ thể cậu sẽ bị hạ đường huyết ngay. Cậu quên bài học lần trước rồi sao? Hay định ngất xỉu lăn đùng ra giữa đường cho người ta xem?”
+
+Thật quá phiền phức.
+
+Việc bị cắt giảm tinh bột đột ngột vốn đã làm tôi mệt mỏi rã rời lắm rồi.
+
+Tôi hết kiên nhẫn, buông lời cảnh cáo cuối cùng: “Cậu còn không buông ra thì tôi cắn cậu thật đấy.”
+
+Dù sao thì cũng đã lâu lắm rồi tôi chưa được nếm mùi thịt lợn.
+
+Nghe lời đe dọa trẻ con ấy, Lục Chước bất giác bật cười thành tiếng.
+
+Cậu ta từ từ nới lỏng bàn tay, thả cổ tay tôi ra, khóe môi nhếch lên đầy mỉa mai: “Cậu đúng là loại người không biết điều.”
+
+Tôi lùi lại một bước để giữ khoảng cách an toàn, nhìn thẳng vào cậu ta với vẻ điềm tĩnh lạ thường, chậm rãi nhả từng chữ: “Đồ giả vờ giả vịt.”
+
+Dứt lời, tôi dứt khoát xoay người, đi thẳng một mạch về phía tòa nhà lớp học.
+
+Giờ nghỉ trưa, trong phòng học chỉ còn lác đác vài bóng người.
+
+Tống Thời Việt cũng đang ngồi ở chỗ của mình.
+
+Tôi vừa bước vào đã thấy cậu ấy lại gục mặt xuống bàn, liền lo lắng bước tới hỏi: “Cậu lại tái phát cơn đau dạ dày nữa à?”
+
+Cậu ấy từ từ ngẩng đầu khỏi mặt bàn, đáp lại bằng một âm thanh yếu ớt.
+
+Rồi cậu ấy ngước nhìn tôi, đôi mắt đẹp khép hờ vì mệt, hàng mi dài khẽ rung: “Tôi muốn xuống phòng y tế xin thuốc uống, nhưng lại quên mất đường xuống. Lúc nãy đứng trên hành lang, tôi thấy cậu ở dưới sân, định gọi nhờ cậu chỉ đường, nhưng thấy cậu đang mải nói chuyện với một nam sinh khác nên không muốn xuống làm phiền.”
+
+Đôi mắt Tống Thời Việt lúc này như ngấn một lớp nước mỏng, trông đáng thương vô cùng: “Đào Đào, bụng tôi đau quá...”
+
+Lòng trắc ẩn trong tôi lập tức dâng trào: “Vậy để tôi chạy xuống phòng y tế xin thuốc mang lên cho cậu! Cậu cứ ngồi yên đây chờ tôi một lát.”
+
+Một tay ôm chặt bụng, Tống Thời Việt gắng gượng đứng dậy khỏi ghế: “Tôi đi cùng cậu luôn, tiện nhớ đường để lần sau tự đi.”
+
+Tôi vội đưa tay đỡ cánh tay cậu ấy, cẩn thận dìu cậu ấy từng bước xuống cầu thang, hướng về phòng y tế.
+
+Hai chúng tôi vừa xuống tới chiếu nghỉ cầu thang thì tôi vô tình chạm mặt Lục Chước đang đi ngược lên.
+
+Đúng lúc ấy, Tống Thời Việt bỗng bước hụt chân, loạng choạng đổ ập cả người vào tôi.
+
+Đầu cậu ấy nặng nề tựa vào hõm vai tôi, hơi thở nóng hổi phả ra cùng giọng nói yếu ớt: “Tôi đau quá, không còn sức bước nổi nữa. Cho tôi tựa nghỉ một lát, được không?”
+
+Tôi định mở miệng nói gì đó để trấn an, nhưng nghe tiếng rên đau đớn bật ra từ cổ họng cậu ấy, tôi thật sự không đành lòng từ chối.
+
+Ánh mắt Lục Chước đứng đối diện lập tức lạnh lẽo đến đáng sợ.
+
+Cậu ta vừa định sải bước tiến lại thì bị cậu ủy viên thể dục và Đinh Viên đi phía sau gọi giật lại.
+
+Vừa thấy tôi và Tống Thời Việt dìu nhau thân mật, ủy viên thể dục đã la lên đầy ngạc nhiên: “Ôi trời đất ơi, cô nàng béo mập với cậu nam sinh mặt ma... hai người bọn họ...”
+
+Đang tựa yếu ớt trên vai tôi, Tống Thời Việt bỗng đứng thẳng dậy như chưa từng đau.
+
+Đôi mắt cậu ấy lạnh băng nhìn chằm chằm ủy viên thể dục, giọng đều đều nhưng u ám đến đe dọa: “Cậu vừa gọi cậu ấy là gì cơ?”
+
+Ủy viên thể dục nhún vai, bất cần, chẳng để tâm tới thái độ của người đối diện: “Thì gọi là béo mập chứ còn gì nữa. Tôi nói sai sự thật à? Chẳng lẽ cậu ấy không mập thì tôi mập chắc?”
+
+Tống Thời Việt nhếch môi, nở một nụ cười lạnh lẽo: “Ừ, công nhận là cậu không mập thật. Cậu nhỏ bé lắm.”
+
+Ủy viên thể dục còn chưa kịp định thần để đáp trả câu mỉa mai sâu cay đó, tôi đã nắm chặt tay Tống Thời Việt, kéo chạy một mạch.
+
+Mãi đến khi vào được phòng y tế, tôi mới dám thở phào nhẹ nhõm: “Cảm ơn cậu đã bênh mình nhé, Tống Thời Việt. Nhưng lần sau cậu đừng dây dưa hay để ý lời cậu ta nữa. Cậu ta từng đoạt giải vô địch Taekwondo đấy, chọc giận cậu ta là chỉ có nước bị đánh nhừ tử thôi.”
+
+Tống Thời Việt mỉm cười nhẹ nhàng, nơi đáy mắt thoáng qua một tia khinh miệt lạnh lùng.
+
+Nhưng đến lúc quay sang nhìn tôi, ánh mắt cậu ấy lại dịu dàng ấm áp: “Nhưng rõ ràng cậu ta đang bắt nạt cậu mà. Đào Đào, tôi tuyệt đối không thể đứng nhìn bất kỳ ai bắt nạt cậu.”
+
+Chuyện xảy ra sau đó thật sự trùng hợp.
+
+Ngay sáng hôm sau, cậu ủy viên thể dục bước vào lớp với gương mặt chằng chịt vết bầm dập, sống mũi sưng tấy, hai hốc mắt thâm tím.
+
+“Chắc chắn không phải người trong trường mình làm. Ở cái trường này, ngoài Chước ca ra thì làm gì có thằng nào đủ trình để đè ông đây xuống đất mà đánh hội đồng như thế. Tốt nhất đừng để tao điều tra ra thằng nào đứng sau, không thì tao thề sẽ xử đẹp cả nhà nó.”
+
+Một cậu nam sinh ngồi bàn bên cạnh mất kiên nhẫn, ngắt ngang lời khoe khoang của cậu ta: “Thôi ông im bớt đi, nghe tôi kể tin sốt dẻo này trước đã. Lúc nãy tôi đi ngang văn phòng giáo viên, vô tình nghe thầy trưởng khối nói chuyện, trường mình có một cậu ấm con trai tập đoàn tài phiệt lớn đang học lớp 12. Nghe bảo cậu ta mới đi du học về, thông thạo tận ba thứ tiếng, còn nhận được giấy báo tuyển thẳng vào đại học rồi cơ. Này! Mọi người đoán thử xem nhân vật tầm cỡ đó là ai nhỉ?”
+
+Ngồi bên dưới nghe câu chuyện phiếm đó xong, tôi vừa ngẩng đầu đã bắt gặp ánh mắt trong trẻo, sạch sẽ của Tống Thời Việt đang nhìn mình.
+
+Cậu ấy đưa ngón tay thon dài chỉ vào một câu trắc nghiệm trên tờ đề thi đặt trước mặt, nở nụ cười chân thành: “Đào Đào, cậu giảng giúp mình cách làm câu này được không?”
+
+Thời gian thấm thoắt trôi, mùa đông lạnh giá dần qua, nhường chỗ cho sắc xuân ấm áp.
+
+Ngoảnh lại thì quỹ thời gian ôn luyện chỉ còn đúng một tháng nữa là tới kỳ thi đại học cam go.
+
+Để chuẩn bị chu đáo cho tiết mục văn nghệ trong lễ tốt nghiệp sắp tới, Đinh Viên, với tư cách ủy viên văn nghệ của lớp, đang thống kê số đo trang phục biểu diễn của từng người.
+
+Cô ta đứng hiên ngang trên bục giảng, cầm danh sách lần lượt gọi tên, hỏi từng người một.
+
+Khi dò đến tên tôi, cô ta cúi nhìn bảng ghi chép trên tay rồi ngẩng lên hỏi thẳng, giọng mỉa mai: “Đào Lật, trang phục của cậu phải đặt may cỡ XXL hay cỡ XXXL mới vừa đây?”
+
+Tôi tạm rời mắt khỏi tập đề luyện những câu làm sai, ngẩng lên trả lời, hơi ngượng ngùng: “Mình chỉ mặc cỡ S thôi...”
+
+Trước đây bà nội từng bảo tôi chỉ cần giảm xuống 115 cân là vừa đẹp rồi.
+
+Nhưng vì cơ thể đã quen với nhịp ăn kiêng thanh đạm nên khẩu phần hằng ngày của tôi cũng giảm đi đáng kể, cộng thêm áp lực học hành ngày càng nặng khi kỳ thi đại học cận kề.
+
+Tính đến lúc này, với chiều cao 1m62, cân nặng của tôi chỉ còn đúng 90 cân.
+
+Lời tôi vừa dứt, cả lớp bỗng rơi vào im lặng tuyệt đối.
+
+Ngay sau đó, tất cả học sinh đồng loạt quay ngoắt lại nhìn chằm chằm vào tôi.
+
+Những ánh mắt kinh ngạc, sửng sốt ấy ngầm cho tôi biết rằng, ngoài Tống Thời Việt và Lục Chước, suốt thời gian qua chẳng ai để ý đến sự thay đổi ngoạn mục trên người tôi.
+
+“Mẹ kiếp! Cô gái xinh đẹp đang ngồi kia là ai thế, có thật vẫn là Đào Lật của lớp mình không...”
+
+“Chậc, hồi trước tôi bảo rồi mà không ai tin. Đường nét khuôn mặt cậu ấy vốn đã thanh tú sẵn, chỉ cần giảm cân thành công là chắc chắn thành mỹ nhân cực kỳ xinh đẹp.”
+
+Đứng trên bục giảng, sắc mặt Đinh Viên lập tức khó coi hết sức.
+
+Những vẻ ngỡ ngàng khác nhau của đám bạn xung quanh khiến tôi hơi bối rối.
+
+Cậu ủy viên học tập, người đã im lặng không bắt chuyện với tôi suốt một thời gian dài, giờ cũng đang nhìn tôi với ánh mắt thoáng kinh ngạc sâu sắc, càng làm tôi ngượng hơn.
+
+Ánh mắt tán thưởng xa lạ này là điều từ trước đến nay tôi chưa từng trải qua.
+
+Thứ tôi đã quá quen, lại chính là những ánh nhìn kinh hãi nhắm vào khẩu phần ăn khổng lồ và thân hình đồ sộ của tôi ngày trước.
+
+Những ánh nhìn ấy thường kéo theo vô số lời cảm thán mỉa mai: “Ôi trời đất ơi, Đào Lật, một mình cậu ăn hết cả con gà quay to đùng thế cơ à!”, “Không phải chứ, suất cơm chiên đầy ắp thế kia mà cậu ăn vẫn chưa no sao? Đến tôi còn ăn không nổi nữa này.”, hay “Đào Lật! Sao cậu có thể nuốt chửng ba cái bánh bao chỉ trong đúng ba miếng cắn vậy?”
+
+Thấy tôi ngây người nhìn mình chằm chằm, cậu ủy viên học tập bất giác đỏ bừng hai mang tai.
+
+Cậu ta đưa tay lên miệng ho khẽ một tiếng cho đỡ bối rối, rồi quay sang nói lớn với Đinh Viên: “Chẳng phải vị trí hát chính cho tiết mục văn nghệ vẫn chưa chốt người sao? Theo tôi thấy, năm nay lớp mình cứ chọn Đào Lật hát chính đi.”
+
+Suốt những năm học trước, vị trí ca sĩ hát chính trong các kỳ lễ hội nghệ thuật của trường mặc định thuộc về hoa khôi của lớp là Đinh Viên.
+
+Gương mặt trang điểm kỹ càng của Đinh Viên lúc này gần như cứng đờ, không sao giữ nổi nụ cười giả tạo trên môi: “Hình như Đào Lật không cao bằng tôi, tôi sợ cậu ấy mặc không vừa bộ váy dạ hội dành cho người hát chính mất.”
+
+Ủy viên học tập vẫn thản nhiên đáp trả, không chút nể nang: “Nhưng về nhan sắc thì cậu ấy xinh hơn cậu một chút đấy. Còn chuyện váy không vừa thì lớp mình hoàn toàn có thể bỏ tiền mua một chiếc mới cho phù hợp.”
+
+Ở phía bên kia lớp, cậu ủy viên thể dục vốn luôn có thành kiến, không ưa gì tôi, bật cười lạnh lẽo, không ngồi yên được nữa.
+
+Cậu ta đứng bật dậy, lớn tiếng chất vấn ủy viên học tập: “Cậu nói vậy là có ý gì? Hồi trước thì hùa theo người ta chê bai con béo đó, giờ vừa thấy nó gầy đi một chút đã quay ngoắt sang thích nó rồi à?”
+
+Ủy viên học tập liếc nhanh về chỗ tôi ngồi, trầm giọng, mang chút ý tự giễu: “Thì sao, không được thích à? Vả lại, với bộ dạng xinh đẹp bây giờ, có khi cậu ấy còn chẳng thèm để mắt đến người như tôi nữa là.”
+
+Chẳng rõ câu nào trong cuộc đối thoại vừa rồi lại vô tình chạm trúng tim đen của Lục Chước.
+
+Cậu ta bất ngờ vung tay, ném mạnh chiếc cốc thủy tinh đang cầm xuống nền gạch. Tiếng vỡ chát chúa khiến cả lớp lập tức im phăng phắc.
+
+Lục Chước vẫn giữ vẻ bình thản, thốt ra một tiếng “À” vô cảm.
+
+Rồi cậu ta chậm rãi nhả ra hai chữ ngắn gọn: “Trượt tay.”
+
+Sự cố bất ngờ ấy cắt ngang hẳn cuộc tranh luận căng thẳng của ủy viên học tập.
+
+Lục Chước cúi xuống tự tay nhặt những mảnh thủy tinh vỡ vụn trên sàn, một cạnh sắc nhọn cứa rách lòng bàn tay cậu ta.
+
+Vậy mà gương mặt cậu ta vẫn bình tĩnh đến lạ, như thể dây thần kinh hoàn toàn không cảm nhận được chút đau đớn nào.
+
+Khi cậu ta sải bước đến đứng trước bàn học của tôi, máu đỏ tươi đã rỉ ra, chảy dọc theo đầu ngón tay, nhỏ từng giọt xuống nền lớp.
+
+Ánh mắt Lục Chước dừng khá lâu trên hộp băng cá nhân y tế đặt ở góc bàn tôi.
+
+Cậu ta trầm giọng: “Cậu cho tôi mượn tạm một miếng băng cá nhân được không? Hình như vết thương sâu quá nên máu không tự cầm được.”
+
+Tống Thời Việt ngồi cạnh tôi bất giác bật cười khẽ. Cậu ấy bất ngờ đưa tay kéo nhẹ chiếc túi đựng rác nhỏ đang treo lủng lẳng giữa hai chiếc bàn của chúng tôi.
+
+Giọng cậu ấy vang lên, đầy ẩn ý mỉa mai: “Bạn cùng bàn à, cậu nhìn cái túi rác này xem...”
+
+Cậu ấy cố tình ngưng lại một nhịp đầy kịch tính, rồi mới thản nhiên buông ba chữ ngắn gọn: “Thật biết giả bộ.”
+
+Tôi lặng lẽ thu ánh mắt khỏi Tống Thời Việt.
+
+Rồi tôi quay sang lắc đầu, dứt khoát từ chối lời đề nghị của Lục Chước.
+
+Dù cậu ta có chảy máu đến cạn kiệt thì chuyện đó cũng chẳng liên quan gì đến cuộc sống của tôi.
+
+Tôi thật sự không hiểu hôm nay cậu ta lên cơn gì mà nhất định phải tìm đến tận bàn tôi hỏi mượn đồ.
+
+Lục Chước xem ra cũng không ngạc nhiên trước phản ứng lạnh nhạt của tôi, sắc mặt cậu ta càng lúc càng nhợt nhạt, thiếu sức sống.
+
+Lúc cậu ta mở miệng lần nữa, giọng đã nhẹ bẫng hơn hẳn ban nãy: “Tôi hiểu ý cậu rồi.”
+
+Âm cuối trong câu nói của cậu ta như tan vào không khí, mỏng manh đến mức một cơn gió nhẹ thổi qua cũng có thể cuốn đi mất.
+
+Cuối cùng, tôi chính thức được cả lớp bầu làm người hát chính cho tiết mục văn nghệ trong lễ tốt nghiệp.
+
+Từ hôm đó, lần đầu tiên tên tôi xuất hiện trên diễn đàn “bức tường tỏ tình” của trường, lần đầu tiên có người chủ động chạy đến xin tài khoản WeChat, và cũng là lần đầu tiên tôi nhận được vô số ánh nhìn thiện cảm từ mọi người xung quanh, nam sinh lẫn nữ sinh.
+
+Thậm chí có một nam sinh lớp khác còn bất chấp ngại ngùng chạy sang tận cửa lớp chúng tôi vào giờ giải lao chỉ để đưa quà: “Đào Lật, lúc nãy đi ngang căng tin, tớ tiện tay mua dư một cốc trà sữa, mang sang tặng cậu này.”
+
+Theo thói quen cảnh giác cố hữu, tôi vội lắc đầu từ chối ý tốt của cậu ấy.
+
+Đúng lúc cậu nam sinh kia cúi đầu ủ rũ định xoay người đi thì Tống Thời Việt ngồi cạnh bỗng lên tiếng gọi giật lại.
+
+Cậu ấy lười biếng nghiêng đầu tựa lên một bàn tay, bàn tay còn lại khẽ kéo vạt áo đồng phục của tôi: “Đào Đào à, tự dưng tớ thấy hình như mình sắp bị hạ đường huyết rồi. Giờ tớ rất muốn uống ly trà sữa trên tay cậu bạn kia, nhưng khổ nỗi trong người chẳng mang đồng nào, biết làm sao bây giờ nhỉ?”
+
+Thật ra giọng nũng nịu của cậu ấy lúc này nghe thiếu tin cậy vô cùng.
+
+Từng câu từng chữ của cậu ấy đều ngập ý trêu chọc và khiêu khích ngầm.
+
+Tôi lập tức quay sang lắc đầu trấn an: “Không sao đâu, trong túi mình có tiền mặt đây!”
+
+Nói rồi tôi nhanh nhẹn lấy chiếc ví đựng tiền lẻ, cẩn thận đếm đủ tờ 15 tệ, đưa thẳng tới trước mặt cậu nam sinh lớp bên: “Bạn học à, mình mua lại ly trà sữa trên tay cậu được không? Bạn cùng bàn của mình đang muốn uống lắm.”
+
+Sắc mặt cậu nam sinh lúc này khó tả vô cùng.
+
+Cậu ta vừa tức giận vừa bẽ bàng, nhưng chẳng thốt ra nổi một lời trách móc nào.
+
+Ở bên Tống Thời Việt, tôi thấy rất thoải mái và dễ chịu. Dù về sau ngày càng có nhiều người chủ động bày tỏ thiện cảm với tôi, tôi vẫn kiên định giữ nguyên tắc, chỉ coi duy nhất mình cậu ấy là người bạn thân thiết nhất.
+
+Sự gắn bó khăng khít ấy dần khiến khắp khuôn viên trường lan truyền những tin đồn thất thiệt rằng tôi và cậu ấy có mối quan hệ yêu đương mập mờ.
+
+“Này, mọi người nghe tin chưa, Đào Lật, cô nàng nữ thần mới nổi của lớp 3 hóa ra có sở thích kỳ quái lắm. Nghe bảo cậu ta mê mẩn thằng nhóc mặt ma cơ đấy.”
+
+“Hôm trước tôi vô tình thấy toàn bộ khuôn mặt thật của thằng mặt ma đó một lần rồi. Đúng là bị hủy dung thật, trông kinh khủng cực kỳ.”
+
+“Chuẩn không cần chỉnh, tôi cũng từng tận mắt thấy một lần, trên mặt toàn sẹo bỏng lồi lõm đáng sợ. Không hiểu sao một người xinh xắn như Đào Lật lại có thể thích hôn lên một khuôn mặt ghê rợn như thế nhỉ?”
+
+Rõ ràng từ ngày chuyển đến đây, Tống Thời Việt chưa bao giờ tháo khẩu trang và mũ lưỡi trai trước mặt người lạ nào.
+
+Đến cả giờ nghỉ trưa ăn uống, cậu ấy cũng luôn chọn ngồi một mình ở góc khuất để tránh ánh nhìn của người khác.
+
+Tôi thầm nghĩ, nếu không dính líu đến tôi thì chắc chắn cậu ấy đã không phải vô cớ hứng chịu những lời bịa đặt ác ý và cay nghiệt từ đám đông như vậy.
+
+Mang nỗi áy náy ấy, tôi bắt đầu chủ động giữ khoảng cách và cố ý xa lánh cậu ấy.
+
+Sự thay đổi thái độ đột ngột của tôi nhanh chóng bị Tống Thời Việt tinh ý nhận ra.
+
+Trong một buổi tự học sáng yên tĩnh, sau quãng im lặng kéo dài đến ngạt thở, cậu ấy bất chợt lên tiếng phá vỡ bầu không khí: “Đào Đào, nếu thấy phiền phức thì cậu hoàn toàn có thể xin chuyển chỗ ngồi khác mà.”
+
+Tôi thoáng ngẩn người, vội quay sang nhìn cậu ấy, bối rối: “Hả? Sao tự dưng cậu lại nói vậy?”
+
+Cậu ấy lặng lẽ ngả lưng tựa hẳn vào thành ghế, đôi mắt đẹp cụp xuống đầy cô độc, giọng mang chút ý vị tự khinh miệt bản thân mà có lẽ chính cậu ấy cũng không nhận ra: “Tớ quen sống cô độc một mình từ lâu rồi. Cậu thật sự không cần tự hạ thấp mình để dính líu vào một kẻ mang tiếng xấu như tớ đâu. Người ngoài kia ai cũng bảo tớ là quái vật vừa xấu xí vừa ghê tởm, không xứng ngồi gần một người tốt như cậu. Đào Đào, tốt nhất cậu nên chuyển sang ngồi với bạn cùng bàn khác đi...”
+
+Tôi lập tức cắt ngang dòng suy nghĩ tiêu cực của cậu ấy: “Những lời độc địa đó là ai nói ra thế?”
+
+“Chuyện đó không còn quan trọng nữa đâu.” Cậu ấy nhếch môi, nở một nụ cười nhạt nhẽo.
+
+Ban đầu, Tống Thời Việt nhất quyết im lặng, không muốn tiết lộ cho tôi biết danh tính những kẻ đứng sau đặt điều.
+
+Nhưng trước sự gặng hỏi kiên quyết của tôi, cậu ấy đành miễn cưỡng đọc ra vài cái tên cụ thể.
+
+Những người này tôi đều có ấn tượng khá rõ, vì họ đều là các nam sinh từng chủ động chạy đến bày tỏ thiện cảm với tôi rồi bị tôi từ chối.
+
+Trong quãng thời gian khó khăn trước đây, Tống Thời Việt luôn âm thầm đứng ra bênh vực tôi mỗi khi có kẻ mở miệng chê ngoại hình béo ú của tôi.
+
+Bây giờ, cuối cùng cũng đến lượt tôi phải làm một điều gì đó xứng đáng để bảo vệ lại cậu ấy.
+
+Tôi chủ động tìm gặp riêng từng nam sinh có tên trong danh sách, thẳng thắn từ chối tình cảm của họ thêm một lần nữa, đồng thời nghiêm giọng cảnh cáo rằng nếu còn dám tiếp tục tung tin đồn bôi nhọ người khác thì tôi sẽ lập tức trình báo cảnh sát.
+
+Biết được hành động bảo vệ quyết liệt này của tôi, Tống Thời Việt lặng lẽ đưa tay chống lên trán, che khuất đôi mắt, hai bờ vai khẽ run rẩy trong im lặng suốt một lúc lâu.
+
+Nhìn bộ dạng đó, tôi thầm đoán chắc hẳn cậu ấy đã bật khóc vì quá tủi thân.
+
+Tôi nhẹ nhàng vỗ lên vai cậu ấy, dịu dàng an ủi: “Từ giờ chắc chắn sẽ không còn ai dám nói xấu cậu nữa đâu, cậu đừng sợ nhé.”
+
+Nghe lời an ủi của tôi, hai bờ vai cậu ấy dường như còn run dữ dội hơn trước.
+
+Tôi tự tin suy đoán rất hợp lý: chắc chắn Tống Thời Việt đã bị hành động nghĩa hiệp của tôi làm cho cảm động đến rơi nước mắt.
+
+Sau lần cảnh cáo đó cho đến tận ngày kỳ thi đại học khép lại, cuộc sống học đường của tôi hoàn toàn yên bình, không phát sinh thêm phiền phức nào.
+
+Chuyện duy nhất khiến học sinh trong lớp bàn tán xôn xao trước thềm kỳ thi quan trọng là tin Lục Chước và Đinh Viên đã đường ai nấy đi.
+
+Trưa hôm ấy, khi tôi và Tống Thời Việt đang sóng bước phía trước hành lang, từ phía sau bỗng vang lên giọng an ủi nhiệt tình của cậu ủy viên thể dục: “Anh Chước à, anh đừng buồn bã ủ rũ nữa. Chia tay người này thì chắc chắn người sau sẽ tốt hơn thôi.”
+
+Lục Chước giữ vẻ mặt lạnh tanh, từ tốn sải bước đi ngang chỗ tôi đứng. Đúng lúc lướt qua tôi, ánh mắt cậu ta hướng về một khoảng không xa xăm, rồi lạnh nhạt buông một câu: “Tôi có gì mà phải buồn? Thật lòng mà nói thì từ đầu đến cuối tôi chưa từng thích cô ta.”
+
+Nghe câu đó, Tống Thời Việt đang đi bên cạnh tôi bỗng giơ tay chỉ thẳng về phía khoảng sân rộng trước mặt, khóe môi nhếch lên vô cảm: “Này bạn cùng bàn. Hình như ở đằng kia có con chó hoang nào đang sủa bậy thì phải.”
+
+Thi đại học xong, tôi về nhà tự đối chiếu đáp án trên mạng, thấy bài làm khá khả quan, điểm cao hơn cả mức tôi kỳ vọng ban đầu.
+
+Ngay hôm sau khi hệ thống công bố điểm thi, cô chủ nhiệm nhờ lớp trưởng đứng mũi chịu sào tổ chức buổi tiệc liên hoan chia tay cuối cùng cho cả lớp.
+
+Tối hôm diễn ra bữa tiệc, tôi vừa bước tới cổng nhà hàng thì bất ngờ chạm mặt Lục Chước đang đứng tựa lưng vào một gốc cây lớn bên đường, kẽ ngón tay kẹp điếu thuốc đang lập lòe lửa đỏ.
+
+Ánh mắt đầy tâm sự của cậu ta dừng trên người tôi khá lâu, khiến tôi vô cùng gượng gạo, không thoải mái.
+
+Tôi quyết định vờ như không thấy cậu ta, lặng lẽ đi vòng qua để vào thẳng sảnh tiệc.
+
+Ai ngờ Lục Chước lại bất ngờ vươn tay túm chặt cổ tay tôi, giật mạnh một cái. Tôi mất thăng bằng, ngã nhào về phía trước, lưng đập thẳng vào lồng ngực rắn chắc của cậu ta.
+
+“Cậu bị điên hay phát bệnh gì thế hả?”
+
+Tôi giận dữ giơ tay định giáng cho cậu ta một cái tát, nhưng Lục Chước chẳng thèm liếc nhìn đã nhanh nhẹn bắt gọn cổ tay tôi, giữ chặt.
+
+Cậu ta cúi nhìn tôi từ trên cao, khóe môi nhếch lên thành một nụ cười gượng, hoàn toàn không có chút vui nào: “Có phải dù lúc này tôi hạ mình cầu xin thế nào, cậu cũng tuyệt đối không cho tôi một cơ hội sửa sai đúng không?”
+
+Tôi né tránh ánh nhìn trực diện đầy bức bách của cậu ta, lạnh lùng đáp: “Tôi hoàn toàn không hiểu cậu đang lảm nhảm cái gì.”
+
+“Đừng giả vờ ngây ngô nữa.”
+
+Lục Chước cười chua chát: “Mọi chuyện cậu đều hiểu rõ mồn một mà.”
+
+Cậu ta đưa tay nâng cằm tôi lên, ép tôi ngẩng mặt đối diện thẳng với ánh mắt cậu ta: “Chắc chắn cậu cũng thừa biết, câu hôm trước tôi nói là chưa từng thích Đinh Viên, thực chất là cố tình nói lớn cho cậu nghe thấy.”
+
+Tôi mím chặt môi, im lặng, không còn vùng vẫy như lúc đầu.
+
+Sau một khoảng lặng kéo dài, tôi lấy lại bình tĩnh, ngước mắt nhìn thẳng vào cậu ta: “Đúng vậy, những điều đó tôi đều biết. Tôi không chỉ biết mục đích câu nói ấy của cậu, mà còn biết từ rất lâu trước kia cậu đã có tình cảm với tôi. Nếu không tự tin vào cảm nhận đó, năm ấy tôi đã chẳng dại dột tự rước nhục vào thân mà tỏ tình với cậu.”
+
+Quay ngược về lần đầu tôi quyết tâm giảm cân, khi ấy tôi đã giấu kín mọi người để âm thầm thực hiện kế hoạch của riêng mình.
+
+Tôi chọn phương pháp nhịn ăn tiêu cực, phản khoa học, thậm chí bỏ cả xe buýt mà tự đi bộ quãng đường dài đến trường mỗi ngày để ép cân xuống nhanh nhất có thể. Hy vọng duy nhất của tôi là mặc vừa chiếc váy xinh đẹp mình yêu thích bấy lâu, để tự tin tỏ tình với Lục Chước.
+
+Thế nhưng sự tinh ý của cậu ta đã sớm nhận ra sắc mặt tôi tái nhợt bất thường, cùng thói quen luôn ôm chặt bụng vì đau.
+
+Đúng lúc cậu ta chuẩn bị ra sân chơi bóng rổ cùng cậu ủy viên thể dục và đám bạn thân, cậu ta bỗng dừng bước, nhíu chặt chân mày quay sang hỏi tôi: “Cậu đến kỳ kinh nguyệt à?”
+
+Tôi vội lắc đầu phủ nhận, gượng cười trả lời qua loa cho xong chuyện: “Không có gì nghiêm trọng đâu, chỉ hơi nhói một chút thôi, nghỉ một lát là hết ấy mà.”
+
+Lục Chước nhất quyết không bỏ qua dễ dàng như vậy, khăng khăng đòi đưa tôi xuống phòng y tế hoặc đến bệnh viện kiểm tra. Trước sự ép hỏi gắt gao ấy, tôi đành thú nhận với cậu ta rằng có lẽ do tôi nhịn ăn quá độ nên mới đau dạ dày.
+
+Nghe xong lời thú nhận của tôi, chân mày cậu ta càng nhíu chặt hơn.
+
+Lục Chước lập tức lấy cớ đưa bạn học bị ốm đi bệnh viện để xin giáo viên cho nghỉ tiết, rồi trực tiếp dẫn tôi ra cổng trường đi ăn.
+
+Cậu ta nắm chặt cổ tay tôi, sải bước đi phía trước, khóe môi nhếch lên nụ cười lạnh lẽo: “Cậu coi trọng ánh mắt đánh giá của người ngoài đến mức này cơ à? Thà tự hành hạ bản thân, nhịn đói đến chết, chứ nhất quyết không chịu ăn uống đàng hoàng sao?”
+
+Lúc đó tôi đói lả, đầu óc quay cuồng, hoa mắt chóng mặt nên không nghe rõ cậu ta đang trách điều gì.
+
+Tôi chỉ vô thức gật đầu theo quán tính: “Đúng vậy đấy.”
+
+Phản ứng cam chịu của tôi khiến Lục Chước giận thật sự, bàn tay đang nắm cổ tay tôi bất giác siết chặt hơn.
+
+Nhưng sau một hồi đấu tranh với bản thân, cậu ta vẫn chọn nhượng bộ trước sự bướng bỉnh của tôi. Cố nén cơn giận đang bốc hỏa trong lòng, cậu ta gằn giọng: “Cậu có thể thôi cái trò nhịn ăn hành hạ mình chết tiệt đó đi được không? Sau này hễ ai dám mở miệng đùa cợt về thân hình cậu, tôi sẽ tự tay xử lý kẻ đó thay cậu, như vậy đã được chưa?”
+
+Tôi nghe vậy chỉ nhếch môi cười gượng, nhỏ giọng: “Chẳng phải ngay cả cậu cũng chê tôi béo ú sao? Với bộ dạng tròn quay thế này, trông tôi chẳng phải... rất xấu xí hay sao?”
+
+Nghe câu hỏi tự ti ấy, bước chân Lục Chước bất ngờ khựng lại giữa đường.
+
+Cậu ta vẫn không buông bàn tay đang nắm tay tôi, từ từ xoay người lại đối diện với tôi.
+
+Cậu ta hơi cúi người, ghé sát mặt tôi, chăm chú quan sát từng đường nét trên mặt tôi nghiêm túc như đang giải bài vật lý khó nhất cuối đề thi: “Tôi quan sát kỹ lắm rồi.”
+
+Giọng cậu ta hoàn toàn không có chút đùa cợt: “Trông rất dễ thương. Mọi đường nét đều rất dễ thương. Không phải kiểu đáng yêu tròn trịa vì mũm mĩm đâu, mà là đường nét ngũ quan bẩm sinh.”
+
+Lục Chước khẳng định chắc nịch: “Ngũ quan trên mặt cậu thật sự rất đẹp.”
+
+Vẻ nghiêm túc của cậu ta lúc ấy chẳng khác nào học sinh gương mẫu đang trả lời câu hỏi kiểm tra của giáo viên.
+
+Ngay khoảnh khắc rung động đó, tôi nhận ra tình cảm thầm kín dành cho Lục Chước đang lớn dần từng ngày, không cách nào kìm lại.
+
+Tôi lấy hết dũng khí nắm chặt lại bàn tay ấm áp của cậu ta, lần đầu tiên trong đời cố bước ra khỏi vũng lầy tăm tối của sự tự ti, mặc cảm.
+
+Thế nhưng rồi...
+
+Chỉ một giây ngắn ngủi sau đó, chính đôi tay ấy lại tàn nhẫn đẩy tôi rơi ngược xuống vực sâu.
+
+Và trong suốt quãng thời gian đằng đẵng sau biến cố ấy, tôi đau đến mức không thể tự đứng dậy nổi nữa.
+
+Hàng mi dài của Lục Chước khẽ rung lên đầy bất lực.
+
+Cậu ta từ từ nới lỏng bàn tay đang kìm chặt cổ tay tôi: “Đúng vậy... Tôi thừa nhận mình đã thích cậu từ rất lâu rồi. Nhưng cái giá của việc công khai ở bên cậu là quá nhiều áp lực nặng nề, từ những ánh mắt kỳ thị soi mói đến vô vàn lời chế giễu mỉa mai của đám đông xung quanh...”
+
+“Cho nên lúc này, cậu cũng không có tư cách gì để mở miệng đòi tôi phải ban cho cậu một cơ hội nữa.”
+
+Tôi không còn kiên nhẫn nghe thêm bất kỳ lời thổ lộ muộn màng vô nghĩa nào từ miệng cậu ta, liền thẳng thừng ngắt lời.
+
+Tôi dứt khoát xoay người bỏ đi. Khi đã bước ra xa được vài mét, bên tai tôi vẫn còn loáng thoáng giọng nói trầm thấp của Lục Chước vọng lại từ phía sau.
+
+Có lẽ chính cậu ta cũng tự ý thức được lời biện minh của mình lúc này chẳng còn chút sức thuyết phục. Giọng cậu ta hạ rất thấp, như đang tự lẩm bẩm độc thoại với lương tâm của mình: “Nhưng sự thật là tôi thích cậu nhiều hơn bất kỳ cô gái nào khác trên đời.”
+
+Đứng bên ngoài hít thở sâu một lúc để dẹp bớt cảm xúc xáo trộn trong lòng, tôi mới đưa tay đẩy cửa phòng tiệc bước vào.
+
+Tôi đảo mắt nhìn khắp bàn tiệc ồn ào, nhưng vẫn chưa thấy bóng dáng Tống Thời Việt đâu.
+
+Vừa trông thấy tôi, cô chủ nhiệm đã nở nụ cười tươi rói, nhiệt tình vẫy tay gọi: “Đào Lật đến rồi đấy à, kỳ thi vừa rồi em làm bài xuất sắc lắm. Mau qua đây ngồi cạnh cô đi.”
+
+Từ lúc tôi bước vào phòng, sắc mặt Đinh Viên ngồi ở góc bàn đã khá âm u, khó chịu.
+
+Chẳng rõ trong đầu cô ta nảy ra ý đồ xấu xa gì mà khóe môi bỗng nhếch lên nụ cười mỉa mai, rồi cô ta lớn tiếng nói với cả bàn: “Mọi người đừng thấy Đào Lật học giỏi mà tưởng cậu ấy ngoan nhé. Thực ra sau lưng thầy cô, cậu ấy đã lén yêu đương sớm từ lâu rồi đấy!”
+
+Tôi quay sang nhìn cô ta, vừa khó hiểu vừa khinh bỉ: “Cậu ăn nói hồ đồ cái gì thế hả?”
+
+Đinh Viên lập tức làm ra vẻ vô tội giả tạo: “Dù sao giờ mình cũng tốt nghiệp cấp ba rồi, chuyện cũ nói ra đâu còn ảnh hưởng gì nữa. Đào Lật, cậu đừng quá để tâm nhé.”
+
+Tôi bất giác bật cười vì sự trơ trẽn của cô ta, vừa định giải thích cho rõ thì cô chủ nhiệm ngồi bên cạnh đã vội ngắt lời: “Cái gì cơ? Em bảo Đào Lật yêu sớm với ai?”
+
+“Thì chính là bạn cùng bàn của cậu ấy, Tống Thời Việt đấy ạ.”
+
+Đinh Viên vừa dứt lời, cô chủ nhiệm trừng lớn hai mắt kinh ngạc, đến mức đôi kính cận trên sống mũi như muốn bật tung ra ngoài.
+
+Thấy giáo viên sững sờ như vậy, Đinh Viên càng đắc ý, thỏa mãn: “Cô thử nghĩ xem, một học sinh ưu tú, gương mẫu như Đào Lật sao lại mù quáng đi yêu một cậu học sinh vừa học kém vừa có tác phong đạo đức không đứng đắn như thế chứ.”
+
+Cô chủ nhiệm nhíu chặt chân mày, quay sang nhìn Đinh Viên bằng ánh mắt đánh giá vô cùng kỳ lạ.
+
+Mải công kích nên Đinh Viên không nhận ra sự khác thường đó, vẫn tiếp tục lớn tiếng khiêu khích tôi: “Này Đào Lật, hay vì bạn trai cậu xấu quá nên cậu nhục nhã không dám thừa nhận trước mặt mọi người? Lát nữa cậu bảo cậu ta tháo cái khẩu trang đen kia ra đi, cho cả lớp mở mang tầm mắt chiêm ngưỡng những vết sẹo bỏng kinh dị trên mặt cậu ta nào.”
+
+So với việc cô ta cố ý lan truyền tin đồn thất thiệt về quan hệ giữa tôi và Tống Thời Việt, điều khiến tôi phẫn nộ hơn cả là hành vi bịa đặt bôi nhọ danh dự của cậu ấy.
+
+Tôi lạnh lùng nhìn thẳng vào mắt cô ta, vặn hỏi: “Đinh Viên, từ trước đến giờ cậu đã bao giờ tận mắt thấy vết sẹo bỏng nào trên mặt Tống Thời Việt chưa?”
+
+Bị hỏi vặn bất ngờ, cô ta nghẹn họng, lúng túng: “Thì... thì tôi chưa từng trực tiếp nhìn thấy...”
+
+“Chưa từng tận mắt thấy mà cậu cũng dám khẳng định chắc nịch như thật thế à?”
+
+“Thì ai trong trường cũng đồn như vậy mà.”
+
+Tôi bình thản gật đầu, áp dụng ngay công thức suy luận vô lý mà tôi vừa học được từ chính miệng cô ta: “Nếu nói vậy thì ai trong trường cũng đồn rằng việc cậu đạt hạng ba trong kỳ thi năng khiếu nghệ thuật vừa qua hoàn toàn là nhờ hối lộ tiền bạc, đi cửa sau. Theo đúng logic của cậu, tin đồn động trời đó cũng là sự thật hiển nhiên phải không?”
+
+Đinh Viên lập tức biến sắc, hoảng loạn tột độ, gào lên: “Kẻ nào dám ăn nói bậy bạ, đặt điều vu khống tôi thế hả?!”
+
+Cô ta hoảng hốt như ruồi mất đầu, đảo mắt nhìn quanh khắp bàn tiệc, cố tìm trên gương mặt những người xung quanh dấu hiệu của kẻ đã làm lộ bí mật động trời ấy.
+
+Bầu không khí trong phòng tiệc lúc này trở nên ồn ào, hỗn loạn.
+
+Ở phía bên kia bàn, một nhóm học sinh khác đang thảo luận sôi nổi, thậm chí còn kéo cả cô chủ nhiệm vào để tra hỏi: “Cô ơi, hồi trước em vô tình nghe lỏm thầy trưởng khối nói chuyện với cô về một cậu ‘Thái tử gia’ giàu có nào đó đang học ở khối mình. Rốt cuộc là học sinh lớp nào thế ạ? Tên thật của cậu ấy là gì vậy cô?”
+
+“Không biết cậu ta có đẹp trai phong độ không nhỉ?”
+
+“Chắc chắn là đẹp trai ngời ngời rồi, Thái tử gia của tập đoàn lớn cơ mà.”
+
+Cô chủ nhiệm bị đám học trò vây quanh hỏi dồn dập, bận xoay xở không kịp mở miệng trả lời.
+
+Phòng tiệc càng lúc càng náo nhiệt ồn ào, âm thanh hỗn tạp đến mức không nghe rõ nổi tiếng nói riêng lẻ nào.
+
+Cho đến khi cánh cửa gỗ của phòng tiệc bất ngờ bị ai đó đẩy mở từ bên ngoài.
+
+Cả không khí náo nhiệt trong phòng lập tức rơi vào tĩnh lặng tuyệt đối.
+
+Mọi ánh mắt đồng loạt đổ dồn về phía chàng trai trẻ đang đứng sừng sững ngay ngưỡng cửa, gương mặt tuấn tú tinh xảo, vóc dáng cao ráo hoàn mỹ, cuốn hút như một ngôi sao điện ảnh bước ra từ màn ảnh rộng.
+
+Cô nữ sinh ngồi gần cửa nhất bất giác đỏ bừng mặt vì ngượng, ngập ngừng hỏi: “Xin hỏi... cậu đến đây tìm ai vậy ạ?”
+
+Cô chủ nhiệm đứng gần đó khẽ thở phào, mỉm cười đầy ẩn ý giải đáp: “Cả lớp không nhận ra người quen sao? Nhân vật bí ẩn mà nãy giờ các em bàn tán sôi nổi đang đứng ngay trước mặt các em đấy.”
+
+Đinh Viên đứng chết trân tại chỗ, không tài nào tin nổi những gì đang diễn ra trước mắt, kinh ngạc thốt lên: “Cậu ta... là Tống Thời Việt sao?!”
+
+Ở phía bên kia bàn tiệc, một nam sinh cũng thất thanh kêu lên: “Cậu ấy chính là vị Thái tử gia truyền thuyết đó sao?? Khoan đã, rốt cuộc có chuyện động trời gì đang xảy ra vậy?”
+
+“Chàng trai cực phẩm đẹp như minh tinh này lại chính là Tống Thời Việt, đồng thời cũng là Thái tử gia duy nhất của tập đoàn tài phiệt, người thông thạo ba thứ tiếng và đã nhận suất đặc cách tuyển thẳng vào đại học từ sớm??”
+
+Tôi vẫn đứng chết lặng vì quá choáng váng thì cô chủ nhiệm đã mỉm cười đưa tay đẩy nhẹ lưng tôi, tiến về phía Tống Thời Việt: “Đây rồi, giới thiệu với mọi người, đây chính là bạn trai của em Đào Lật.”
+
+Cú sốc tột độ ập đến, đầu óc tôi trống rỗng như vừa bị sét đánh trúng đỉnh đầu.
+
+Tống Thời Việt cúi nhìn tôi, lười biếng nhướng đôi chân mày thanh tú, khẽ “Ừm” một tiếng trầm ấm trong cổ họng: “Tôi đồng ý rồi.”
+
+“?”
+
+Cậu ta vừa nói đồng ý cái chuyện quái quỷ gì cơ chứ?
+
+Cả phòng tiệc như muốn nổ tung vì tiếng xôn xao bàn tán không ngớt.
+
+“Hèn gì, thảo nào lần trước lúc tớ đi phát bài kiểm tra, tớ thấy cậu ấy làm đúng gần hết phần trắc nghiệm, chỉ có phần tự luận là chẳng thèm viết chữ nào, chỉ ghi mỗi đáp án cuối cùng. Hồi đó tớ còn ngây thơ tưởng cậu ấy chép bài của người khác nữa chứ...”
+
+“Hồi trước tớ đã để ý đôi mắt của Tống Thời Việt đẹp xuất sắc rồi, còn đoán chắc người có đôi mắt ấy không thể nào xấu được!”
+
+“Giờ nhớ lại mới thấy, trước đây cậu ấy từng đi một đôi giày phiên bản giới hạn giống hệt của thần tượng bóng rổ mà tớ hâm mộ. Vậy mà lúc đó tớ cứ khăng khăng chê cậu ấy đi hàng giả kém chất lượng...”
+
+Bữa tiệc liên hoan chia tay cứ thế trôi qua giữa vô vàn tiếng xuýt xoa kinh ngạc và ngưỡng mộ không dứt của cả lớp.
+
+Trên đường Tống Thời Việt lái xe đưa tôi về nhà sau buổi tiệc, anh kiên nhẫn giải đáp tường tận mọi thắc mắc đang chất chứa trong lòng tôi.
+
+Hóa ra lúc đầu anh phải đeo khẩu trang kín mít, đội mũ lưỡi trai cả ngày là vì mới dính vào một trận đánh nhau bên ngoài, vết bầm tím trên mặt chưa kịp lành hẳn.
+
+Về sau vết thương đã khỏi, anh chỉ đơn giản là quá quen với việc che chắn kín đáo như thế nên lười không muốn thay đổi.
+
+Còn lý do thật sự khiến anh dù đã nắm chắc suất đặc cách vào trường đại học danh giá mà vẫn cất công thi tốt nghiệp căng thẳng, Tống Thời Việt nhếch môi cười đầy thích thú, nhìn tôi bằng ánh mắt thâm tình: “Tất cả chỉ vì anh muốn cùng em vào chung một trường đại học đấy, bạn gái nhỏ à.”
+
+Được anh chủ động nhắc đến danh xưng thân mật ấy, tôi mới sực nhớ ra sự hiểu lầm tai hại ở bữa tiệc lúc nãy.
+
+Tôi vội giải thích: “Thật ra chuyện lúc nãy là do anh hiểu lầm rồi, tất cả là do Đinh Viên cố tình bịa ra để...”
+
+“Đây là lần đầu tiên trong đời anh chính thức yêu đương với một người con gái.”
+
+Trong đôi mắt dịu dàng của Tống Thời Việt lúc này ánh lên những tia sáng lấp lánh, mờ nhạt.
+
+Dáng vẻ trầm lặng của anh trông ngoan ngoãn và yếu đuối vô cùng: “Trong gia tộc vốn chẳng có mấy ai thật lòng thương anh. Từ nhỏ anh đã luôn bị đem ra so sánh với người khác, phải gồng mình sống dưới áp lực nặng nề. Vì thế mà anh cứ liên tục bị chính người thân ruồng bỏ. Lần đầu bị người thân ruột thịt bỏ rơi hồi còn nhỏ, anh đã tuyệt vọng nghĩ quẩn mà tự sát một lần, nhưng trải qua nhiều lần như vậy thì sau này cũng dần chai sạn, quen rồi.”
+
+Dù Tống Thời Việt cố kể bằng giọng bình thản như không có chuyện gì, tôi vẫn tinh ý nhận ra nỗi u tối và cô độc không sao che giấu nổi ẩn sâu trong đáy mắt anh.
+
+Nghe xong câu chuyện quá khứ đau lòng ấy, sống mũi tôi bất giác cay xè.
+
+Thì ra cuộc sống giàu sang nhung lụa trong những gia đình hào môn cũng ẩn chứa nhiều góc khuất khắc nghiệt và đau khổ đến thế.
+
+Anh tinh ý liếc thấy hốc mắt tôi dần đỏ hoe, liền dịu dàng giơ tay lau giọt nước mắt nơi khóe mắt tôi, khẽ mỉm cười trấn an: “Đừng vì chuyện quá khứ của anh mà đau lòng như vậy. Tính đến hôm nay, đây là lần đầu tiên trong đời anh được một người kiên định đứng ra chọn và bảo vệ, không phải chịu cảnh bị bỏ rơi như trước nữa. Chỉ bấy nhiêu thôi là anh đã thấy mãn nguyện lắm rồi.”
+
+Có vẻ suốt bao năm qua, Tống Thời Việt đã quá quen với việc tự đặt mình vào vị thế thấp kém, thiệt thòi đến tột cùng như vậy.
+
+Chính sự cam chịu lặng lẽ ấy lại là điều khiến người nghe đau xót và day dứt nhất.
+
+Tôi mím chặt môi cố nén cảm xúc, nhưng những giọt nước mắt ấm nóng vẫn không sao ngăn được, cứ thế lăn dài trên má.
+
+Tống Thời Việt nhẹ nhàng kéo tôi ôm trọn vào lòng, bàn tay ấm áp dịu dàng vuốt ve mái tóc sau đầu tôi: “Đừng khóc nữa mà, Đào Đào.”
+
+Rồi anh bất chợt nhắc lại câu chuyện dang dở ban nãy, chậm rãi hỏi: “Đúng rồi, lúc nãy em định nói là anh hiểu lầm chuyện gì cơ?”
+
+Toàn thân tôi bỗng sững lại, cứng đờ, những giọt nước mắt nơi khóe mi chực rơi mà chưa kịp rơi.
+
+Tôi vội chớp mắt liên tục để giấu sự bối rối.
+
+Hít sâu vài hơi lấy lại bình tĩnh, cuối cùng tôi mới cứng ngắc thốt ra câu trả lời: “Không... không có hiểu lầm gì hết... Bạn, bạn trai.”
+
+Trong tình cảnh nhạy cảm thế này mà tôi dám phủ nhận mối quan hệ, chắc chắn Tống Thời Việt sẽ đau lòng đến mức chạy thẳng ra cầu nhảy sông tự tử mất.
+
+Suy cho cùng, nội tâm anh ấy đã quá thiếu thốn tình yêu thương và sự quan tâm chân thành rồi.
+
+Hơn nữa, bản thân tôi cũng mơ hồ cảm nhận được thứ tình cảm mình dành cho Tống Thời Việt từ lâu đã mang một nét đặc biệt khác lạ.
+
+Thôi thì cứ thử mở lòng bước vào mối quan hệ yêu đương với anh một lần xem sao cũng được.
+
+Thành phố chúng tôi sống vốn là trung tâm giáo dục, quy tụ rất nhiều trường đại học danh tiếng đứng đầu cả nước.
+
+Trường đại học danh giá mà Tống Thời Việt nhận được suất đặc cách và trường mục tiêu mà tôi đăng ký nguyện vọng có thứ hạng đào tạo gần như tương đương nhau.
+
+Vì lẽ đó, khi anh quyết định bỏ suất tuyển thẳng ban đầu để nộp hồ sơ xét tuyển vào cùng trường với tôi, gia đình vốn nổi tiếng khắt khe của anh cũng không truy cứu hay ngăn cản gì thêm.
+
+Trải qua một kỳ nghỉ hè dài êm đềm, tôi đã hoàn toàn quen và chấp nhận vai trò bạn gái chính thức của Tống Thời Việt.
+
+Anh là một người bạn trai vô cùng tinh tế, biết cách tiến hành mọi thứ tuần tự từng bước.
+
+Cho đến lúc này, hành động thân mật nhất anh từng làm với tôi cũng chỉ là mỗi tối lái xe đưa tôi về tận cổng nhà, rồi cúi xuống đặt lên trán tôi một nụ hôn phớt đầy trân trọng.
+
+Ngoài tính cách hơi bám người yêu một chút, ở anh gần như không tìm ra khuyết điểm nào đáng chê trách.
+
+Ngày đầu tiên làm thủ tục nhập học đại học, tôi nhanh chóng gỡ bỏ mọi ảo tưởng màu hồng về cuộc sống sinh viên tự do.
+
+Trong ba cô bạn cùng phòng ký túc xá mới của tôi, có hai người tỏ ra lạnh nhạt, cố tình phớt lờ lời chào hỏi làm quen nhiệt tình của tôi.
+
+Còn cô bạn cùng phòng duy nhất còn lại...
+
+Chẳng ai khác ngoài kẻ thù cũ Đinh Viên.
+
+Nhờ có kỹ năng múa chuyên nghiệp, cô ta giành được điểm cộng ưu tiên rất lớn trong kỳ thi năng khiếu, nên việc cô ta thuận lợi trúng tuyển vào trường đại học này cũng chẳng có gì đáng ngạc nhiên.
+
+Trái hẳn với tâm trạng tiêu cực như có đám mây đen phủ trên đầu tôi lúc này, vừa thấy tôi bước vào phòng, Đinh Viên đã nở nụ cười mỉm đầy ẩn ý: “Trái đất này đúng là tròn thật đấy, trùng hợp quá cơ.”
+
+“...” Thật ra chẳng có chút gì gọi là trùng hợp ở đây cả.
+
+Theo thống kê hằng năm, hơn 80% học sinh tốt nghiệp trường cấp ba của chúng tôi chọn ở lại học tại các trường đại học trong thành phố.
+
+Vì thế, chuyện tình cờ gặp lại bạn học cũ ngay trong khuôn viên đại học cũng chẳng có gì quá lạ.
+
+Thế nhưng trên đời vẫn có những sự trùng hợp ngẫu nhiên khiến người ta vừa đau đầu vừa phiền phức.
+
+Chẳng hạn tối hôm đó, trong lúc tôi và Tống Thời Việt ngồi ăn tối cùng nhau, anh thản nhiên báo một tin động trời: Lục Chước cũng đỗ vào trường này và học cùng chuyên ngành với anh.
+
+Thở dài chán nản một hồi, tôi mới sực nhớ chiến tích Lục Chước từng đánh nhau giỏi đến mức hạ gục cả cậu ủy viên thể dục cao to, liền vội căn dặn Tống Thời Việt: “Sau này ở lớp, anh tuyệt đối đừng xảy ra xung đột hay cãi vã gì với Lục Chước khi chỉ có một mình nhé, sức anh không đánh lại anh ta đâu. Nếu anh ta dám kiếm chuyện bắt nạt anh thì anh cứ báo thẳng với giảng viên phụ trách lớp. Còn nếu anh ta quá đáng hơn nữa thì hai đứa mình gọi cảnh sát giải quyết.”
+
+Lúc này Tống Thời Việt đang tỉ mỉ gắp từng miếng cà rốt trong bát cơm ra giúp tôi.
+
+Anh không ngẩng đầu, chỉ chậm rãi hỏi lại: “Sao em biết chắc anh không đánh lại cậu ta?”
+
+Tôi thầm nghĩ chắc Tống Thời Việt vẫn chưa biết Lục Chước hung hăng và lợi hại đến mức nào.
+
+Vì chuyện này liên quan trực tiếp đến sự an toàn của anh, tôi nghiêm túc đặt đũa xuống bàn, nhấn mạnh từng chữ: “Anh tuyệt đối đừng sĩ diện mà tỏ ra mạnh mẽ trước mặt anh ta. Anh ta đánh nhau cực giỏi và ra tay tàn nhẫn lắm đấy. Anh quên hồi cấp ba từng bị người ta đánh đến mặt mũi sưng vù, đầy thương tích rồi à? Còn em đã mấy lần tận mắt thấy Lục Chước đánh nhau với người khác, vậy mà lần nào anh ta cũng bình an vô sự, gần như chẳng bị thương tích gì.”
+
+Có lẽ do lời khuyên của tôi quá nghiêm túc và thẳng thắn, nó vô tình làm tổn thương sâu sắc lòng tự trọng của Tống Thời Việt.
+
+Im lặng khá lâu, anh lặng lẽ đẩy đĩa thức ăn đã được nhặt sạch rau củ về phía tôi, khẽ gật đầu cam chịu: “Anh hiểu ý em rồi. Tất cả là do bản thân anh vô dụng và yếu đuối. Anh hứa sẽ ngoan ngoãn, không bao giờ dám chọc giận cậu ta.”
+
+Hỏng bét rồi.
+
+Tôi nhất thời sơ ý quên mất tâm lý của Tống Thời Việt vốn rất nhạy cảm, dễ bị tổn thương.
+
+Những lời thẳng thắn vừa rồi của tôi chắc chắn đã làm tổn thương sâu sắc lòng tự tôn của anh.
+
+Suốt nửa sau bữa tối hôm đó, anh gần như im lặng hẳn, không nói thêm lời nào.
+
+Vậy mà dù trong lòng không vui, đôi tay anh vẫn lặng lẽ bóc từng con tôm, đặt vào bát cơm cho tôi ăn.
+
+Tôi ngậm chặt đầu đũa, lén quan sát sắc mặt trầm buồn của anh, trong lòng áy náy khôn nguôi.
+
+Ăn tối xong, hai chúng tôi bắt đầu hoạt động hẹn hò thường nhật của các cặp đôi sinh viên đại học, đó là cùng nhau đi dạo trong khuôn viên trường.
+
+Suốt quãng đường tản bộ từ sân vận động lớn đến bờ hồ nhân tạo vắng vẻ, tôi vừa liên tục xin lỗi vừa tìm đủ cách dỗ vị công chúa nhỏ họ Tống này.
+
+Cuối cùng, công sức kiên trì của tôi cũng mang lại chút chuyển biến tích cực.
+
+Tống Thời Việt bỗng đưa tay kéo mạnh tôi ngã vào lòng anh, cúi đầu dụi mặt vào hõm cổ tôi như một chú cún con ngoan ngoãn đang làm nũng sau khi bị chủ bỏ rơi: “Đào Đào à, em dỗ anh thêm chút nữa đi.”
+
+Tôi vòng hai tay ôm chặt tấm lưng rộng của anh, nhẹ giọng đáp: “Từ nãy đến giờ em vẫn đang cố dỗ anh đấy thôi.”
+
+“Chừng đó vẫn chưa đủ đâu.”
+
+Hơi thở ấm nóng của anh dần dồn dập hơn, phả nhẹ bên vành tai nhạy cảm của tôi: “Em hôn anh một cái đi. Được không em?”
+
+Câu thì thầm đầy mê hoặc ấy vang lên gần như sát vành tai khiến toàn thân tôi run nhẹ, nhịp thở cũng gấp gáp, loạn nhịp: “Em... em phải hôn vào chỗ nào bây giờ?”
+
+Giọng của cả hai chúng tôi tự động hạ thấp dần, như thể không ai muốn phá vỡ bầu không khí lãng mạn và thân mật hiếm có này.
+
+Tống Thời Việt đưa tay kéo nhẹ cổ áo hoodie xuống một chút, để lộ vùng da cổ trắng ngần cùng những đường gân xanh mờ nhạt đầy quyến rũ: “Em hôn ngay chỗ này đi.”
+
+Tôi khẽ nhón gót, ngượng ngùng đặt môi hôn nhẹ lên cổ anh. Đúng lúc ấy, bàn tay lớn của Tống Thời Việt bất ngờ đưa lên giữ chặt sau đầu tôi.
+
+Yết hầu anh khẽ trượt lên xuống đầy gợi cảm, giọng khàn đặc, trầm thấp: “Đào Đào, em để lại một dấu ấn trên người anh đi. Để tất cả mọi người ngoài kia đều nhìn thấy và biết rằng anh thuộc về riêng em.”
+
+Tôi lúng túng làm theo từng bước anh nhỏ giọng hướng dẫn, từ ngậm nhẹ làn da mềm mại cho đến khẽ dùng răng cắn. Sau vài lần thử vụng về, cuối cùng tôi cũng để lại được dấu hôn đỏ thẫm đầu tiên trong đời mình.
+
+Hai gò má tôi nóng bừng đỏ rực vì ngượng, vội đưa tay đẩy nhẹ lồng ngực anh ra, cúi gằm mặt xuống đất, không dám ngẩng lên nhìn thẳng: “Em... em hôn xong theo ý anh rồi đấy...”
+
+Tống Thời Việt hơi khom lưng, cúi thấp người để ánh mắt ngang tầm mắt tôi.
+
+Anh nở nụ cười dịu dàng đầy cưng chiều, đầu ngón tay thon dài khẽ vuốt ve bờ môi mềm của tôi, lướt qua nhẹ nhàng đầy lưu luyến: “Kỹ thuật hôn của em giỏi thật đấy.”
+
+Giọng trầm khàn đầy từ tính của anh vang bên tai, dường như ẩn chứa một thứ ma thuật kỳ lạ dễ dàng làm lòng người mê hoặc: “Đào Đào à, được em hôn thích lắm. Lần sau em để lại thêm cho anh vài dấu nữa, được không?”
+
+Tôi thầm nghĩ yêu đương vốn phải có qua có lại công bằng từ hai phía chứ, sao chỉ toàn bắt một mình tôi chủ động mà anh chẳng chịu hôn lại tôi bao giờ nhỉ?
+
+Nhưng vì ngại nên tôi không dám hỏi thẳng chuyện nhạy cảm này, đành lặng lẽ ngước nhìn anh vài giây rồi khẽ lắc đầu từ chối: “Không chịu đâu.”
+
+Tôi thầm hy vọng trong vài ngày tới, anh sẽ tự suy ngẫm thấu đáo về thiếu sót này và chủ động hôn tôi nhiều hơn.
+
+Với một người vừa trải qua giai đoạn ôn thi đại học căng thẳng, khắc nghiệt như tôi, kỳ học quân sự đầu năm thật ra chẳng phải thử thách khó khăn gì.
+
+Huấn luyện viên quân sự phụ trách trung đội chúng tôi là một đàn anh năm ba vừa xuất ngũ, quay lại trường.
+
+Mới qua tuần huấn luyện đầu tiên, trong trường đã râm ran lời đồn rằng một số nữ tân sinh viên năm nhất nảy sinh tình cảm và bắt đầu hẹn hò với các anh huấn luyện viên.
+
+May là huấn luyện viên lớp tôi vẫn chưa dính vào chuyện tình cảm lùm xùm nào.
+
+Có điều, chẳng hiểu vì sao tôi luôn có cảm giác anh ta thường cố tình đứng áp sát quá mức cần thiết mỗi khi bước tới chỉnh lại tư thế cho tôi.
+
+“Đào Lật, em nâng cánh tay lên cao thêm chút nữa.”
+
+Vị huấn luyện viên đứng sát sau lưng tôi, hai bàn tay to lớn đặt chồng lên cánh tay tôi để nắn chỉnh tư thế.
+
+Gần đến mức tôi cảm nhận rõ từng luồng hơi thở nóng hổi của anh ta phả thẳng vào vùng da sau gáy mình.
+
+Tôi khẽ lùi lại một bước để giữ khoảng cách lịch sự, nhẹ giọng nói: “Anh chỉ cần đứng ngoài, dùng lời hướng dẫn em nên chỉnh tư thế thế nào là được ạ.”
+
+Vị huấn luyện viên chẳng hề bận tâm đến sự né tránh lịch sự của tôi.
+
+Anh ta chỉ khẽ bật cười đầy ẩn ý: “Em gái khóa dưới à, em đúng là ngây thơ và ngốc nghếch quá.”
+
+Vừa dứt lời, anh ta đã giơ tay búng nhẹ lên trán tôi một cái, không hề báo trước: “Người khác nhờ tôi chỉnh động tác giúp thì tôi còn chẳng thèm làm đâu đấy.”
+
+Rõ ràng, hướng dẫn sinh viên tập đúng tư thế chính là nhiệm vụ và trách nhiệm công việc của anh ta.
+
+Đến giờ giải lao giữa buổi tập, Đinh Viên cố tình chọn chỗ ngồi ngay cạnh vị huấn luyện viên. Cô ta vừa thản nhiên uống nước vừa cất giọng trêu chọc, âm lượng đủ để mọi người xung quanh nghe thấy: “Wow, Đào Lật, xem ra huấn luyện viên đặc biệt ưu ái và đối xử tốt với cậu thật đấy nhỉ. Nếu cậu chưa có bạn trai thì cũng có thể cân nhắc tìm hiểu anh ấy đấy.”
+
+“Bạn trai sao?”
+
+Nghe hai chữ đó, sắc mặt vị huấn luyện viên lập tức khó coi. Anh ta quay ngoắt sang nhìn thẳng tôi, giọng gắt gỏng tra hỏi: “Hóa ra cô có bạn trai rồi à?”
+
+Tôi tạm rời mắt khỏi vẻ đắc ý của Đinh Viên, bình thản gật đầu xác nhận.
+
+Vị huấn luyện viên mặt lạnh tanh, không chút cảm xúc, nhìn chằm chằm tôi suốt mấy giây liền: “Có bạn trai rồi mà sao không nói rõ ngay từ đầu? Cô cố tình giả bộ ngây thơ để câu dẫn tôi đấy à? Làm vậy chẳng phải quá lẳng lơ rồi sao?”
+
+Lời buộc tội vô lý và trơ trẽn của anh ta làm tôi tức đến bật cười: “Từ đầu đến cuối, anh đã bao giờ hỏi tôi câu nào về chuyện tình cảm chưa? Vả lại, với tư cách và con người như anh thì có xứng để tôi tốn công câu dẫn không?”
+
+Anh ta còn chưa kịp phản bác thì Đinh Viên ngồi bên cạnh đã giận dữ ném mạnh chai nước suối trên tay xuống đất.
+
+Cô ta đứng bật dậy, chỉ thẳng ngón tay vào mặt tôi, lớn tiếng la hét: “Cậu ăn nói kiểu hỗn láo gì với huấn luyện viên thế hả? Cái thằng bạn trai vô dụng của cậu có điểm nào xứng để đem ra so với huấn luyện viên? Đã vô dụng, yếu đuối lại còn mang bộ dạng biến thái.”
+
+Nghe những lời xúc phạm nhắm thẳng vào người yêu mình, cơn giận tột độ lập tức bùng lên đến tận đỉnh đầu tôi.
+
+Không mất một giây đắn đo, tôi sải bước đến trước mặt Đinh Viên, vung tay giáng một cái tát trời giáng vào mặt cô ta: “Tôi đã nghiêm túc cảnh cáo cậu rồi, tuyệt đối đừng bao giờ xúc phạm Tống Thời Việt thêm lần nào nữa.”
+
+Đinh Viên sững sờ đứng chết trân, đưa tay ôm bên má đang bỏng rát: “Cậu... cậu dám đánh tôi giữa sân tập à?”
+
+Ngay sau đó, cô ta hét lên một tiếng rồi lao thẳng vào tôi để trả đũa.
+
+Hai chúng tôi lập tức giằng co, đánh nhau dữ dội ngay trên sân tập.
+
+Nhờ sức mạnh tiềm ẩn tích lũy từ quãng thời gian cơ thể tôi từng nặng tới 70 cân, tôi dễ dàng khống chế, đè bẹp Đinh Viên xuống đất để trừng trị cô ta.
+
+Cuối cùng, phải có tới ba người bạn xung quanh chạy vào hợp sức mới kéo được tôi ra khỏi người cô ta.
+
+Vị huấn luyện viên khoanh tay cười lạnh, thẳng thừng tuyên bố đầy thiên vị: “Chính cô là người chủ động gây sự, sai trước. Vì vậy trưa nay cô bị phạt, cấm đi ăn cơm, phải ở lại giữa sân tập này đứng luyện duyệt bước nghiêm cho tôi.”
+
+Đinh Viên chật vật lồm cồm bò dậy, phủi sạch bụi bẩn trên quần áo, rồi quay sang nhìn tôi, nở nụ cười đắc ý và hả hê.
+
+Giữa cái nắng gay gắt 38 độ C của buổi trưa mùa hè, tôi phải đứng trơ trọi dưới mặt trời chói chang, lặng lẽ một mình luyện duyệt bước trên sân tập vắng người.
+
+Mãi đến khi giờ nghỉ trưa của mọi người sắp hết, tôi mới được phép rời sân để đi tìm chút đồ ăn lót dạ.
+
+Thế nhưng khi tôi mệt mỏi lê xuống căng tin thì các quầy thức ăn đã dọn gần hết, chẳng còn mấy món tử tế.
+
+Tôi đành ăn tạm vài miếng cho qua cơn đói rồi vội quay lại sân tập, tiếp tục buổi huấn luyện chiều khắc nghiệt.
+
+Tập xong buổi chiều mệt mỏi, tôi lê đôi chân rã rời về ký túc xá tắm rửa, người đã kiệt sức hoàn toàn.
+
+Cơn đói cồn cào hành hạ đến mức tôi chẳng còn chút sức nào để xuống lầu ăn cơm ở căng tin.
+
+Cuối cùng, chẳng còn cách nào khác, tôi nghe theo cuộc điện thoại giục giã của Tống Thời Việt, cố lê bước xuống sảnh ký túc xá gặp anh.
+
+Vừa thấy bóng dáng quen thuộc của anh, tôi yếu ớt lao thẳng vào lồng ngực vững chãi ấy, líu lo kể hết mọi nỗi ấm ức phải chịu suốt cả ngày.
+
+Càng kể tôi càng tủi thân, cuối cùng không kìm được mà bật khóc nức nở: “Tống Thời Việt ơi, bụng em đói cồn cào quá đi mất... Cả buổi trưa nay em chỉ ăn được vỏn vẹn vài miếng mì sợi nguội ngắt siêu dở, bây giờ em đang thèm bánh bao nhân cải khô nóng hổi quá.”
+
+Tống Thời Việt lắng nghe câu chuyện của tôi trong im lặng, im lặng đến lạ thường.
+
+Anh ân cần dìu tôi ngồi nghỉ trên chiếc ghế đá dài bên vệ đường, rồi lập tức xoay người chạy một mạch về căng tin mua bánh bao nóng hổi mang về cho tôi.
+
+Anh kiên nhẫn ngồi cạnh chờ đến khi tôi ăn xong chiếc bánh bao cuối cùng, sau đó mới lấy điện thoại trong túi ra kiểm tra tin nhắn.
+
+Gương mặt anh không lộ chút giận dữ nào, nhẹ giọng dặn tôi: “Bụng đã no rồi thì em mau về phòng ký túc xá nghỉ sớm nhé. Anh đang có chút việc gấp cần giải quyết, lát xong việc anh sẽ quay lại tìm em.”
+
+Tôi ngước nhìn gương mặt bình thản của anh khoảng hai giây, rồi ngoan ngoãn cúi đầu đáp: “Vâng, vậy anh cứ đi giải quyết việc của mình đi, em cũng về phòng nghỉ đây.”
+
+Anh không mảy may nghi ngờ hay nghĩ nhiều, dứt khoát xoay người sải bước đi.
+
+Tôi nhìn theo bóng lưng anh, trong đầu chợt nhớ lại đoạn tin nhắn ngắn gọn mà lúc nãy tôi vô tình liếc thấy hiện lên trên màn hình điện thoại của anh.
+
+“Anh Thời Việt, thằng sinh viên năm ba ngu ngốc đó đang tụ tập uống rượu ở quán KTV ngay trước cổng trường đấy, anh mau đến đây đi.”
+
+Tôi quyết định lặng lẽ đi theo sau Tống Thời Việt, cố giữ khoảng cách an toàn để anh không phát hiện.
+
+Chẳng hiểu sao ngay lúc này, ký ức tôi bỗng ùa về chuyện cậu ủy viên thể dục từng bị đánh nhừ tử một cách bí ẩn hồi còn học lớp 12.
+
+Những mảnh ký ức vụn vặt, rời rạc lần lượt lướt qua đầu tôi.
+
+Rốt cuộc, tất cả manh mối ấy cùng chỉ về một sự thật duy nhất: hóa ra từ trước đến nay, Tống Thời Việt vẫn luôn giả làm chú heo yếu đuối để chờ thời cơ ăn thịt hổ.
+
+Linh cảm nghi ngờ của tôi được xác nhận hoàn toàn khi tôi lén nhìn qua ô cửa kính phòng hát KTV, tận mắt thấy Tống Thời Việt chỉ một mình mà dễ dàng hạ gục bốn gã đàn ông cao lớn, trong đó có cả tên huấn luyện viên quân sự kia, trong khi bản thân anh vẫn bình an vô sự, không trầy xước chút nào.
+
+Anh đang siết chặt nửa chiếc chai thủy tinh đã đập vỡ, đầu mảnh thủy tinh sắc nhọn chĩa thẳng ngay dưới mí mắt tên huấn luyện viên, cách nhãn cầu chưa đầy 3 cm.
+
+Đôi lông mày rậm cùng ánh mắt sắc lạnh của anh lúc này lộ rõ sự tàn nhẫn và hung bạo mà từ trước đến nay tôi chưa từng thấy.
+
+Thậm chí nơi khóe môi anh còn nhếch lên nụ cười nhàn nhã đầy nguy hiểm: “Đàn anh à, nghe nói anh đang để mắt và có ý đồ với bạn gái của tôi phải không?”
+
+Tên huấn luyện viên sợ đến mặt cắt không còn giọt máu, vội lắc đầu lia lịa: “Không, tuyệt đối không có chuyện đó đâu, thật sự là hiểu lầm thôi mà. Bạn học ơi, tha cho tôi.”
+
+Tống Thời Việt vẫn điềm tĩnh, khẽ xoay cổ chai thủy tinh trong tay, để đầu mảnh thủy tinh sắc bén lượn lờ sát tròng mắt tên huấn luyện viên: “Hôm nay bạn gái bé nhỏ của tôi phải chịu ấm ức rất lớn. Anh thử nghĩ xem nên đền bù tổn thất tinh thần cho cô ấy thế nào cho thỏa đáng đây?”
+
+Tên huấn luyện viên run rẩy toàn thân, lắp bắp cầu xin: “Bạn học ơi, cậu muốn tôi đền bù thế nào cứ nói thẳng ra đi...”
+
+Tống Thời Việt chẳng muốn lãng phí thêm lời với hạng hèn nhát này nữa. Bàn tay đang nắm chặt mảnh thủy tinh sắc nhọn của anh chuẩn bị đâm thẳng xuống lòng bàn tay tên huấn luyện viên.
+
+Thấy tình thế nguy hiểm, tôi vội đẩy cửa bước vào, lên tiếng ngăn anh lại: “Tống Thời Việt.”
+
+Tôi cố gọi tên anh bằng giọng thật bình thản và nhẹ nhàng.
+
+Cơ thể đang căng cứng đầy sát khí của anh lập tức khựng lại tại chỗ.
+
+Mãi đến khi tên huấn luyện viên và đám bạn đi cùng hoảng hốt ôm đầu bỏ chạy trối chết ra khỏi phòng, anh vẫn đứng bất động, không dám quay đầu đối diện với tôi.
+
+Tôi lặng lẽ tiến tới trước mặt anh, từ từ ngồi xổm xuống và nhẹ nhàng gỡ chiếc chai thủy tinh vỡ khỏi bàn tay đang siết chặt của anh.
+
+Tống Thời Việt buông thõng hai tay xuống bên hông, yết hầu khẽ chuyển động lên xuống vài lần, rồi mới khàn giọng nhận lỗi: “Anh xin lỗi em.”
+
+Tôi vẫn im lặng, chưa vội đáp lại.
+
+Sau một khoảng lặng khá lâu, Tống Thời Việt mới lấy hết can đảm hỏi tiếp: “Sau chuyện này... em có định chia tay anh không?”
+
+Tôi lập tức ngẩng phắt đầu lên nhìn thẳng vào mặt anh.
+
+Tôi nhìn sâu vào đôi mắt đang đỏ hoe của anh. Trong đó cuộn trào biết bao cảm xúc, nguy hiểm tột độ như cơn bão lớn sắp ập tới.
+
+Hình ảnh này hoàn toàn trái ngược với vẻ ngoan ngoãn, yếu đuối thường ngày anh vẫn thể hiện trước mặt tôi.
+
+Tôi khẽ thở dài, chủ động cuộn bàn tay nhỏ nhắn của mình lại, đặt vào giữa lòng bàn tay ấm áp của anh, hy vọng hành động nhỏ này giúp anh yên tâm hơn đôi chút: “Tất nhiên em sẽ không bao giờ chia tay anh chỉ vì chuyện nhỏ nhặt thế này. Em chỉ thấy hơi khó hiểu, sao từ trước đến giờ anh lại cố tình giấu giếm và lừa dối em như vậy.”
+
+Tống Thời Việt lập tức siết chặt bàn tay tôi như sợ đánh mất báu vật, trên môi nở nụ cười chua xót và buồn bã: “Tất cả chỉ vì anh biết rõ ngay từ đầu em vốn không thích anh. Em chấp nhận ở bên anh chẳng qua vì lòng thương hại hoàn cảnh của anh mà thôi. Anh thật sự sợ rằng nếu không tỏ ra yếu đuối và đáng thương, chắc chắn em sẽ lạnh lùng bỏ rơi anh.”
+
+Tôi quỳ một chân xuống sàn ngay trước mặt anh, đưa hai bàn tay ấm áp nâng nhẹ gương mặt điển trai của anh lên: “Tống Thời Việt, anh nhìn thẳng vào mắt em đi. Những gì có trong đôi mắt này chính là thứ tình cảm chân thành và sâu sắc nhất em dành riêng cho anh. Em có thể thương hại rất nhiều người bất hạnh ngoài kia, nhưng tuyệt đối không bao giờ vì thương hại mà chấp nhận gắn bó cuộc đời mình với họ. Với em, tình cảm chưa bao giờ là thứ rẻ mạt, cũng không phải món quà ai cũng có thể tùy tiện bố thí.”
+
+Anh nắm chặt đôi bàn tay tôi đang đặt trên má mình, trong đôi mắt ánh lên một tia cố chấp mãnh liệt: “Em tuyệt đối không được lừa dối anh đấy.”
+
+Có vẻ Tống Thời Việt đã tự đẩy tâm lý mình đến trạng thái căng thẳng cực hạn.
+
+Thấy vậy, tôi khẽ cúi người, nhẹ nhàng đặt một nụ hôn mềm mại lên bờ môi ấm nóng của anh.
+
+Tôi thầm nhủ, nếu anh nhút nhát không dám chủ động hôn trước, thì phận làm bạn gái như tôi cũng chẳng ngại tiến lên trước một bước.
+
+Tôi mỉm cười dịu dàng thề thốt: “Nếu em dám lừa dối anh, thì suốt cả cuộc đời này em sẽ bị phạt không bao giờ được ăn món bánh bao nhân dưa muối yêu thích nữa.”
+
+Nghe lời thề độc đáo mà đầy chân thành ấy, những đường nét căng thẳng trên gương mặt Tống Thời Việt cuối cùng cũng giãn ra, dịu lại.
+
+Màn đêm tĩnh mịch buông xuống, bao trùm con hẻm nhỏ vắng người qua lại.
+
+Tôi vừa nắm chặt bàn tay to lớn của Tống Thời Việt vừa vui vẻ nhảy chân sáo, hào hứng: “Em nói anh nghe nhé, hai đứa mình đúng là cặp trời sinh hợp nhau đấy! Anh thì giỏi đánh nhau hạ gục đối thủ, còn sức chiến đấu của em cũng cực kỳ mạnh luôn! Hôm nay trên sân tập em gần như đè bẹp Đinh Viên rồi, cô ta chắc chắn không có cửa đánh lại em, với lực tay của em thì mặt cô ta đảm bảo sưng vù ít nhất cả tuần cho xem!”
+
+Tống Thời Việt nhẹ nhàng xoa mu bàn tay tôi, giọng trầm thấp đầy cưng chiều: “Mấy chuyện chân tay bạo lực đó em không cần tự ra tay làm đau tay mình đâu, cứ để anh xử lý là được.”
+
+“Nhưng Đinh Viên dù sao cũng là con gái mà anh.”
+
+Tống Thời Việt đáp thản nhiên, không chút do dự: “Vậy anh sẽ đặc biệt chọn cây gậy màu hồng để đánh, cho hợp với giới tính của cô ta.”
+
+Nghe câu trả lời vừa hài hước vừa bá đạo ấy, tôi bất giác bật cười sảng khoái, vội nhón gót hôn một cái thật kêu lên má anh: “Em thật sự rất thích anh đấy, Tống Thời Việt.”
+
+Đúng lúc bầu không khí ngập tràn ngọt ngào, từ bóng tối cách đó không xa bỗng vang lên một tiếng cười khẩy lạnh lẽo, khiến không gian xung quanh lập tức nguội đi.
+
+Lục Chước đang đứng dựa vào bức tường phía trước, mắt nhìn chằm chằm tôi, lạnh lùng và mỉa mai: “Hóa ra giờ em cũng thành kẻ tôn sùng bạo lực rồi sao? Chỉ vì cậu ta đứng ra giúp em đánh nhau vài trận trả thù mà em cảm kích đến mức không dứt ra được nữa à?”
+
+Vốn dĩ Tống Thời Việt vẫn còn ấm ức vì câu tôi nói trước đó, rằng sức anh không đánh lại nổi Lục Chước.
+
+Giờ vừa thấy đối phương ngang nhiên xuất hiện, buông lời khiêu khích, anh lập tức thu nụ cười lại, mặt lạnh tanh không chút biểu cảm, sải bước thẳng về phía chỗ Lục Chước đứng.
+
+Tôi giật mình, vội lao tới ôm chặt cánh tay rắn chắc của anh để ngăn lại: “Một kẻ tầm thường như hắn ta thì có tư cách gì để anh phải hạ mình ra tay chứ?”
+
+Tôi vừa nhẹ nhàng vuốt lưng, vừa tìm lời trấn an cơn giận của anh, chẳng khác nào một chuyên gia tâm lý đang dỗ trẻ nhỏ: “Chỉ cần liếc qua cũng biết thể lực Lục Chước yếu hơn anh nhiều rồi. Anh mà ra tay đánh hắn thì chẳng khác nào người lớn đi bắt nạt trẻ con. Với sức của anh, chỉ cần chạm nhẹ một ngón tay là hắn đã lăn ra khóc lóc ăn vạ ngay. Nhỡ đến lúc đó hắn hèn hạ gọi cảnh sát thì lại rước phiền phức vào người đấy.”
+
+Cuối cùng, trước những lời phân tích thấu tình đạt lý của tôi, bước chân Tống Thời Việt cũng chịu dừng lại.
+
+Anh khẽ nhếch môi cười nhạt, ánh mắt kiêu ngạo nhìn xuống Lục Chước từ trên cao: “Đúng là một thằng đàn ông vô dụng. Đem lòng thích một cô gái mà cũng hèn nhát không dám công khai thừa nhận, thì cậu lấy tư cách gì đứng đây tranh giành với tôi?”
+
+Lời mỉa mai sắc bén của Tống Thời Việt đâm trúng điểm yếu chí mạng của Lục Chước. Cậu ta bật cười lạnh lẽo đầy phẫn uất, chủ động sải bước lao tới định động thủ.
+
+Tôi hết kiên nhẫn dù chỉ thêm một giây, nhanh tay rút bình xịt hơi cay tự vệ trong túi xách ra, nhấn nút, xịt thẳng một luồng mạnh vào chính diện mặt hắn.
+
+Chất cay kích thích mắt Lục Chước dữ dội, khiến hắn đau đớn không mở nổi mắt nhìn đường, cả người loạng choạng lùi lại rồi va mạnh lưng vào một gốc cây cổ thụ ven đường.
+
+Trong con hẻm vắng không một bóng người qua lại, chắc chắn hắn sẽ phải vật vã rất lâu mới gượng mở được mắt để tìm đường về trường.
+
+Nhưng dù có hồi phục, đôi mắt hắn chắc chắn cũng sẽ chịu tổn thương vĩnh viễn, khó lòng lành lặn như xưa.
+
+Nhìn dáng vẻ ôm mặt gục ngã thảm hại của Lục Chước, tâm trí tôi bỗng ùa về hình ảnh cô nữ sinh béo ú ngồi co ro đơn độc giữa màn mưa xối xả ở những năm cấp ba tăm tối, hoàn toàn tuyệt vọng, chẳng một ai chịu đưa tay giúp đỡ.
+
+Tôi cất giọng bình thản nói với hắn: “Lục Chước à, khoảnh khắc nhìn thấy bộ dạng thảm hại của cậu hôm nay, cuối cùng tôi cũng thật sự cảm nhận được rằng mình đã bước ra khỏi cơn mưa lạnh lẽo của năm tháng đó.”
+
+Từ giây phút này, tôi sẽ không bao giờ phải ám ảnh hay nghĩ lại về ngày định mệnh đau đớn đến nghẹt thở ấy nữa.
+
+Bản thân tôi cũng không hề mong Lục Chước phải nếm lại những nỗi đau và tủi nhục giống hệt những gì tôi từng chịu.
+
+Nhưng cái kết hiện ra trước mắt lúc này, với tôi, đã là quá đủ mãn nguyện.
+
+Ít nhất, chuyện này cũng chứng minh một chân lý rõ ràng: trên đời này luôn tồn tại quy luật nhân quả báo ứng.
+
+Tống Thời Việt hoàn toàn không phải kiểu người nông nổi, chỉ biết dùng nắm đấm để giải quyết vấn đề như lời Lục Chước từng mỉa mai.
+
+Âm thầm sau lưng tôi, anh đã dày công thu thập đầy đủ bằng chứng xác thực về hành vi quấy rối nữ sinh của tên huấn luyện viên quân sự, cùng bằng chứng gian lận điểm số và hối lộ giám thị trong kỳ thi nghệ thuật của Đinh Viên, rồi nộp toàn bộ hồ sơ lên ban giám hiệu nhà trường.
+
+Ngay sáng hôm sau, hội đồng kỷ luật của trường đại học lập tức ra quyết định đuổi học vĩnh viễn Đinh Viên, đồng thời ghi lỗi kỷ luật nặng và buộc thôi học tên huấn luyện viên biến thái kia.
+
+Tốc độ giải quyết dứt điểm và triệt để đến mức ai nấy đều kinh ngạc.
+
+Đối diện với ánh mắt nghi ngờ của tôi, Tống Thời Việt đưa ngón tay khẽ gõ lên hàng mi tôi, giọng lười biếng đầy cưng chiều: “Chẳng phải chính miệng em từng nói là muốn tận mắt thấy thế gian này thật sự có quy luật nhân quả báo ứng sao?”
+
+Tôi ngước nhìn gương mặt thản nhiên như không có chuyện gì của anh, không nhịn được mà bật cười thành tiếng: “Thật ra anh không cần ra tay triệt để đến mức đó đâu, em nói thật đấy.”
+
+Tống Thời Việt chỉ nhún vai bất cần, gương mặt tuấn tú không hề có chút áy náy hay hối lỗi: “Nếu không ra tay dứt khoát như vậy, anh sợ sẽ có những kẻ ngu muội cả đời không chịu tỉnh ngộ ra lỗi lầm của mình. Anh chỉ muốn chứng minh cho em thấy, bất kỳ kẻ nào từng cả gan làm tổn thương em thì đều phải trả giá và nhận hậu quả tương xứng.”
+
+Tôi cúi nhìn bàn tay nhỏ nhắn của mình đang được bao bọc, đan chặt trong bàn tay ấm áp của anh, bất giác thấy một luồng hơi ấm ngọt ngào lan khắp lồng ngực.
+
+Quả thật, suốt thời gian qua anh đã âm thầm đứng sau làm vì tôi rất nhiều điều lớn lao.
+
+Trước đây, tôi từng ngây thơ cho rằng chỉ cần tự ép mình trở nên mạnh mẽ, kiên cường hơn, không để bất cứ kẻ nào có cơ hội làm tổn thương mình nữa là đã quá đủ.
+
+Nhưng đến hôm nay, tôi mới thật sự hiểu rằng cuộc đời không chỉ cần tự bảo vệ bản thân. Thật hạnh phúc khi luôn có một người sẵn lòng đứng ra che chở, dù phải đối đầu với cả thế giới cũng quyết bảo vệ tôi đến cùng.
+
+Tôi và Tống Thời Việt chính thức tổ chức lễ đính hôn ấm cúng ngay trước thềm năm học thứ tư đại học.
+
+Tiệc đính hôn linh đình vừa kết thúc, anh dịu dàng ôm chặt tôi vào lòng. Trong cơn chếnh choáng men say, cả hai cùng ngồi tựa lưng trên chiếc ghế xích đu treo ngoài ban công, hồi tưởng lại khoảnh khắc anh gặp tôi lần đầu từ thời cấp ba.
+
+Anh khẽ nở nụ cười lười biếng đầy hoài niệm, ánh mắt hướng về một khoảng xa xăm: “Lần đầu thấy bóng dáng em trong lớp học, anh đã thầm nghĩ trông em hệt như một chiếc bánh nếp tròn vo đáng yêu biết đi. Khi ấy anh thật sự nghĩ em chẳng cần giảm cân chút nào, vì anh sợ gầy đi thì em sẽ không còn vẻ tròn trịa đáng yêu như thế nữa.”
+
+Nói xong, anh bất giác bật cười khẽ đầy thích thú: “Nhưng kỳ lạ ở chỗ, mỗi khi mắt anh lướt qua những cô gái khác xung quanh, anh chẳng thấy họ có gì khác biệt, cao hay thấp, mập hay ốm thì với anh tất cả đều vô vị, chẳng gợi chút cảm xúc nào.”
+
+Nghe vậy tôi bật cười, đưa tay chỉnh lại lời giải thích của anh: “Cái chứng đó của anh thực ra là do anh bị mù mặt thì đúng hơn đấy.”
+
+Anh nghịch ngợm khẽ véo vành tai tôi, giọng trầm ấm vang lên: “Có lẽ đúng là vậy thật. Hồi đó anh còn ngây thơ tưởng mình có gu đặc biệt, thích những cô gái mũm mĩm cơ. Mãi đến ngày em giảm cân, xinh đẹp như bây giờ, anh mới thực sự bừng tỉnh và nhận ra một chân lý rằng...”
+
+Bất chợt, cánh tay rắn chắc của anh siết chặt vòng eo mảnh mai của tôi, dùng lực xoay nhẹ người tôi lại, bế bổng tôi ngồi gọn lên đùi anh.
+
+Tống Thời Việt cúi xuống hôn nhẹ lên chóp mũi cao của tôi, thì thầm đầy dịu dàng và sâu lắng: “Chính em mới là tiêu chuẩn duy nhất và tuyệt đối của anh khi chọn người bạn đời trăm năm. Chỉ cần người đó là em, thì dù ngoại hình em có thay đổi ra sao, anh cũng sẽ không bao giờ do dự mà cam tâm tình nguyện đắm chìm vào tình yêu dành cho em.”
+
+Tôi hạnh phúc vòng cả hai tay ôm chặt cổ anh, nở nụ cười rạng rỡ đáp lại: “Trùng hợp thật. Trái tim em cũng nghĩ giống hệt anh vậy.”
+
+Bởi vì năm xưa, khi cả trường râm ran đồn rằng gương mặt dưới lớp khẩu trang của anh bị hủy dung, chằng chịt những vết sẹo bỏng kinh dị, điều đầu tiên hiện lên trong tâm trí tôi không hề là nỗi ghê sợ hay ý muốn xa lánh anh. Đó chỉ là một suy nghĩ vô cùng giản dị: nếu cả thế giới này chẳng còn ai chịu mở lòng chấp nhận anh...
+
+Vậy thì chính tôi sẽ là người vui vẻ mở rộng vòng tay đón anh trở về nhà.
+    
+</div>
+
+
+
+</div>
+
+
+<!-- ==================================================
+     JAVASCRIPT TRUYỆN
+================================================== -->
+
+<script src="../codetruyen/script.js"></script>
+<script src="../codetruyen/audio.js"></script>
+
+
+<!-- ==================================================
+     POPUP XÔI THỊT
+================================================== -->
+
+<div id="xoiThitPopup" class="xoi-thit-overlay" style="display:none;">
+
+<div class="xoi-thit-box">
+
+<!-- ICON WEB CŨ -->
+
+<img src="../codetruyen/icon.jpg" alt="Truyện Mới Miu Miu" class="xoi-thit-icon">
+
+
+<!-- MŨI TÊN -->
+
+<span class="xoi-thit-arrow">→</span>
+
+
+<!-- ICON XÔI THỊT -->
+
+<img src="../codetruyen/iconxoi.jpg" alt="Xôi Thịt Nhà Mui Miu" class="xoi-thit-icon">
+
+
+<!-- NỘI DUNG -->
+
+<div class="xoi-thit-text">
+Bạn đang chuyển qua web
+<strong>Xôi Thịt Nhà Mui Miu</strong>
+</div>
+
+<div class="xoi-thit-question">
+Bạn có muốn tiếp tục không?
+</div>
+
+
+<!-- BUTTONS -->
+
+<div class="xoi-thit-buttons">
+
+<button id="xoiThitYes" class="xoi-thit-yes" type="button">Có</button>
+
+<button id="xoiThitNo" class="xoi-thit-no" type="button">Không</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ==================================================
+     POPUP SCRIPT
+================================================== -->
+
+<script>
+
+const xoiThitLink = document.getElementById("xoiThitLink");
+const xoiThitPopup = document.getElementById("xoiThitPopup");
+const xoiThitYes = document.getElementById("xoiThitYes");
+const xoiThitNo = document.getElementById("xoiThitNo");
+
+
+/* ==================================================
+   KIỂM TRA PHẦN TỬ
+================================================== */
+
+if (
+  xoiThitLink &&
+  xoiThitPopup &&
+  xoiThitYes &&
+  xoiThitNo
+) {
+
+
+  /* ==================================================
+     ẤN XÔI THỊT
+  ================================================== */
+
+  xoiThitLink.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    xoiThitPopup.style.display = "flex";
+
+  });
+
+
+  /* ==================================================
+     CÓ → CHUYỂN WEB
+  ================================================== */
+
+  xoiThitYes.addEventListener("click", function() {
+
+    window.location.href = "https://tiemnhamiumiu.neocities.org/";
+
+  });
+
+
+  /* ==================================================
+     KHÔNG → ĐÓNG BẢNG
+  ================================================== */
+
+  xoiThitNo.addEventListener("click", function() {
+
+    xoiThitPopup.style.display = "none";
+
+  });
+
+
+  /* ==================================================
+     ẤN RA NGOÀI BẢNG → ĐÓNG
+  ================================================== */
+
+  xoiThitPopup.addEventListener("click", function(event) {
+
+    if (
+      event.target ===
+      xoiThitPopup
+    ) {
+
+      xoiThitPopup.style.display = "none";
+
+    }
+
+  });
+
+}
+
+</script>
+
+
+</body>
+</html>

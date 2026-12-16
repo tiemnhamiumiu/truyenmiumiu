@@ -27730,6 +27730,173 @@ Sau ngày ta gả vào Thịnh vương phủ, vị vương gia này bóp chặt 
 Ta bật cười khẽ: “Sao nào, lão Lục, ngài còn muốn hạ độc cho ta câm luôn à?”
 
 Tiêu Văn Thịnh đáp gọn: “Ý kiến hay đấy.”`
+  },{
+    id: 1355,
+    title: "Bước Ra Khỏi Cơn Mưa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/buoc-ra-khoi-con-mua.jpg",
+    link: "ngontinh/buoc-ra-khoi-con-mua.html",
+    type: "ngontinh",
+    desc: `Suốt quãng thời gian thầm thương trộm nhớ Lục Chước, nam thần của trường, tôi đã dốc hết sức để giảm cân.
+
+Hôm ấy, giữa giờ thể dục, cơn đói cồn cào làm tôi suýt ngất xỉu ngay trên sân.
+
+Lục Chước chẳng cho tôi cơ hội từ chối, cứ thế kéo thẳng tôi đi ăn.
+
+Cậu ta nén cơn bực bội trong lòng, gằn giọng: “Cậu thôi cái trò nhịn ăn chết tiệt ấy đi được không? Sau này ai còn dám lôi cơ thể cậu ra làm trò đùa, tôi sẽ tự tay xử lý kẻ đó, được chưa?”
+
+Thế mà cũng chính hôm ấy, tôi lại gom hết can đảm để tỏ tình với Lục Chước.
+
+Cậu ta chỉ bật cười mỉa mai, đảo mắt nhìn tôi từ đầu đến chân, rồi lạnh lùng buông một câu hỏi: “Béo như thế này, cậu không thấy bản thân ghê tởm sao?”
+`
+  },{
+    id: 1356,
+    title: "Khoai Lang Nướng Năm Mươi Hai Tệ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/khoai-lang-nuong-nam-muoi-hai-te.jpg",
+    link: "dammy/khoai-lang-nuong-nam-muoi-hai-te.html",
+    type: "dammy",
+    desc: `Sáu năm trước, tôi bám lấy Hạ Cẩn.
+
+Được anh cưng chiều hết mực, tôi tiêu tiền của anh, ở nhà anh mua, rồi dần sinh thói ngang ngược, đỏng đảnh.
+
+Ngoài miệng, tôi lúc nào cũng nói yêu anh.
+
+Thế nhưng, ngay khi công việc kinh doanh của anh rơi vào khủng hoảng, tôi lại vội vàng cắt đứt quan hệ.
+
+Lấy cớ xuống nhà mua khoai lang nướng, tôi rút sạch 52 tệ tiền mặt cuối cùng trong ví anh, rồi một đi không trở lại.
+
+Ngày gặp lại, anh đã là doanh nhân mới nổi mà ai nấy đều muốn kết giao, còn tôi chỉ là diễn viên hạng ba mươi sáu ế ẩm đến mức sắp bị đào thải.
+
+Bị ông chủ ép đến chúc rượu anh, tôi run tay làm đổ cả ly rượu vang lên thẳng đầu anh.
+
+Xong đời thật rồi, món nợ cũ còn chưa trả hết, nay tôi lại chuốc thêm thù mới.
+`
+  },{
+    id: 1357,
+    title: "Gả Cho Quận Vương Giả Ngốc",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/ga-cho-quan-vuong-gia-ngoc.jpg",
+    link: "cotrang/ga-cho-quan-vuong-gia-ngoc.html",
+    type: "cotrang",
+    desc: `Kiếp trước, Diêu Viễn Nghĩa bị cách chức, tịch thu gia sản, trở thành tội thần bị thiên hạ khinh rẻ.
+
+Ta bôn ba suốt ba tháng trời, từng bước giúp hắn lấy lại quan chức, rồi nhìn hắn leo lên làm quyền thần hô mưa gọi gió. Vậy mà đến cuối cùng, thứ ta nhận về lại là một nhát dao đâm thẳng vào tim, do chính tay hắn ra.
+
+“Đã cho nàng vinh hoa phú quý mà nàng vẫn chưa thấy đủ, nàng thật sự khiến ta quá thất vọng.”
+
+Được sống lại một đời, ta dứt khoát không đồng cam cộng khổ, cũng không cùng hắn dựng lại cơ đồ từ đống tro tàn.
+
+Ta đặt tờ giấy từ hôn ngay ngắn lên bàn rồi quay người đi, không buồn ngoái đầu lại: “Diêu đại nhân nay đã sa cơ lỡ vận, không còn xứng với ta nữa.”
+
+Hắn nhìn ta đầy thất vọng, giọng lạnh lẽo buông từng chữ: “Không ngờ lúc ta cùng đường nhất, người đầu tiên quay lưng bỏ rơi ta lại là nàng! Diệp Thư Vọng, nàng nhất định sẽ hối hận.”
+`
+  },{
+    id: 1358,
+    title: "Đừng Mang Tình Cũ Ra Thử Lòng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/dung-mang-tinh-cu-ra-thu-long.jpg",
+    link: "ngontinh/dung-mang-tinh-cu-ra-thu-long.html",
+    type: "ngontinh",
+    desc: `Tôi và Tạ Tuấn từng cùng nhau dựng nên sự nghiệp từ hai bàn tay trắng.
+
+Nhiều năm sau, trong buổi họp lớp, nghe tin người yêu cũ của anh đã ly hôn, anh sững người mất ba giây.
+
+Vậy mà ngay sau đó, anh vẫn giữ vẻ điềm tĩnh, ngồi bóc vỏ tôm cho tôi.
+
+Anh quên mất một điều cơ bản nhất: tôi dị ứng hải sản.`
+  },{
+    id: 1359,
+    title: "Nhận Một Triệu Bẻ Cong Tổng Tài",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/nhan-mot-trieu-be-cong-tong-tai.jpg",
+    link: "dammy/nhan-mot-trieu-be-cong-tong-tai.html",
+    type: "dammy",
+    desc: `Châu Kỳ Việt nhờ tôi bẻ cong anh trai cậu ta, hứa xong việc sẽ trả một triệu.
+
+Nhìn bề ngoài anh trai cậu ta có vẻ lạnh lùng, thực chất lại dễ dụ dỗ đến lạ. Tôi còn chưa kịp ra tay, anh ấy đã tự uốn cong như chiếc lò xo rồi.
+
+Sau này, tôi vô tình nghe lỏm được cuộc trò chuyện giữa hai anh em họ: “Anh vẫn chưa cưa đổ chị dâu à? Kịch bản em dựng ổn chứ?”
+
+“Ừ, khá ổn.”
+
+“Vậy chuyện anh hứa với em trước đây...”
+
+“Đợi chị dâu về nhà ta, anh lập tức sắp xếp.”
+
+Ngay khoảnh khắc đó, điện thoại tôi rung lên báo tin nhắn từ Châu Kỳ Việt: [Thêm một triệu nữa, cưới anh trai tôi đi. Nhân tiện, ảnh thích trò cosplay hầu gái lắm đấy.]
+`
+  },{
+    id: 1360,
+    title: "Mười Ba Năm Giữ Trọn Ân Nghĩa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/muoi-ba-nam-giu-tron-an-nghia.jpg",
+    link: "cotrang/muoi-ba-nam-giu-tron-an-nghia.html",
+    type: "cotrang",
+    desc: `Năm mười tuổi, ta bị huynh trưởng mê cờ bạc, nợ nần chồng chất, nhẫn tâm đem bán vào thanh lâu để gán nợ.
+
+May thay, đúng lúc nguy cấp ấy có một vị lão gia lòng dạ nhân hậu đi ngang qua. Ông thương tình bỏ bạc chuộc ta ra, đưa về phủ làm nha hoàn hầu hạ tiểu thư.
+
+Từ đó, cuộc đời ta sang một trang mới, lần đầu tiên biết thế nào là ăn no mặc ấm. Tiểu thư của ta lại vô cùng tốt bụng, còn đích thân dạy ta nhận từng mặt chữ.
+
+Ít lâu trước ngày tiểu thư xuất giá, huynh trưởng của ta nợ cờ bạc quá lớn nên bị người ta đánh chết. Bất đắc dĩ, ta đành xin phép về quê để lo liệu tang sự cho hắn.
+
+Lúc tiễn ta đi, tiểu thư nhét vào tay ta hai tấm ngân phiếu, dịu dàng dặn dò: “Khi trở về, ngươi nhớ mua thật nhiều bánh hoa mai ở huyện Chiếu Thủy nhé. Đã lâu rồi ta chưa được nếm lại hương vị ấy. Mua nhiều một chút để còn chia cho các tỷ tỷ trong viện cùng ăn.”
+
+Lo xong mọi việc ở quê, ta vội đi mua bánh rồi tức tốc lên đường quay lại, chỉ mong về kịp trước lễ xuất giá của tiểu thư vài ngày.
+
+Thế nhưng người tính không bằng trời tính. Vừa đặt chân về đến nơi, thứ đang chờ ta chỉ còn là lần cuối cùng được nhìn mặt lão gia và phu nhân.
+`
+  },{
+    id: 1361,
+    title: "Nuông Chiều Em Trai Phản Diện",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/nuong-chieu-em-trai-phan-dien.jpg",
+    link: "ngontinh/nuong-chieu-em-trai-phan-dien.html",
+    type: "ngontinh",
+    desc: `Tôi xuyên không thành người chị kế độc ác của nam chính.
+
+Đáng lẽ tôi phải dè dặt lấy lòng cậu ta, tìm cách bám vào hào quang của nam chính để giữ lấy mạng sống.
+
+Nhưng tôi lại là chị gái của cậu cơ mà.
+
+Giữa ngày hè oi ả, tôi gác thẳng chân lên bàn, chẳng chút e dè sai bảo: “Đi lấy cho chị cây kem đi!”
+
+Nam chính chỉ biết im thin thít.
+
+Đến mùa đông giá rét, tôi cuộn tròn trong chăn ấm, cất giọng gọi: “Chị muốn ăn dâu tây ~”
+
+Nam chính khựng lại một nhịp rồi đáp: “... Được.”
+
+Về sau, trên thương trường nổi lên một vị tổng tài trẻ tuổi quyền thế ngút trời. Thế nhưng cái tên được ghim đầu danh bạ điện thoại của người đàn ông ấy lại là: Chị gái xinh đẹp nhất trần đời.
+`
+  },{
+    id: 1362,
+    title: "Lạc Vào Giấc Mơ Của Bạn Cùng Phòng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/lac-vao-giac-mo-cua-ban-cung-phong.jpg",
+    link: "dammy/lac-vao-giac-mo-cua-ban-cung-phong.html",
+    type: "dammy",
+    desc: `Bạn cùng phòng của tôi nổi tiếng khắp trường là một đóa hoa lạnh lùng, kiêu kỳ, lại còn có gai. Thư tình không nhận, WeChat chẳng thèm thêm, lời tỏ tình cũng bỏ ngoài tai.
+
+Nghe tin đồn cậu ta là gay, tôi chỉ thấy buồn cười. Ai ở ký túc xá chẳng rõ Cố Ngôn đối xử với con trai còn lạnh nhạt hơn, nhất là với tôi, cứ như tôi mang mối thù giết cha với cậu ta vậy.
+
+Đêm nọ, chẳng hiểu vì sao tôi lại lạc vào giấc mơ của Cố Ngôn. Trong mơ, cậu ta ôm một chàng trai nhỏ da trắng mịn màng rồi hôn lấy hôn để.
+
+Dáng người Cố Ngôn cao ráo, đẹp đẽ, khiến người nằm gọn trong vòng tay trông nhỏ bé đến tội nghiệp. Tiếng rên khe khẽ của chàng trai nhỏ nghe quen tai vô cùng.
+
+Tôi bước lại gần nhìn kỹ thì hai chân bủn rủn ngay lập tức.
+
+Vãi! Chẳng lẽ người đó lại là tôi sao?
+
+Cố Ngôn đúng là đáng sợ thật. Ngoài đời thì xem tôi như kẻ thù, vậy mà trong mơ lại ôm hôn say đắm đến thế.
+`
+  },{
+    id: 1363,
+    title: "Thế Thân Của Bạch Nguyệt Quang",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/the-than-cua-bach-nguyet-quang.jpg",
+    link: "cotrang/the-than-cua-bach-nguyet-quang.html",
+    type: "cotrang",
+    desc: `Biểu tỷ vốn là ánh trăng sáng trong lòng phu quân ta. Ngày thành thân, nàng ta từng nói rằng nhờ nể mặt nàng ta, Lộ Uyên nhất định sẽ đối đãi với ta thật tốt.
+
+Sau khi thành hôn, tình cảm giữa hai chúng ta cũng coi như hòa thuận. Cho đến một hôm ta dạo bước trên phố, tình cờ bắt gặp hai người họ đang lén gặp riêng.
+
+Biểu tỷ mắt ngấn lệ, khẽ gọi: “Lộ tướng quân...”
+
+Lộ Uyên cau mày đáp: “Vị đại tỷ này, nếu có oan ức thì hãy đến nha môn mà trình báo. Ta chỉ là một võ tướng thô kệch, không quản những chuyện vặt vãnh này.”
+`
   },
 
 
