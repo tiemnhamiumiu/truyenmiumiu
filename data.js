@@ -27897,6 +27897,190 @@ Biểu tỷ mắt ngấn lệ, khẽ gọi: “Lộ tướng quân...”
 
 Lộ Uyên cau mày đáp: “Vị đại tỷ này, nếu có oan ức thì hãy đến nha môn mà trình báo. Ta chỉ là một võ tướng thô kệch, không quản những chuyện vặt vãnh này.”
 `
+  },{
+    id: 1364,
+    title: "Quái Vật Mang Tên Từ Thiện",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/quai-vat-mang-ten-tu-thien.jpg",
+    link: "ngontinh/quai-vat-mang-ten-tu-thien.html",
+    type: "ngontinh",
+    desc: `Từ nhỏ, tôi đã là cô công chúa được cưng chiều bậc nhất trong giới thượng lưu Bắc Kinh.
+
+Cha tôi đứng đầu danh sách những người giàu có nhất, mẹ tôi là nhà thiết kế lừng danh, còn em gái tôi là một Ảnh hậu nổi tiếng. Ai nhìn vào cũng ngưỡng mộ, bảo rằng tôi đang nắm trong tay kịch bản nữ chính hoàn hảo như trong tiểu thuyết.
+
+Mọi chuyện cứ thế êm đềm trôi đi, cho đến ngày tôi bị bắt cóc.
+
+Khi tên bắt cóc ra tay chặt tôi thành từng mảnh, hắn kề sát bên tai tôi mà thì thầm: “Người nhà cô thuê tôi đến đấy. Đoán thử xem là ai trong số họ nào?”
+
+Năm năm đã trôi qua kể từ khoảnh khắc kinh hoàng ấy.
+
+Tôi sống lại, và một lần nữa bước qua cánh cổng nhà họ Thời.
+`
+  },{
+    id: 1365,
+    title: "Cơn Mưa Sao Rơi Sưởi Ấm Kẻ Đứng Ngoài Ánh Sáng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/con-mua-sao-roi-suoi-am-ke-dung-ngoai-anh-sang.jpg",
+    link: "dammy/con-mua-sao-roi-suoi-am-ke-dung-ngoai-anh-sang.html",
+    type: "dammy",
+    desc: `Tôi sinh ra ở vị trí con út trong gia đình, là kẻ bị ghét bỏ và chẳng nhận được chút coi trọng nào.
+
+Từ nhỏ đến lớn, cuộc đời tôi luôn bị che khuất dưới cái bóng quá lớn của các anh trai. Tự ti, khép kín, tầm thường là tất cả những gì người ta dùng để gắn mác cho tôi.
+
+Việc làm liều lĩnh và vượt giới hạn nhất đời tôi chính là nhân lúc cậu trai nghèo Yến Tùy rơi vào bước đường cùng, tôi đã ép anh ta ký vào bản hợp đồng hôn nhân.
+
+Suốt bốn năm đằng đẵng sau đó, đối diện với sự bạo lực lạnh lẽo hết ngày này qua ngày khác, tôi dần nhận ra anh ta vốn dĩ chẳng hề có chút tình cảm nào với mình. Thế nhưng, tôi vẫn giữ lấy sự cố chấp duy nhất ấy, dù đau đớn đến mấy cũng quyết không buông tay.
+
+Cho đến một ngày, căn bệnh quái ác ập đến và bắt đầu gặm nhấm từng mảng ký ức của tôi. Tôi quên bẵng đi lần đầu tiên mình gặp Yến Tùy.
+
+Trong đoạn ký ức mờ nhòe, một chàng trai nhỏ tuổi hơn đeo máy trợ thính nhìn tôi bằng ánh mắt cố chấp đến cực đoan, khẩn thiết nói: “Anh phải yêu em mãi mãi. Anh hứa đi.”
+`
+  },{
+    id: 1366,
+    title: "Ba Kiếp Đợi Nàng Hóa Thần",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/ba-kiep-doi-nang-hoa-than.jpg",
+    link: "cotrang/ba-kiep-doi-nang-hoa-than.html",
+    type: "cotrang",
+    desc: `Trong cả sư môn, chỉ riêng ta là người bình thường.
+
+Ta dứt khoát buông xuôi, nhận mình là một đống tro tàn.
+
+Đại sư tỷ mang mệnh nữ chính truyện ngược, thích tự chuốc khổ vào thân, nhưng ít ra trong lòng nàng vẫn còn chút tiếc nuối.
+
+Nhị sư tỷ là kẻ si tình mù quáng, bệnh đã ngấm vào tủy, thuốc nào cũng không cứu nổi.
+
+Tiểu sư muội thì đích thị là bậc thầy trà xanh, thủ đoạn cao tay nhất thiên hạ.
+
+Còn ta, chính là nhân vật qua đường Giáp trong truyền thuyết.
+`
+  },{
+    id: 1367,
+    title: "Mỹ Nhân Ngốc Nghếch Và Cái Giá Phải Trả",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/my-nhan-ngoc-nghech-va-cai-gia-phai-tra.jpg",
+    link: "ngontinh/my-nhan-ngoc-nghech-va-cai-gia-phai-tra.html",
+    type: "ngontinh",
+    desc: `Chị dâu tôi là kiểu mỹ nhân ngốc nghếch, ngày nào cũng chỉ biết cắn môi, chu miệng làm nũng.
+
+Đúng hôm cả nhà mở tiệc mừng tôi đỗ đại học, chị ta lén đổ nước tẩy toilet vào ly nước trái cây của tôi.
+
+Cổ họng tôi bị bỏng nặng, từ đó không bao giờ cất tiếng hát được nữa.
+
+Ngôi trường âm nhạc danh giá mà tôi phải vất vả lắm mới thi đỗ cũng xóa tên tôi khỏi danh sách nhập học ngay sau đó.
+
+Uất ức đến cùng cực, tôi ầm ĩ đòi chị dâu bồi thường. Chị ta chỉ bĩu môi phân bua: “Người ta chỉ là đầu óc chậm chạp, không phân biệt nổi nước tẩy toilet với siro thôi mà, có phải người ta cố tình đâu!”
+
+Bị vẻ ngoài mong manh yếu đuối của chị ta làm cho mê muội, anh trai tôi quay sang quát tôi xối xả: “Mày có bị câm luôn đâu mà làm quá lên thế! Chị dâu mày vốn nhát gan, mày dọa cô ấy sợ thì đừng trách tao không nể tình anh em!”
+
+Cơn giận dồn lên tận cổ khiến tôi mất hết lý trí. Tôi lao về phía hai người họ, định tung nắm đấm.
+
+Nhưng anh trai tôi đã nhanh chân đá thẳng vào người tôi, khiến tôi lăn xuống cầu thang, chết đi trong nỗi uất nghẹn không nguôi.
+
+Đến khi mở mắt ra lần nữa, tôi nhận ra mình đã quay về đúng ngày diễn ra bữa tiệc mừng đỗ đại học năm ấy.
+`
+  },{
+    id: 1368,
+    title: "Chết Mới Biết Tình Yêu Của Người",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/chet-moi-biet-tinh-yeu-cua-nguoi.jpg",
+    link: "dammy/chet-moi-biet-tinh-yeu-cua-nguoi.html",
+    type: "dammy",
+    desc: `Bị xe tông chết, nửa đêm tôi lảng vảng tới đầu giường kẻ thù không đội trời chung, định dọa cho hắn hồn bay phách lạc.
+
+Nào ngờ vừa đến nơi, tôi lại thấy hắn mặt mày đẫm lệ, run rẩy hôn lên di ảnh của mình.
+
+Tôi há hốc miệng. Chết tiệt, hắn thích tôi sao?!
+
+Qua cơn sững sờ, lửa giận bốc lên ngùn ngụt, tôi vung tay tát bốp vào sau gáy hắn: “Mày câm à, thích tao sao không mở miệng nói thẳng!”
+
+“Giờ khóc lóc hôn ảnh thì ích gì, trước đây mày chết rồi sao? Không biết đè tao ra mà hôn à?!”
+
+“Đồ vô dụng!”
+
+Câu mắng còn chưa dứt, trước mắt tôi bỗng lóe lên một tia sáng, rồi tôi trọng sinh.
+`
+  },{
+    id: 1369,
+    title: "Mùa Hoa Rơi Gặp Lại Chàng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/mua-hoa-roi-gap-lai-chang.jpg",
+    link: "cotrang/mua-hoa-roi-gap-lai-chang.html",
+    type: "cotrang",
+    desc: `Vệ Hành trở thành phế nhân, đường tỷ không muốn gả cho hắn để phải chịu khổ, bèn lợi dụng kẽ hở trong tờ hôn ước mà đẩy ta lên kiệu hoa thay mình.
+
+Nào ngờ về sau Vệ Hành bình phục, lại ra sa trường lập nên chiến công hiển hách, được phong làm Trấn Quốc Đại tướng quân. Còn ta, kẻ từng bị người đời cười là ngốc nghếch, bỗng chốc bước lên ngôi vị nhất đẳng quý phu nhân chốn kinh thành.
+
+Một ngày nọ, đường tỷ vác hành lý tìm đến tận Vệ phủ, gục xuống trước cổng lớn khóc nức nở, nước mắt lã chã: “Người lẽ ra phải thành thân với chàng là ta. Năm xưa chính tiện nhân này khăng khăng đòi lên kiệu hoa thay thế...”
+
+Vệ Hành chẳng buồn để tâm. Hắn nhẹ nhàng bế ta xuống xe ngựa, ngay cả một cái liếc mắt cũng không dành cho nàng ta: “Phu nhân nhà ta không ưa ồn ào, phiền cô nương đứng tránh ra xa một chút.”
+`
+  },{
+    id: 1370,
+    title: "Đừng Mặc Váy Trắng Ở Xứ Sở Cổ Tích",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/dung-mac-vay-trang-o-xu-so-co-tich.jpg",
+    link: "ngontinh/dung-mac-vay-trang-o-xu-so-co-tich.html",
+    type: "ngontinh",
+    desc: `【Chào mừng đến với thế giới truyện cổ Grimm.】
+
+【Hãy tuân thủ các quy tắc dưới đây.】
+
+【Đừng dễ dàng đặt niềm tin vào những nàng công chúa đã kết hôn.】
+
+【Lời ngọt ngào của loài vật vốn thật giả đan xen, cần phải suy xét cho kỹ.】
+
+【Mọi nhân vật ở đây đều bước ra từ “Truyện cổ Grimm”, nếu chạm trán nhân vật thuộc về tác giả khác, hãy lập tức tiêu diệt.】
+`
+  },{
+    id: 1371,
+    title: "Từ Chối Chín Mươi Chín Lần",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/tu-choi-chin-muoi-chin-lan.jpg",
+    link: "dammy/tu-choi-chin-muoi-chin-lan.html",
+    type: "dammy",
+    desc: `Như mọi hôm, tôi thức dậy từ rất sớm để đến canh sẵn ở nhà thi đấu.
+
+Hôm nay tôi mang theo cả xấp chín mươi chín bức thư tình, thức đến ba bốn giờ sáng mới chép tay xong. Đây là món quà tôi chuẩn bị để ngỏ lời với nam chính Tiêu Nhiên.
+
+Giữa lúc tôi đang ngồi đợi trong tâm trạng bồn chồn, giọng nói của hệ thống bỗng vang lên trong đầu: “Ký chủ, lần này cậu thấy có cửa thành công không?”
+
+Tôi vỗ ngực, đáp đầy tự tin: “Yên tâm đi, lần này kiểu gì cũng làm Tiêu Nhiên cảm động đến rơi nước mắt.”
+
+“Cậu chắc chưa đó? Tuần trước cậu cũng nói y hệt thế này, cuối cùng lại suýt kéo tụt quần người ta.” Hệ thống hóa thành một đám mây nhỏ, nhìn tôi bằng ánh mắt đầy ngờ vực. “Lúc đó nam chính chỉ hận không thể lột da cậu ngay tại chỗ thôi.”
+
+Tôi đưa tay gãi mũi, cười gượng: “Lần trước chỉ là sự cố ngoài ý muốn thôi mà, hahaha…”
+
+Tuần trước, ngay lúc đang tỏ tình với Tiêu Nhiên, tôi chẳng may trượt chân ngã nhào. Không kịp rụt tay lại, tôi vô tình kéo tuột quần cậu ta xuống ngay trước bàn dân thiên hạ.
+
+Nếu ánh mắt có thể giết người, có lẽ tôi đã thủng trăm ngàn lỗ từ lâu rồi.
+
+Đúng lúc ấy, tiếng nói cười vang lên gần đó kéo tôi thoát khỏi dòng hồi tưởng.
+
+Vừa trông thấy bóng dáng quen thuộc, mắt tôi sáng rực lên, theo phản xạ chạy vội về phía đó: “Tiêu Nhiên!”
+
+Nhóm người đi cùng liền dừng bước. Chàng thanh niên tóc nâu hạt dẻ đứng ở giữa vừa thấy tôi đã biến sắc: “Sao lại là cậu nữa vậy?!”
+
+“Tiêu Nhiên, cậu đồng ý hẹn hò với tôi nhé? Đây là thư tôi viết tặng cậu.” Tôi đưa cả xấp thư dày cộp ra trước mặt cậu ta.
+
+Đám người xung quanh liền huýt sáo trêu chọc. Thậm chí có kẻ còn cười cợt: “Đẳng cấp của anh Tiêu nhà mình phải thế chứ! Sức hút lớn đến mức đàn ông cũng phải quỳ gối luôn hahaha!”
+
+Tiêu Nhiên liếc xéo bọn họ một cái, tất cả lập tức im bặt.
+
+Trước lời tỏ tình của tôi, cậu ta chẳng mảy may động lòng, ánh mắt lộ rõ vẻ chán ghét: “Cút đi! Đồ gay tránh xa tôi ra! Thật ghê tởm!”
+
+Dứt lời, cậu ta vung tay đẩy mạnh tôi ra. Tôi mất thăng bằng ngã nhào xuống đất, xấp thư cũng rơi vương vãi khắp nơi.
+
+Đúng như dự đoán, lần tỏ tình thứ chín mươi chín lại thất bại.
+`
+  },{
+    id: 1372,
+    title: "Tú Cầu Rơi Vào Tay Tướng Quân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/tu-cau-roi-vao-tay-tuong-quan.jpg",
+    link: "cotrang/tu-cau-roi-vao-tay-tuong-quan.html",
+    type: "cotrang",
+    desc: `Ta sống lại, và trở về đúng ngày ném tú cầu kén chồng.
+
+Tỷ tỷ Thẩm Doanh Nguyệt đầy lòng không cam, quỳ sụp trước mặt phụ mẫu, vừa khóc vừa van xin: “Vì sao muội muội được dự tuyển tú, làm phi tần mang vinh quang về cho gia tộc, còn con lại phải phó mặc chuyện trăm năm cho một quả tú cầu? Con không chịu, con cũng muốn vào cung!”
+
+Nhìn dáng vẻ ấy của nàng, ta càng chắc chắn tỷ tỷ cũng đã trọng sinh. Kiếp trước, nàng ghen ghét ta suốt bao năm, vì thấy ta được thánh ân sủng ái, một đường thuận lợi leo lên ngôi vị Quý phi.
+
+Giờ nàng muốn giành lấy cơ hội vào cung của ta, ta chỉ khẽ mỉm cười, bình thản đáp: “Được thôi, ta nhường cơ hội này cho tỷ.”
+
+Ta thật sự muốn xem, giữa chốn cung đình đầy cạm bẫy ấy, nàng trụ được bao lâu.
+`
   },
 
 
