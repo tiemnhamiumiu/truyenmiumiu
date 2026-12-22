@@ -28081,6 +28081,170 @@ Giờ nàng muốn giành lấy cơ hội vào cung của ta, ta chỉ khẽ m�
 
 Ta thật sự muốn xem, giữa chốn cung đình đầy cạm bẫy ấy, nàng trụ được bao lâu.
 `
+  },{
+    id: 1373,
+    title: "Quy Tắc Ký Túc Xá Lúc Ba Giờ Sáng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/quy-tac-ky-tuc-xa-luc-ba-gio-sang.jpg",
+    link: "ngontinh/quy-tac-ky-tuc-xa-luc-ba-gio-sang.html",
+    type: "ngontinh",
+    desc: `Trần Linh, bạn cùng phòng của tôi, rất thích đặt ra những quy tắc kỳ quặc. Chẳng hạn, sau khi ký túc xá tắt đèn mất điện thì không được bật bất kỳ nguồn sáng nào, hay đồ ăn vặt đã bóc vỏ thì phải ăn cho hết trong vòng năm phút.
+
+Hễ chúng tôi không tuân theo, cô ấy sẽ lải nhải bên tai tôi suốt cả ngày không dứt.
+
+Vậy mà đúng ba giờ sáng hôm nay, Trần Linh lại đánh thức cả bọn giữa lúc đang ngủ say, rồi lên tiếng: “Các cậu nhất định phải sống sót, buổi diễn tập chính thức kết thúc tại đây rồi.”
+
+Dứt lời, cô ấy nở một nụ cười kỳ quái, quay người đi thẳng ra hành lang.
+
+Ngay sau đó, một tiếng hét thất thanh vang lên từ tầng dưới.
+
+Trần Linh đã gieo mình nhảy lầu tự tử từ căn phòng ngủ ở tầng ngay bên dưới phòng chúng tôi.
+`
+  },{
+    id: 1374,
+    title: "Treo Thưởng Lấy Mạng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/treo-thuong-lay-mang.jpg",
+    link: "dammy/treo-thuong-lay-mang.html",
+    type: "dammy",
+    desc: `Thẩm Tước, lão đại của tổ chức sát thủ, vốn mang thể chất hàn lạnh từ nhỏ, tính tình lại tàn nhẫn vô tình. Chỉ vì một lần tôi lỡ lời cãi lại, hắn liền ban bố lệnh truy nã cấp cao nhất để lấy đầu tôi.
+
+Tôi cầm theo cây roi mềm, trèo thẳng vào phòng ngủ của hắn rồi quỳ rạp xuống sàn. Thẩm Tước uể oải đạp gót chân lên người tôi, buông lời mắng tôi là con chó bẩn thỉu.
+
+Mắt tôi đỏ ngầu, khẩu súng vô tình cướp cò, làm vấy bẩn cả người hắn.
+
+Về sau, đồng tử của Thẩm Tước dần tán loạn, giọng nói khàn đặc: “Đúng là đồ chó đần, mới chạm vào đã...”
+
+Hắn hít sâu một hơi, tiếp tục ra lệnh: “Tối nay mày phải đeo bao, còn phải giúp tao làm ấm người.”`
+  },{
+    id: 1375,
+    title: "Phu Quân Cướp Công Đòi Hưu Thê Rước Ngoại Thất",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/phu-quan-cuop-cong-doi-huu-the-ruoc-ngoai-that.jpg",
+    link: "cotrang/phu-quan-cuop-cong-doi-huu-the-ruoc-ngoai-that.html",
+    type: "cotrang",
+    desc: `Vị tướng quân nọ vừa sủng ái được một nữ tử, đã vội vàng muốn hạ thấp ngôi chính thất của ta.
+
+Ta cầm lá hưu thư trong tay, cười lạnh một tiếng: “Cố Niên Vũ, chàng thật quá tự phụ rồi.”
+
+Chàng có tài hùng biện, bày mưu tính kế cho cả ngàn quân. Còn ta lại nắm trong tay thuật sai khiến vạn quỷ.
+
+Nếu năm xưa không có ta âm thầm giúp sức, chiến công lẫy lừng hôm nay của chàng từ đâu mà có?
+`
+  },{
+    id: 1376,
+    title: "Lần Cầu Hôn Thứ 100 Của Ảnh Đế",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/lan-cau-hon-thu-100-cua-anh-de.jpg",
+    link: "ngontinh/lan-cau-hon-thu-100-cua-anh-de.html",
+    type: "ngontinh",
+    desc: `Giữa đêm khuya, Hoắc Cảnh, ảnh đế thuộc hàng đầu, đăng lên mạng xã hội tấm hình anh ôm chó khóc lóc, đi kèm dòng trạng thái: 【Cầu hôn lần thứ 99 lại trượt rồi huhu!】
+
+Nửa tiếng trôi qua, tiểu hoa đang lên là Giang Uyển cũng tung ảnh tự sướng với lời đề: 【Đến lần cầu hôn thứ 100, em sẽ gật đầu.】
+
+Toàn cõi mạng tức khắc nổ tung, dân tình đua nhau giục Hoắc Cảnh nhanh chóng thực hiện màn cầu hôn lần thứ 100.
+
+Mười phút sau, Hoắc Cảnh gắn thẳng tên Giang Uyển và đáp trả, chẳng chừa lại chút mặt mũi nào:
+
+【Cọ, cọ, cọ, kiếp trước cô làm mút trang điểm hay sao mà kiếp này khoái cọ nhiệt dữ vậy!】
+
+【Tôi cầu hôn trượt đã đủ bực rồi, cô còn cố ý nhảy nhót ngay trước mắt tôi!】
+
+【Cô còn cọ nhiệt nữa thì tôi sống mái với cô luôn đấy!】
+
+Mắng xéo Giang Uyển xong xuôi, Hoắc Cảnh liền quay qua nhắn tin cho tôi: “Vợ ơi, rốt cuộc đến bao giờ em mới chịu cho anh danh phận đây huhu!”
+`
+  },{
+    id: 1377,
+    title: "Lừa Tình Yêu Qua Mạng Đụng Trúng Bạn Cùng Phòng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/lua-tinh-yeu-qua-mang-dung-trung-ban-cung-phong.jpg",
+    link: "dammy/lua-tinh-yeu-qua-mang-dung-trung-ban-cung-phong.html",
+    type: "dammy",
+    desc: `[Những kẻ bị lừa khi yêu qua mạng đều là đồ ngu.]
+
+Vì quá tức giận, tôi liền lập nick phụ để quay sang lừa tình lại hắn.
+
+Mọi chuyện cứ thế trôi qua cho đến ngày khai giảng, khi tôi vô tình liếc thấy màn hình máy tính của bạn cùng phòng.
+
+“Cậu mới đổi ảnh đại diện à?” Tôi hỏi.
+
+“Nick phụ thôi. Kỳ nghỉ đông vừa rồi có người lừa tôi yêu qua mạng, báo hại tôi ra tận sân bay chờ mà chẳng thấy bóng dáng đâu.”
+
+Mồ hôi lạnh túa ra sau lưng, tôi gượng gạo đáp: “Khốn nạn thế cơ à?”
+
+“Ừ,” cậu ta thuận tay khoác lên vai tôi, “cậu thử đoán xem nếu tôi tóm được người đó thì nên xử lý thế nào?”
+`
+  },{
+    id: 1378,
+    title: "Hương Vị Máu Và Lửa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/huong-vi-mau-va-lua.jpg",
+    link: "cotrang/huong-vi-mau-va-lua.html",
+    type: "cotrang",
+    desc: `Cha ta vốn là bậc thầy nấu nướng, tiếng tăm vang khắp mười dặm tám làng.
+
+Nhắc đến món dê quay qua tay ông là người ta nhớ ngay lớp da vàng giòn rụm, thớ thịt bên trong mềm ngọt đậm đà. Mùi thơm bay ra, ai ngửi thấy cũng phải thèm.
+
+Nghe danh ấy, ái thiếp của Nhiếp Chính Vương cho người triệu cha ta vào phủ trổ tài, lại còn chỉ đích danh muốn một con dê quay nguyên vẹn.
+
+Cha ta hăm hở lên đường. Đến lúc bị đám kẻ hầu người hạ trong phủ vứt trả ra ngoài thì khắp người ông đã bị lửa thiêu cháy rụi da thịt.
+
+Ngọn nguồn của chuyện này hóa ra chỉ vì vị ái thiếp kia nhất thời nổi hứng, nằng nặc đòi nếm một món dê quay mà không có chút mùi thịt dê nào.
+
+Hay tin dữ, mẹ ta không rơi lấy một giọt nước mắt.
+
+Ba tháng sau biến cố ấy, bà bắc một chiếc nồi lớn ngay trước cổng phủ Nhiếp Chính Vương, mở hàng bán món dê.
+`
+  },{
+    id: 1379,
+    title: "Mười Năm Học Ngôn Ngữ Ký Hiệu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/muoi-nam-hoc-ngon-ngu-ky-hieu.jpg",
+    link: "ngontinh/muoi-nam-hoc-ngon-ngu-ky-hieu.html",
+    type: "ngontinh",
+    desc: `Người đàn ông tôi kết hôn vốn nổi tiếng lạnh lùng và cấm dục. Vậy mà khi tôi vô tình đẩy cửa phòng ngủ, cảnh tượng bày ra trước mắt lại là thế này...
+
+“Đứng ngây ra đó làm gì? Em muốn giúp anh à?”
+
+Anh ấy đang thong dong tựa lưng vào đầu giường, ánh mắt nhìn sang tôi đầy vẻ trêu chọc.
+
+Lúc ấy tôi không thể lên tiếng, đành giơ tay ra hiệu: “Xin lỗi, em quên gõ cửa.”
+
+Ngay sau đó, tôi bị kéo phắt lên rồi ấn xuống giường.
+
+“Hiểu rồi, vậy em giúp anh đi.”
+
+?
+
+Không phải thế.
+
+Rốt cuộc anh ấy đang hiểu lầm sang chuyện gì vậy?`
+  },{
+    id: 1380,
+    title: "Bị Tiểu Bạch Kiểm Đánh Dấu, Tổng Tài Bất Đắc Dĩ Dưỡng Thai",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/bi-tieu-bach-kiem-danh-dau-tong-tai-bat-dac-di-duong-thai.jpg",
+    link: "dammy/bi-tieu-bach-kiem-danh-dau-tong-tai-bat-dac-di-duong-thai.html",
+    type: "dammy",
+    desc: `Bệnh viêm dạ dày tái phát khiến tôi nôn thốc nôn tháo không ngừng, vậy mà Giang Du Bạch lại khăng khăng bảo tôi đang mang thai.
+
+Nghe xong, tôi sững người mất mấy giây rồi lạnh lùng đuổi cậu ta cút đi.
+
+Cậu ta nghiêm túc phân bua rằng tôi là Omega, còn cậu là Alpha; kỳ phát tình của tôi đã được cậu đánh dấu hoàn toàn, nên chắc chắn tôi có thai và cậu phải chịu trách nhiệm.
+
+Tôi đáp trả ngay rằng đầu óc cậu có vấn đề, làm gì có chuyện Alpha, Beta hay Omega ở đây, chắc là do làm bài tập giải tích quá sức hoặc ôn thi tiếng Anh bốn sáu cấp đến phát điên rồi.
+`
+  },{
+    id: 1381,
+    title: "Hoàng Thượng Hôm Nay Lại Bị Đánh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/hoang-thuong-hom-nay-lai-bi-danh.jpg",
+    link: "cotrang/hoang-thuong-hom-nay-lai-bi-danh.html",
+    type: "cotrang",
+    desc: `Ta là người đứng đầu lục cung. Hôm ấy, ta cùng các phi tần tiếp lão thái giám đến hỏi xem bọn ta nghĩ thế nào về việc Tiểu Hoàng đế đòi ngự giá thân chinh.
+
+Ta đáp: “Chuyện này e là khó đánh giá.”
+
+Quý phi tiếp lời: “Không phải người trong nghề thì khó mà bàn luận được.”
+
+Thục Phi chốt lại: “Thôi thì bọn ta đành cầu chúc cho hắn gặp nhiều may mắn vậy.”
+
+Tiểu Hoàng đế nghe xong thì im bặt, không thốt nổi lời nào.
+
+Một lúc lâu sau, hắn mới lên tiếng: “Trẫm vẫn thường thấy, chính vì không đủ tàn nhẫn nên trẫm mới lạc lõng giữa đám người các ngươi.”
+`
   },
 
 

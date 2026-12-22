@@ -13,11 +13,11 @@ let scrollTrackingReady = true;
 const FACEBOOK_ADS = {
         shopee: {
             title: "Quảng cáo Shopee",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid032HAcwieoqHBBJHZmk77Qm2xY5j4RKzZiSp5D2VV5rx9pTuYXWQNpLyBnFThvJN5jl&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02UfrqHR2x1dsjui7BxcRDd1d7WGSyFHTKhTq5esX39Kj11yrSiGHXwUvfKjwSKhdDl&id=61594034743775"
         },
         shopeefood: {
             title: "Quảng cáo ShopeeFood",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02b8tEMVgDKB1es5XGP7voZSvZXn7dLMA3WN3F9gXsywrznTG62ys9wDB9KrDpzV5sl&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02FU5X4JqGHSSwF8rwUzYeHCbu4d7X7isSN4sztX1jB43TDNrsCVAxp4pdbdX8pLW1l&id=61594034743775"
         }
     };
 
