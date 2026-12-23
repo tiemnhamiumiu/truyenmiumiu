@@ -28245,6 +28245,177 @@ Tiểu Hoàng đế nghe xong thì im bặt, không thốt nổi lời nào.
 
 Một lúc lâu sau, hắn mới lên tiếng: “Trẫm vẫn thường thấy, chính vì không đủ tàn nhẫn nên trẫm mới lạc lõng giữa đám người các ngươi.”
 `
+  },{
+    id: 1382,
+    title: "Thanh Xuân Khép Lại",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/thanh-xuan-khep-lai.jpg",
+    link: "ngontinh/thanh-xuan-khep-lai.html",
+    type: "ngontinh",
+    desc: `Tôi từng tin rằng giữa tôi và nam thần của trường có một sự quan tâm ngầm dành cho nhau, từ cả hai phía.
+
+Cậu ta chỉ trêu mỗi mình tôi, còn tôi thì âm thầm chịu đựng, thành ra chẳng ai chịu mở lời trước.
+
+Mãi đến một hôm, tôi mới nhận ra người cậu ta thật sự để tâm lại là cô bạn thân của tôi, người đang nói với cậu ta: “Lại trêu Tiểu Ý nhà tôi hả? Cẩn thận bố đánh cho đấy!”
+
+Nhìn hai người họ đùa giỡn thân mật với nhau như thế, tôi hiểu mình chẳng còn lý do gì để níu giữ thứ tình cảm đơn phương này nữa.
+
+Vậy nên tôi quyết định gạt bỏ nó đi, dứt khoát và hoàn toàn.
+
+Mấy tháng sau, cô bạn thân ấy quay sang hỏi nam thần của trường: “Dạo này cậu không chọc Thẩm Ý Lễ nữa, có phải thích cậu ấy rồi không? Nói thật với bố đi.”
+
+Cậu nam thần cố làm ra vẻ thờ ơ, thế nhưng hai vành tai lại đỏ bừng lên, và cậu ta chỉ đáp gọn một tiếng: “Ừ, thích.”
+
+Nghe xong, tôi bật cười mỉa mai, hỏi lại: “Ghê tởm thật, đừng nói đây là lời tỏ tình nhé?”
+`
+  },{
+    id: 1383,
+    title: "Sau Khi Tỏ Tình Thất Bại, Bạn Thân Lại Ghen Rồi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/sau-khi-to-tinh-that-bai-ban-than-lai-ghen-roi.jpg",
+    link: "dammy/sau-khi-to-tinh-that-bai-ban-than-lai-ghen-roi.html",
+    type: "dammy",
+    desc: `Tỏ tình thất bại với cậu bạn thân từ thuở nhỏ, tôi đành rủ đám bạn ra ngoài ăn tối giải sầu. Chẳng ngờ lúc quay về, tôi lại bị chính người bạn thân ấy chặn đường ngay ngoài hành lang.
+
+“Tô An Mị, anh hối hận rồi.”
+
+Nhìn vẻ mặt tuyệt vọng đầy day dứt của Lục Hiến như thể vừa đánh mất tất cả, tôi ngơ ngác.
+
+Tôi: Hả????`
+  },{
+    id: 1384,
+    title: "Đậu Hoa Ngọt Đắng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/dau-hoa-ngot-dang.jpg",
+    link: "cotrang/dau-hoa-ngot-dang.html",
+    type: "cotrang",
+    desc: `Ta tên là Đậu Nương, chữ “Đậu” trong hai tiếng đậu hoa.
+
+Hôm ấy, một chiếc kiệu nhỏ chẳng mấy ai để mắt tới đã đón ta vào phủ Duệ Vương, nâng ta lên làm thiếp thất của ngài.
+
+Người ngoài nghe tin đều xuýt xoa bảo ta số tốt. Một cô gái câm bán đậu hũ ở cổng thành mà nay được bước chân vào cửa vương phủ, ấy là phúc phận biết bao kẻ ao ước cả đời cũng không có.
+
+Chỉ riêng Ngô thẩm là chẳng nghĩ như thế. Bà nói ta nào có phúc gì, một thân con gái trong sạch lại tự mình dấn vào vũng bùn lầy kia.
+
+Ta hiểu lời bà nói, bởi kiếp trước ta đã chết ngay trong phủ Duệ Vương này.
+`
+  },{
+    id: 1385,
+    title: "Mười Một Năm Không Bằng Một Chút Mới Lạ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/muoi-mot-nam-khong-bang-mot-chut-moi-la.jpg",
+    link: "ngontinh/muoi-mot-nam-khong-bang-mot-chut-moi-la.html",
+    type: "ngontinh",
+    desc: `Tiêu Cẩn Nhiên đã ngoại tình.
+
+Hai chúng tôi có bảy năm yêu đương, sau đó nên vợ nên chồng được bốn năm. Vậy mà đến cuối, trước cô gái trẻ kia, anh ta vẫn không cưỡng nổi vẻ mới mẻ đầy hấp dẫn và ánh mắt ngưỡng mộ của cô ta.
+
+Ngày hay tin Tiêu Cẩn Nhiên phản bội, tôi ngồi mãi bên cửa sổ cho đến khi mặt trời lên, rồi quyết định sẽ trả thù. Cô ta đã phá nát hôn nhân của tôi thì tôi cũng sẽ phá nát tương lai của cô ta.
+
+Còn anh ta đã phụ tấm tình tôi trao, vậy nên cả tiền bạc lẫn hạnh phúc của anh ta, tôi đều sẽ cắt đứt. Từ nay đừng ai mong được sống yên.
+`
+  },{
+    id: 1386,
+    title: "Sau Cửa Phòng Của Giáo Sư Lạnh Lùng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/sau-cua-phong-cua-giao-su-lanh-lung.jpg",
+    link: "dammy/sau-cua-phong-cua-giao-su-lanh-lung.html",
+    type: "dammy",
+    desc: `Người đời vẫn luôn nhìn tôi như một vị giáo sư lạnh lùng, chẳng ai hay tôi mang thể chất lưỡng tính, sau cánh cửa đóng kín lại sống buông thả đến nhường nào.
+
+Thằng bạn thân nhờ tôi trông nom cậu em trai ngang ngược của nó. Tôi còn chưa kịp mở lời từ chối thì người đã đứng ngay trước cửa.
+
+Trong nhà đang vương vãi vài món đồ chơi không mấy đứng đắn, tôi vội vàng thu dọn rồi chạy ra mở cửa, vừa hay nghe thấy giọng một cậu nam sinh đang càm ràm với anh trai qua điện thoại: “Anh kết giao kiểu gì thế? Người ta có đứng đắn không... Chào, vợ bé.”
+
+Nhìn thấy mặt tôi, chàng trai cúp máy ngay, vội vàng sửa lời: “Xin lỗi, em lỡ miệng. Em chào thầy ạ.”
+
+Về sau, chính cậu ta lại ép sát sau lưng tôi, siết chặt tay tôi mà rít lên qua kẽ răng: “Vợ bé, vợ bé, vợ bé.”
+
+Tôi: “...”`
+  },{
+    id: 1387,
+    title: "Trở Hiện Đại Làm Nữ Đại Gia",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/tro-hien-dai-lam-nu-dai-gia.jpg",
+    link: "cotrang/tro-hien-dai-lam-nu-dai-gia.html",
+    type: "cotrang",
+    desc: `Năm ta tròn ba mươi chín tuổi, Tống Dự lén nuôi một nhân tình bên ngoài. Người cho ta biết chuyện này không ai khác, chính là ả nhân tình ấy, tự mình đem tin đến tận tai ta.
+
+Biết ta đã hay chuyện, Tống Dự liền tìm tới tận nơi để cảnh cáo: “Tố Tố không phải người ngoài.”
+
+Thì ra Lâm Tố là con gái của người bạn khuê phòng thân thiết nhất của mẹ chồng ta. Cha nàng tử trận nơi sa trường, mẹ nàng đau buồn quá mức nên cũng tuẫn tiết theo chồng. Một tháng trước, Tống Dự đích thân đi đón nàng về kinh, đường xa sớm tối kề bên nhau, tình cảm cứ thế nảy sinh.
+
+Hắn nói thẳng với ta rằng chuyến này đón nàng về là để nàng chính thức bước vào cửa nhà họ Tống.
+
+Cả nhà họ đều tin chắc ta sẽ nổi trận lôi đình. Nào ngờ ta chỉ thản nhiên đáp: “Đã vậy thì hà tất phải giấu nàng ở bên ngoài cho thiên hạ chê cười, chi bằng nâng nàng lên làm bình thê cho xong.”
+
+Ta còn khuyên hai người họ nên sớm sinh con nối dõi.
+
+Sở dĩ ta rộng lượng đến thế là vì hệ thống vừa gửi cho ta một thông báo: 【Cuối tháng này thân thể của cô sẽ hồi phục hoàn toàn, chỉ còn mười ngày nữa là có thể trở về.】
+
+Những đứa con ta đã mang nặng đẻ đau mới sinh ra được, tất nhiên ta nhất định phải đem theo.
+`
+  },{
+    id: 1388,
+    title: "Yêu Nhầm Anh Trai Thái Tử",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/yeu-nham-anh-trai-thai-tu.jpg",
+    link: "ngontinh/yeu-nham-anh-trai-thai-tu.html",
+    type: "ngontinh",
+    desc: `Bạn thân tôi đang yêu qua mạng với Thái tử Kinh Thành, còn tôi chỉ biết đứng bên nhìn cô ấy vung tay quẹt chiếc thẻ đen tiêu mãi không cạn mà thèm thuồng.
+
+“Lần này cũng được phết đấy nha.”
+
+Cô ấy liếc tôi: “Chị em tốt thì có phúc cùng hưởng, thế nào? Hai đứa mình mỗi người hẹn hò với anh ta một tháng nhé?”
+
+Tôi đáp: “Cũng được thôi.”
+
+Ba tháng sau đó, ngày nào tôi và bạn thân cũng mua sắm điên cuồng.
+
+Mãi đến khi Thái tử đề nghị gặp mặt ngoài đời, chúng tôi nghe người ta nói mới biết anh ta là một kẻ bạo lực. Hai đứa run rẩy cầm điện thoại, đùn đẩy cho nhau:
+
+“Cậu hẹn hò với anh ta, cậu chịu trách nhiệm đi.”
+
+“Nhưng cậu cũng hẹn mà, cậu chịu trách nhiệm đi.”
+
+
+Thái tử đứng ngoài cửa, liếc người đàn ông lạnh lùng đeo chuỗi hạt Phật đen phía sau rồi cười khẩy:
+
+“Anh à, hai con ngốc này vẫn chưa nhận ra bọn mình không phải cùng một người.”`
+  },{
+    id: 1389,
+    title: "Bình Luận Bật Mí Chuyện Tình Cún Con",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/binh-luan-bat-mi-chuyen-tinh-cun-con.jpg",
+    link: "dammy/binh-luan-bat-mi-chuyen-tinh-cun-con.html",
+    type: "dammy",
+    desc: `Tại bữa tiệc, tôi nhận ra con trai của đối tác đã lén nhìn mình tới lần thứ năm.
+
+【Thiếu gia trọng sinh về năm lần đầu gặp chú Hứa rồi.】
+【Thiếu gia bây giờ vẫn chỉ là thằng nhóc, chú Hứa không thèm để mắt đâu, haha!】
+【Thời điểm này chú Hứa có bạn trai, thiếu gia sắp hóa thành nam quỷ âm u rồi.】
+【Buồn cười nhất là hai người họ bây giờ còn “đụng số”.】
+【Hai người họ lúc nào chẳng “đụng số”, chú Hứa vì yêu mà làm số 0.】
+
+Tối hôm đó, điện thoại tôi báo có tin nhắn kèm một bức ảnh cơ bụng không thấy mặt.
+
+Người gửi nhắn hỏi tôi: 【Anh có ngại đổi bạn trai không? Không được thì em làm lốp dự phòng cũng được.】
+`
+  },{
+    id: 1390,
+    title: "Đêm Trăng Sa Lưới Tình Quân Vương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/dem-trang-sa-luoi-tinh-quan-vuong.jpg",
+    link: "cotrang/dem-trang-sa-luoi-tinh-quan-vuong.html",
+    type: "cotrang",
+    desc: `Ta cùng bạn thân xuyên không về thời cổ đại trong cùng một lúc, và cả hai đều bị đưa vào hậu cung, trở thành những phi tần thất sủng của hoàng đế.
+
+Cảnh cô quạnh chốn thâm cung khiến hai đứa ta không chịu nổi, bèn rủ nhau đi khắp nơi tìm chút thú vui mới lạ cho khuây khỏa.
+
+Bạn thân của ta bám lấy một tên thị vệ đeo đao, dung mạo tuấn tú. Còn ta thì đi trêu ghẹo một tiểu thái giám da trắng, rất hay thẹn thùng.
+
+Đến ngày bị Thái hậu bắt gặp, chiếc yếm của bạn thân ta vẫn còn vắt trên thắt lưng tên cuồng đồ kia, đôi mắt nàng thì mơ màng dại đi.
+
+“Tiêu... Tiêu tướng quân?”
+
+Thái hậu hoảng hốt lùi liền mấy bước, ai ngờ lại đụng trúng ta và tiểu thái giám đang y phục xộc xệch.
+
+“Bệ... Bệ hạ?”
+
+Ta sững sờ đứng chôn chân tại chỗ, trơ mắt nhìn tiểu thái giám vốn hay e thẹn kia khẽ nhếch môi cười. Hắn đưa tay nâng cằm ta lên, trên môi là một nụ cười đầy mờ ám.
+
+“Sao lại không tiếp tục nữa, An quý phi?”`
   },
 
 
