@@ -22948,7 +22948,7 @@ Nhiều năm biền biệt trôi qua, tôi và anh tình cờ chạm mặt nhau 
 “Mà đứa trẻ này… sao nhìn lại giống tôi đến thế?”`
   },{
     id: 1114,
-    title: "Sát Thủ Trà Xanh Của Phu Nhân Tướng Quân",
+    title: "Sát Thủ Trà Xanh Của Phụ Nhân Tướng Quân",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh/5f9358e140ac89fcc0d34e3d41651e45.jpg",
     link: "cotrang/sat-thu-tra-xanh-cua-phu-nhan-tuong-quan.html",
     type: "cotrang",
@@ -28416,6 +28416,167 @@ Thái hậu hoảng hốt lùi liền mấy bước, ai ngờ lại đụng trú
 Ta sững sờ đứng chôn chân tại chỗ, trơ mắt nhìn tiểu thái giám vốn hay e thẹn kia khẽ nhếch môi cười. Hắn đưa tay nâng cằm ta lên, trên môi là một nụ cười đầy mờ ám.
 
 “Sao lại không tiếp tục nữa, An quý phi?”`
+  },{
+    id: 1391,
+    title: "Ba Năm Sau Chia Tay, Thiếu Tổng Lại Đòi Nợ Tình",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/ba-nam-sau-chia-tay-thieu-tong-lai-doi-no-tinh.jpg",
+    link: "ngontinh/ba-nam-sau-chia-tay-thieu-tong-lai-doi-no-tinh.html",
+    type: "ngontinh",
+    desc: `Ngày tôi nói lời chia tay, trời mưa như trút.
+
+Anh lặng người nhìn tôi rất lâu rồi mới định thần lại, khóe môi nhếch lên thành một nụ cười chua chát: “Bà ngoại không còn nữa, nên em cũng chẳng cần anh nữa, đúng không?”
+
+Quả thật, năm ấy tôi chịu ở bên anh chỉ vì bà ngoại bệnh nặng, còn tôi thì không sao xoay nổi tiền viện phí.
+
+Chính Thịnh Thành Châu khi đó đã chủ động đề nghị: “Đi theo anh, tiền phẫu thuật anh lo.”
+
+Không khí như đông cứng lại. Chàng trai trước nay luôn dịu dàng với tôi cuối cùng cũng không giữ nổi bình tĩnh, đau đớn gào lên: “Hà Miêu, ba năm thật lòng của anh, trong mắt em chỉ đáng đem cho chó ăn thôi sao?”
+
+Ba năm sau gặp lại, anh đã đường hoàng ngồi vào chiếc ghế thiếu tổng lừng lẫy trên thương trường của tập đoàn Thịnh thị.
+
+Tôi kéo thấp vành mũ, đeo chiếc khẩu trang lớn che kín nửa mặt.
+
+Lúc hai người lướt qua nhau, anh chỉ lạnh nhạt cười khẽ, rồi hỏi một câu đầy xa cách: “Xin hỏi quý danh của cô?”
+`
+  },{
+    id: 1392,
+    title: "Lời Hứa Trước Lúc Lâm Chung",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/loi-hua-truoc-luc-lam-chung.jpg",
+    link: "dammy/loi-hua-truoc-luc-lam-chung.html",
+    type: "dammy",
+    desc: `Gia đình tôi rơi vào cảnh sa sút. Mẹ đi bước nữa, còn ba lại ngập chìm trong men rượu và bài bạc. Những tháng ngày ấy cứ thế trôi qua trong mụ mị, hỗn độn.
+
+Đám chủ nợ ngày càng ép sát. Cứ dăm bữa nửa tháng, chúng lại kéo đến quậy phá, đập nát sạch đồ đạc trong nhà.
+
+Để có tiền gán nợ, ba đã tự ý đưa tôi vào làm ở một câu lạc bộ giải trí cao cấp mà không bàn bạc với tôi lấy một lời.
+
+Và vị khách đầu tiên tôi phải tiếp trong ngày hôm nay...
+
+Lại chính là người đàn ông mà năm ấy tôi đã nhẫn tâm gạt khỏi cuộc đời mình.
+
+Phó Thừa Tuyên.`
+  },{
+    id: 1393,
+    title: "Hạnh Hoa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/hanh-hoa.jpg",
+    link: "cotrang/hanh-hoa.html",
+    type: "cotrang",
+    desc: `Ta là cô nương ít nói nhất, cũng e lệ nhất làng. Vậy mà đêm nào ta cũng lén mò đến ngôi miếu đổ nát, nghĩ đủ mọi cách để quyến rũ chàng thư sinh duy nhất của vùng này.
+
+Chàng ấy hoàn toàn không động lòng. Nản quá, ta quyết định gom hết tiền bạc trong nhà rồi cao chạy xa bay.
+
+Đúng lúc ta sắp rời đi, chàng thư sinh bước ra chặn đường: “Đã giao kèo từ trước, sau này ta làm nên chuyện thì nàng phải tự giác rời đi.”
+
+Nghe vậy, ta gật đầu lia lịa đồng ý.
+
+Về sau chàng quả nhiên thi đỗ công danh. Ta cũng đã đủ sức tự lo cho cuộc sống của mình, bèn bảo chàng viết giấy từ hôn.
+
+Đôi mắt chàng đỏ ngầu nhìn ta: “Nàng muốn rời khỏi ta sao?”`
+  },{
+    id: 1394,
+    title: "Xé Nát Kịch Bản Nữ Chính Tự Viết Lại Cuộc Đời Mình",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/xe-nat-kich-ban-nu-chinh-tu-viet-lai-cuoc-doi-minh.jpg",
+    link: "ngontinh/xe-nat-kich-ban-nu-chinh-tu-viet-lai-cuoc-doi-minh.html",
+    type: "ngontinh",
+    desc: `Hoa khôi lúc nào cũng ra vẻ cả ngày chỉ biết rong chơi, vô tư đùa giỡn hết người này đến người khác. Hễ có trò vui kiểu ấy, cô ấy luôn là người hưởng ứng nhiệt tình nhất.
+
+Còn tôi thì mãi mãi chỉ đứng ở hạng hai.
+
+Ai cũng dành trọn tình cảm cho cô ấy, phần tôi nhận được chỉ là sự hờ hững, nhạt nhòa.
+
+Cô ấy không hề biết một bí mật: tôi nghe được tiếng lòng của cô ấy.
+
+“Học giỏi thì được gì? Tôi là nữ chính, suất vào Thanh Hoa đã được cốt truyện sắp đặt sẵn. Còn số cậu chỉ có thể là thi trượt, rồi quay sang làm trợ lý đắc lực cho tôi thôi.”
+
+Thật vậy sao? Dù thế, tôi vẫn tin rằng cố gắng đến cùng mới là điều phi thường nhất trên đời.
+`
+  },{
+    id: 1395,
+    title: "Lợi Dụng Độ Hảo Cảm Rồi Lỡ Sa Vào Vòng Tay Anh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/loi-dung-do-hao-cam-roi-lo-sa-vao-vong-tay-anh.jpg",
+    link: "dammy/loi-dung-do-hao-cam-roi-lo-sa-vao-vong-tay-anh.html",
+    type: "dammy",
+    desc: `Năm đó tôi bị mù, tình cờ được một người đàn ông nhặt về và nhận làm em trai. Hệ thống giao cho tôi nhiệm vụ công lược người này.
+
+Thế là một thằng đàn ông cao lớn như tôi ngày nào cũng phải nghiến răng gọi anh hai tiếng ‘anh trai’.
+
+Vừa đến ngày mắt hồi phục, tôi lập tức tìm đường chuồn, nào ngờ lại bị anh bắt gọn ngay tại trận.
+
+Thẩm Cảnh Đồng siết lấy cằm tôi, giọng lạnh lẽo: “Thằng nhóc thối, lợi dụng tôi xong là định phủi mông bỏ chạy à? Đừng tưởng tôi không biết, độ hảo cảm của tôi dành cho em càng cao thì mắt em càng mau sáng lại.”
+
+Xong đời thật rồi, anh đã phát hiện ra mình chính là mục tiêu công lược của tôi.
+`
+  },{
+    id: 1396,
+    title: "Phu Quân Cấm Dục Nghiện Làm Nũng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/phu-quan-cam-duc-nghien-lam-nung.jpg",
+    link: "cotrang/phu-quan-cam-duc-nghien-lam-nung.html",
+    type: "cotrang",
+    desc: `Ta gả cho nhi tử của kẻ thù không đội trời chung với phụ thân bấy lâu nay.
+
+Mỗi tháng chàng đều cấp cho ta rất nhiều bạc để tiêu xài. Thế nhưng phải đến gần đây, hai chúng ta mới thật sự hiểu nhau.
+
+Mẫu hậu của chàng từng hỏi ta nghĩ sao về chuyện ấy.
+
+Ta đáp: “Con chỉ mong nhi tử yêu quý của người nạp thêm vài vị mỹ nhân, nếu không, số bạc này con tiêu mà chẳng thấy yên lòng chút nào.”
+`
+  },{
+    id: 1397,
+    title: "Câu Chuyện Hài Hước Sau Đĩa Vịt",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/cau-chuyen-hai-huoc-sau-dia-vit.jpg",
+    link: "ngontinh/cau-chuyen-hai-huoc-sau-dia-vit.html",
+    type: "ngontinh",
+    desc: `Đang ngồi chữa nhật ký cho học trò, tôi chết lặng khi đọc phải mấy dòng cậu bé viết.
+
+“Anh tôi theo nghề làm vịt đã nhiều năm, thế mà giờ tự dưng lại chẳng làm nổi nữa...”
+
+Sợ rằng cả thể chất lẫn tinh thần của mầm non tương lai bị ảnh hưởng, tôi quyết định hẹn anh trai em ấy ra nói chuyện.
+
+Ai ngờ cậu nhóc lại hiểu lệch ý cô giáo, cứ khăng khăng đòi giới thiệu anh mình cho tôi.
+
+Tôi đành lịch sự khước từ.
+
+“Cô không ưa đàn ông làm cái nghề ấy đâu...”
+
+Vậy mà cậu học trò vẫn chẳng hiểu gì, thậm chí còn cuống lên hơn.
+
+“Anh em đâu nhất thiết cứ phải làm vịt. Thế còn gà thì sao ạ? Cô có thích làm gà không?”
+
+Tôi chỉ còn biết đứng đực ra tại chỗ, đến một chữ cũng không sao thốt nổi nên lời.
+
+Ở Trung Quốc, “vịt” là tiếng lóng để chỉ đàn ông bán dâm, phần lớn là những thanh niên đẹp mã, tuổi chừng hai mươi đến hai mươi tám, chuyên phục vụ khách nam đồng tính hoặc khách nam cần kiểu mát xa đặc biệt. Còn “gà” là từ tương tự dùng cho phụ nữ.
+`
+  },{
+    id: 1398,
+    title: "Mùi Quýt Trong Ký Ức",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/mui-quyt-trong-ky-uc.jpg",
+    link: "dammy/mui-quyt-trong-ky-uc.html",
+    type: "dammy",
+    desc: `Chồng nhỏ Alpha của tôi bị mất trí nhớ rồi.
+
+Mối quan hệ giữa chúng tôi vốn bình lặng như nước, chẳng ai xâm phạm đến ai, vậy mà suốt quãng thời gian cậu ấy quên sạch ký ức, nó bỗng biến chất, đến mức những chuyện nên làm lẫn không nên làm đều suýt nữa bị chúng tôi nếm trải đủ cả.
+
+Tôi quyết định biến giả thành thật, mua hẳn một bó hồng định bụng về tỏ tình với cậu ấy.
+
+Ngờ đâu vừa đặt chân vào cửa nhà, tôi đã bị cậu ấy lao tới ôm chặt cứng.
+
+Chàng Alpha trẻ tuổi vừa khóc vừa nấc, giọng đứt quãng nghe đến là đáng thương: “Bao giờ anh mới chịu ly hôn với hắn đây?”
+
+“Có mỗi mình em thôi vẫn chưa đủ với anh sao?”
+
+Tôi ngẩn ra: “Hả?”`
+  },{
+    id: 1399,
+    title: "Nương Tử Nhà Nông Của Trấn Quốc Tướng Quân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/nuong-tu-nha-nong-cua-tran-quoc-tuong-quan.jpg",
+    link: "cotrang/nuong-tu-nha-nong-cua-tran-quoc-tuong-quan.html",
+    type: "cotrang",
+    desc: `Ngày ta xuất giá, cả thôn Đông Hà đổ ra xem lễ.
+
+Không phải vì nhà ta danh giá gì. Chỉ vì người ta gả lại là một kẻ sát thần khiến ai nấy đều khiếp sợ.
+
+Nhưng trong mắt ta, Liên Việt chẳng đáng sợ chút nào. Trái lại, hắn dịu dàng vô cùng.
+`
   },
 
 
